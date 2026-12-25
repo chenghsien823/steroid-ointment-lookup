@@ -1,10 +1,10 @@
 (function () {
   const products = Array.isArray(window.STEROID_PRODUCTS) ? window.STEROID_PRODUCTS : [];
-  const potencyRows = Array.isArray(window.STEROID_POTENCY) ? window.STEROID_POTENCY : [];
   const form = document.querySelector("#search-form");
   const input = document.querySelector("#query");
   const results = document.querySelector("#results");
   const exampleButtons = document.querySelectorAll("[data-example]");
+  const PAGE_SIZE = 30;
   let hasUserSearched = false;
 
   const classMeta = {
@@ -17,6 +17,14 @@
     7: { zh: "弱", note: "最弱" }
   };
 
+  // 美國 7 級表沒有收載的成分，改用英國或日本分類；guide 是部位建議比照的美國級數。
+  const tierMeta = {
+    very_potent: { zh: "非常強", note: "無美國分級", guide: 1 },
+    potent: { zh: "強", note: "無美國分級", guide: 2 },
+    moderate: { zh: "中", note: "無美國分級", guide: 4 },
+    mild: { zh: "弱", note: "無美國分級", guide: 7 }
+  };
+
   function normalize(value) {
     return String(value || "")
       .toLowerCase()
@@ -25,35 +33,8 @@
       .trim();
   }
 
-  function latinText(value) {
-    return String(value || "").toLowerCase().normalize("NFKC");
-  }
-
   function hasCjk(value) {
     return /[\u3400-\u9fff]/.test(String(value || ""));
-  }
-
-  function ingredientMatches(ingredient, name) {
-    if (!name) {
-      return false;
-    }
-    if (hasCjk(name)) {
-      return normalize(ingredient).includes(normalize(name));
-    }
-    const haystackTokens = latinText(ingredient).match(/[a-z]+/g) || [];
-    const nameTokens = latinText(name).match(/[a-z]+/g) || [];
-    if (nameTokens.length === 0) {
-      return false;
-    }
-    let position = 0;
-    for (const token of nameTokens) {
-      const nextPosition = haystackTokens.indexOf(token, position);
-      if (nextPosition === -1) {
-        return false;
-      }
-      position = nextPosition + 1;
-    }
-    return true;
   }
 
   function text(value, fallback = "未提供") {
@@ -69,10 +50,6 @@
       '"': "&quot;",
       "'": "&#039;"
     })[char]);
-  }
-
-  function searchableText(product) {
-    return searchableFields(product).join(" ");
   }
 
   function searchableFields(product) {
@@ -108,56 +85,23 @@
     return fields.some((field) => hasCjk(field) && isOrderedMatch(normalizedQuery, field));
   }
 
-  function mgPerGram(product) {
-    const value = Number.parseFloat(product.strength);
-    const unit = normalize(product.strength_unit);
-    const description = normalize(product.strength_description);
-    if (!Number.isFinite(value)) {
-      return null;
+  function describePotency(product) {
+    if (classMeta[product.potency_class]) {
+      return { ...classMeta[product.potency_class], label: `美國第 ${product.potency_class} 級`, guide: product.potency_class };
     }
-    if (unit === "mg" && (description.includes("gm") || description.includes("gram") || description.includes("gcontains"))) {
-      return value;
+    if (tierMeta[product.tier]) {
+      return { ...tierMeta[product.tier], label: product.tier_system };
     }
-    if (unit === "%") {
-      return value * 10;
-    }
-    return null;
-  }
-
-  function rangeMatches(row, value) {
-    if (!Number.isFinite(value)) {
-      return row.min_mg_per_g === undefined && row.max_mg_per_g === undefined;
-    }
-    const min = row.min_mg_per_g ?? Number.NEGATIVE_INFINITY;
-    const max = row.max_mg_per_g ?? Number.POSITIVE_INFINITY;
-    return value >= min && value <= max;
-  }
-
-  function findPotency(product) {
-    if (product.potency_class) {
-      return potencyRows.find((row) => Number(row.class) === Number(product.potency_class)) || {
-        class: Number(product.potency_class)
-      };
-    }
-
-    const ingredient = normalize(product.ingredient);
-    const dose = normalize([product.strength, product.strength_unit, product.dosage_form].join(" "));
-    const candidates = potencyRows.filter((row) => {
-      const names = [row.ingredient, ...(row.aliases || [])];
-      return names.some((name) => ingredientMatches(product.ingredient, name));
-    });
-
-    const mgValue = mgPerGram(product);
-    return candidates.find((row) => {
-      if (!rangeMatches(row, mgValue)) {
-        return false;
-      }
-      const matcher = normalize([row.strength_hint, row.vehicle_hint].join(" "));
-      return !matcher || dose.includes(matcher);
-    }) || candidates.find((row) => rangeMatches(row, null)) || candidates[0] || null;
+    return { zh: "未分級", note: "請詢問藥師", label: "無可靠分級", guide: null };
   }
 
   function siteGuidance(classNumber) {
+    if (!classNumber) {
+      return {
+        suitable: "強度不明，請先詢問醫師或藥師再使用",
+        caution: "確認強度前，避免用於臉、眼皮、鼠蹊、腋下、皮膚皺摺與兒童"
+      };
+    }
     if (classNumber <= 1) {
       return {
         suitable: "厚皮部位、手掌腳掌、嚴重角化病灶；需短期且依醫囑使用",
@@ -183,11 +127,12 @@
   }
 
   function renderProduct(product) {
-    const potency = findPotency(product);
-    const classNumber = Number(potency && potency.class);
-    const meta = classMeta[classNumber] || { note: "未分級", zh: "待校對" };
-    const guidance = siteGuidance(classNumber || 7);
-    const source = product.source || "TFDA 官方開放資料；強度由本工具校對表對應";
+    const meta = describePotency(product);
+    const guidance = siteGuidance(meta.guide);
+    const source = [
+      `藥品資料：${text(product.source, "TFDA 官方開放資料")}`,
+      product.potency_source ? `強度依據：${product.potency_source}` : ""
+    ].filter(Boolean).join("。");
 
     return `
       <article class="result-card">
@@ -196,8 +141,8 @@
             <h2 class="result-title">${escapeHtml(text(product.name_zh))}</h2>
             <p class="result-subtitle">${escapeHtml(text(product.name_en))}</p>
           </div>
-          <div class="potency-badge class-${classNumber || 7}">
-            <span>美國第 ${escapeHtml(classNumber || "?")} 級</span>
+          <div class="potency-badge class-${meta.guide || "unknown"}">
+            <span>${escapeHtml(meta.label)}</span>
             <strong>${escapeHtml(meta.zh)}</strong>
             <span>${escapeHtml(meta.note)}</span>
           </div>
@@ -211,6 +156,7 @@
               <div class="field"><span>濃度</span><strong>${escapeHtml(text(product.strength_description || [product.strength, product.strength_unit].filter(Boolean).join(" ")))}</strong></div>
               <div class="field"><span>複方狀態</span><strong>${escapeHtml(product.is_combination ? `複方；其他成分：${(product.other_ingredients || []).join("、") || "詳見仿單"}` : "單一類固醇成分")}</strong></div>
             </div>
+            ${product.potency_note ? `<p class="potency-note">分級說明：${escapeHtml(product.potency_note)}</p>` : ""}
             <p class="source-note">${escapeHtml(source)}</p>
           </div>
           <div class="site-list">
@@ -255,11 +201,10 @@
     }
 
     const matches = products
-      .filter((product) => productMatches(product, normalized))
-      .slice(0, 30);
+      .filter((product) => productMatches(product, normalized));
 
     if (matches.length === 0) {
-      renderEmpty("查無符合的外用類固醇資料。若是抗黴菌、抗生素或保濕藥膏，本工具目前不判讀強度。");
+      renderEmpty("本工具查無此藥，但不代表它不含類固醇。請確認藥名，或查看仿單成分、詢問藥師。抗黴菌、抗生素或保濕藥膏不在本工具判讀範圍。");
       return;
     }
 
@@ -268,8 +213,20 @@
         <span>搜尋結果</span>
         <strong>找到 ${matches.length} 筆</strong>
       </div>
-      ${matches.map(renderProduct).join("")}
+      <div class="results-list"></div>
+      <button class="show-more" type="button"></button>
     `;
+    const list = results.querySelector(".results-list");
+    const more = results.querySelector(".show-more");
+    let shown = 0;
+    function showNextPage() {
+      list.insertAdjacentHTML("beforeend", matches.slice(shown, shown + PAGE_SIZE).map(renderProduct).join(""));
+      shown = Math.min(shown + PAGE_SIZE, matches.length);
+      more.hidden = shown >= matches.length;
+      more.textContent = `顯示更多（目前 ${shown} / ${matches.length} 筆）`;
+    }
+    more.addEventListener("click", showNextPage);
+    showNextPage();
     focusResults();
   }
 

@@ -3,10 +3,13 @@ window.STEROID_PRODUCTS = [
     "license_no": "衛部藥製字第058828號",
     "name_zh": "''嘉林''抑黴舒乳膏",
     "name_en": "Dercomfin Cream ''C.L.''",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝;;塑膠瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝;;塑膠瓶裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "細菌或念珠菌感染引起之各類濕疹症狀、癬症或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -18,17 +21,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第022392號",
     "name_zh": "\" 人人\"'利速乳膏",
     "name_en": "NEOSONE CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;瓶裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "過敏性及發炎性之皮膚病",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -38,17 +49,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第031306號",
     "name_zh": "\" 羅得\"可膚朗乳膏",
     "name_en": "COFULAN CREAM \"R.T.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -58,17 +78,51 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "%",
     "strength_description": "EACH GM CONTAINS: 0.250000 %",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第026637號",
+    "name_zh": "\"人人\" 皮美凝膠０．２５公絲/公克（貝皮質醇）",
+    "name_en": "B-B GEL 0.25MG/GM (BETAMETHASONE) \"GCPC\"",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "外用凝膠劑",
+    "package": "管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "治療對於皮質類固醇有療效之皮膚炎",
+    "ingredient": "BETAMETHASONE BENZOATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Int J Mol Sci 2017 (PMC5666882)"
   },
   {
     "license_no": "衛署藥製字第016349號",
     "name_zh": "\"人人\" 貝他每松親水性軟膏",
     "name_en": "BETASONE CREAM (BETAMETHASONE) \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚炎、皮膚過敏及其他皮質類固醇具有療效之皮膚疾病",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": false,
@@ -76,17 +130,46 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM OF CREAM CONTAINS (1): 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第033887號",
+    "name_zh": "\"人人\" 宜膚隆乳膏１毫克/公克（二氟特隆）",
+    "name_en": "ENFULON CREAM 1MG/GM (DIFLUCORTOLONE) \"GCPC\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "牛皮癬、皮脂溢出性濕疹、尿布疹、汗疹。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "(原味)EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第025717號",
     "name_zh": "\"人人\" 炎可治得乳膏",
     "name_en": "ECONOL-T CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性黴菌病、輪廓性濕疹、頑癬、環狀？疹、毛髮癬菌性毛囊炎、鬚瘡",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -96,17 +179,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038190號",
     "name_zh": "\"人人\" 柔麗絲乳膏１０公絲/公克（皮質醇乙酸酯）",
     "name_en": "ZORINSE CREAM 10MG/GM (HYDROCORTISONE ACETATE) \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -114,17 +206,46 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第048166號",
+    "name_zh": "\"人人\" 捷舒乳膏",
+    "name_en": "Genusone Cream \"GCPC\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度濕疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each gram contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第046998號",
     "name_zh": "〝人人〞 傑寧膚軟膏",
     "name_en": "GENUVATE OINTMENT \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、扁平苔癬、牛皮癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -132,17 +253,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第020102號",
     "name_zh": "\"人人\"三用親水性軟膏",
     "name_en": "TRIACT CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹(異位性、接觸性、脂漏性、毛囊性、彎曲處、創傷後感染性、錢幣形、壅滯性及嬰兒濕疹)、外陰搔癢、神經性皮炎、外耳炎、肛門搔癢及牛皮癬",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -154,17 +282,48 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS(A): 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第035888號",
+    "name_zh": "\"人人\"仙麗絲軟膏",
+    "name_en": "SALINSE OINTMENT \"GCPC\"",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急慢性之發炎、皮膚疾患、角質化、濕疹、過敏性皮炎、苔癬、 牛皮癬、扁平苔癬、慢性紅斑狼瘡、手掌和腳掌膿？症、魚鱗癬。",
+    "ingredient": "FLUMETHASONE PIVALATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "SALICYLIC ACID"
+    ],
+    "strength": "0.200000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 0.2 0.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "文獻不一致：0.02% 有列為弱效，也有列為中效，此處採較強分級。",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第032562號",
     "name_zh": "\"人人\"克立舒乳膏0.5毫克/公克(可洛貝他索)",
     "name_en": "CLEOSOL CREAM 0.5MG/GM (CLOBETASOL) \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、扁平苔癬、牛皮癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -172,17 +331,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS(A): 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036174號",
     "name_zh": "\"人人\"美佳健乳膏",
     "name_en": "BETAGEN CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "下列疾患所引起之炎症：慢性濕疹、接觸性皮膚炎、尋常性濕疹、指漏性濕疹、膿痂疹性濕疹、幼小兒濕疹、貨幣狀濕疹、進行性指掌角皮症、掌蹠膿？痛、傳染性膿痂疹、牛皮癬、火傷、創傷、外耳炎、皮膚過敏症、尋常性痤瘡、熱傷。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -192,17 +359,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS (1): 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第033258號",
     "name_zh": "\"人人\"倍美舒乳膏",
     "name_en": "BETAMAZOLE CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "適用於下皮膚感染的局部治療：紅色毛癬菌、鬚瘡毛癬菌、絮狀表皮癬菌、大小芽胞菌所引起之足癬、股癬、頭癬。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -212,17 +387,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037078號",
     "name_zh": "\"人人\"倍麗絲軟膏",
     "name_en": "BALINSE OINTMENT \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、慢性異位性皮膚炎、神經性皮膚炎（單純苔癬）、濕疹、扁平苔癬、汗庖、皮脂漏皮膚炎、尋常魚鱗癬等之發炎症狀解除。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -232,17 +415,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH gram CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "內衛藥製字第009852號",
     "name_zh": "\"人人\"氫化可體松軟膏",
     "name_en": "HYDROCORTISONE ACETATE OINTMENT \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、⽪膚搔癢、⽪膚炎等⽪膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -250,17 +442,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.010000",
     "strength_unit": "GM",
     "strength_description": "EACH GM CONTAINS: 0.01 0.010000 GM",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032740號",
     "name_zh": "\"人人\"膚適乳膏０．２５毫克/公克（氟欣諾隆）",
     "name_en": "FLUCIN CREAM 0.25MG/GM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -268,17 +467,47 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
+  },
+  {
+    "license_no": "衛署藥製字第036181號",
+    "name_zh": "\"人人\"黴克乳膏",
+    "name_en": "VACORT CREAM \"GCPC\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第036235號",
     "name_zh": "\"人生\"皮能爽軟膏０．２５％（去氫氧迪皮質醇）",
     "name_en": "DESOXIMETASONE OINTMENT 0.25% \"J.S.\"",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "軟管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "DESOXIMETASONE",
     "is_combination": false,
@@ -286,8 +515,12 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048505號",
@@ -296,7 +529,7 @@ window.STEROID_PRODUCTS = [
     "aliases": [],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎以及搔癢症狀，如：溼疹、包括異位性、初期和盤狀溼疹；結節性癢疹；乾癬(不包括廣泛性板塊之乾癬)；神經性皮膚炎，包括單純苔癬；扁平苔癬、脂漏性皮膚炎、接觸性過敏反應、圓盤狀紅斑性狼瘡、一般性紅皮症全身性類固醇治療之輔助治療、螫刺症、汗疹(痱子)。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -304,17 +537,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第046633號",
     "name_zh": "\"十全\" 樂滅炎乳膏",
     "name_en": "LOMEANE CREAM \"S.C.\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -322,17 +561,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第039039號",
     "name_zh": "\"十全\"癒爾膚乳膏",
     "name_en": "YuhEeLFu cream \"S.C.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -342,17 +589,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第060367號",
     "name_zh": "\"三寶佛\"止癢 乳膏",
     "name_en": "StopItch Cream \"Savepower\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -362,17 +616,53 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第005961號",
+    "name_zh": "\"久松\"止癢軟膏",
+    "name_en": "TAUYANG OINTMENT \"C.S.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "瓶裝;;軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎，暫時緩解皮膚搔癢",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL",
+      "L-MENTHOL",
+      "ZINC OXIDE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第032812號",
     "name_zh": "\"大豐\"克疹乳膏0.5毫克/公克",
     "name_en": "Clomold Cream 0.5mg/gm\"T.F.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -380,17 +670,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033578號",
     "name_zh": "\"大豐\"克疹軟膏0.5毫克/公克",
     "name_en": "Clomold Ointment 0.5mg/gm\"T.F.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -398,17 +695,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033074號",
     "name_zh": "\"大豐\"抗黴康免乳膏",
     "name_en": "KENALON CREAM \"T.F.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "細菌或念珠菌感染引起之各類濕疹症狀，癬症或皮膚炎",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -420,17 +724,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第029217號",
     "name_zh": "\"大豐\"抗黴菌乳膏",
     "name_en": "ANTIFUNGUO CREAM \"T.F.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -440,17 +751,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第029182號",
     "name_zh": "\"大豐\"膚保康軟膏(氟欣諾隆)",
     "name_en": "FUPAOKAN OINTMENT \"T.F.\" (FLUOCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、乳兒濕疹、貨弊狀濕疹、脂漏性濕疹、過敏性濕疹、接觸性皮膚炎、藥物性皮膚炎、乾癬、神經性皮膚炎、皮膚搔癢症、凍瘡",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -458,17 +776,47 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第036207號",
+    "name_zh": "\"大豐\"護癬膚軟膏",
+    "name_en": "FLUSAN OINTMENT \"T.F.\"",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急慢性之發炎、皮膚疾患、角質化、濕疹、過敏性皮炎、苔癬、牛皮癬、扁平癬、扁平苔癬、慢性紅斑狼瘡、手掌和腳掌膿鸔？症、魚鱗癬。",
+    "ingredient": "FLUMETHASONE PIVALATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "SALICYLIC ACID"
+    ],
+    "strength": "0.200000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "文獻不一致：0.02% 有列為弱效，也有列為中效，此處採較強分級。",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第017014號",
     "name_zh": "\"中生\" 膚得適乳膏",
     "name_en": "FLUDEX CREAM (FLUOCINONIDE) \"CBC\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急性濕疹、慢性濕疹、乳幼兒濕疹、脂漏性濕疹、貨幣狀濕疹、接觸性皮膚炎、異位性皮膚炎",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -476,17 +824,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第028115號",
     "name_zh": "\"中美\" 皮愛潔乳膏",
     "name_en": "PICOSONE CREAM \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -496,17 +851,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第007821號",
     "name_zh": "\"中美\" 膚寧通藥膏",
     "name_en": "FRADIOCORT CREAM \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;鋁軟管;;積層管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "過敏性皮膚炎、皮脂溢皮膚炎、異位皮膚炎、接觸性皮膚炎、濕疹、錢幣形濕疹、紅皮症、濕疹性牛皮症及外耳炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -516,17 +878,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第042245號",
     "name_zh": "\"中美\"呼呼止癢消炎液",
     "name_en": "Whir Whir itch relief solution \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "外用液劑",
     "package": "鋁罐裝;;塑膠瓶裝;;玻璃瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎，昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢，暫時緩解皮膚搔癢，去角質。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -538,17 +907,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.100000",
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: 0.100000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第029463號",
     "name_zh": "\"中美\"潔芙樂乳膏",
     "name_en": "Jie Fu Le Cream \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "皮膚因真菌群或念珠菌種所引起之皮膚感染症",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -558,17 +936,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第057894號",
     "name_zh": "\"中美\"鮮膚力乳膏",
     "name_en": "Fojacanbo cream \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -579,17 +965,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (eq. to Betamethasone 0.5mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第018798號",
     "name_zh": "\"中國化學\"皮克寧藥膏",
     "name_en": "TRICODEX CREAM \"C.C.P.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹、皮膚炎、牛皮癬、濕疹性乾癬、皮膚搔癢症",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -600,17 +995,24 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032072號",
     "name_zh": "\"五洲\"敏膚能乳膏0.5毫克/公克(可洛貝他索)",
     "name_en": "U-CHU SOLBETA CREAM 0.5MG/GM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層管裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、扁平苔癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -618,17 +1020,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036894號",
     "name_zh": "\"井田\"井聯乳膏",
     "name_en": "CHIN LEIN CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑；濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -640,17 +1050,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038678號",
     "name_zh": "\"井田\"多聯軟膏",
     "name_en": "DOLIN OINTMENT \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染如足癬（香港腳）、股癬、汗斑；濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -662,17 +1080,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTANIS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第034883號",
     "name_zh": "\"井田\"克帶乳膏",
     "name_en": "CLODAI CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬及體癬。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -682,17 +1108,24 @@ window.STEROID_PRODUCTS = [
     "strength": "",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.64MG) 0.50 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036413號",
     "name_zh": "\"井田\"肯舒乳膏１毫克/公克（丙特安皮質醇）",
     "name_en": "GNSU CREAM 1MG/GM (TRIAMCINOLONE ACETONIDE) \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "異位性皮炎、皮脂溢出性皮炎、接觸性皮炎、慢性單純苔蘚、濕疹性皮炎、壅滯性皮炎、蟲咬、神經性皮炎、錢幣形濕疹。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -700,17 +1133,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034306號",
     "name_zh": "\"井田\"剋疹軟膏０．０５％（可洛貝他索丙酸）",
     "name_en": "KEC. JEN OINTMENT 0.05% (CLOBETASOL PROPIONATE) \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -718,17 +1158,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033943號",
     "name_zh": "\"井田\"真好乳膏",
     "name_en": "CHENG HOU CREAM \"C.T\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹（異位性、接觸性、脂漏性、毛囊性、彎曲處、創傷後感染性、錢幣形、壅滯性及嬰兒濕疹），外陰搔癢、神經性皮炎、外耳炎、肛門搔癢及牛皮癬。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -740,17 +1187,70 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (原味) 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第042453號",
+    "name_zh": "〝井田〞敏炎寶軟膏０．２５％（甲基培尼皮質醇乙酸酯）",
+    "name_en": "MENPO OINTMENT 0.25% (METHYLPREDNISOLONE ACETATE) \"CHINTENG\"",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "MEPREDNISONE 21- ACETATE (METHYLPREDNISONE ACETATE)",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "所查的分級表未收載此成分的外用製劑。",
+    "potency_source": ""
+  },
+  {
+    "license_no": "衛署藥製字第037042號",
+    "name_zh": "〝井田〞福佳松乳膏",
+    "name_en": "FLUTHASONE CREAM \"CHINTENG\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "罐裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急慢性之發炎、皮膚疾患、角質化濕疹、過敏性皮炎、苔癬、牛皮癬、扁平苔癬、慢性紅斑狼瘡、手掌和腳掌膿？症、魚鱗症。",
+    "ingredient": "FLUMETHASONE PIVALATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "SALICYLIC ACID"
+    ],
+    "strength": "0.200000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.2 0.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "文獻不一致：0.02% 有列為弱效，也有列為中效，此處採較強分級。",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第032070號",
     "name_zh": "\"井田\"癒黴乳膏",
     "name_en": "EYME CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -760,17 +1260,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第028925號",
     "name_zh": "\"允消\"益膚清乳膏",
     "name_en": "WINSOLVE ECONAZINE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "緩解濕疹或皮膚炎。 治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -780,17 +1287,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045619號",
     "name_zh": "\"元宙\" 宜膚爽乳膏",
     "name_en": "FLUSON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -801,17 +1317,25 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "Each Gm Contains： 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045365號",
     "name_zh": "\"元宙\" 欣膚鬆乳膏",
     "name_en": "SINFORSON CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;積層鋁塑軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染治療皮膚表淺性黴菌感染、如足癬(香港腳)、股癬、汗斑、溼疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -823,17 +1347,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第045571號",
     "name_zh": "\"元宙\" 舒怡膚乳膏",
     "name_en": "FORMEI CREAM \"Y.C.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "過敏性皮膚病和細菌或黴菌所引起的皮膚病。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -844,17 +1376,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH G CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045825號",
     "name_zh": "\"元宙\" 黛安膚乳膏",
     "name_en": "DANCE CREAM",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -862,17 +1400,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第060439號",
     "name_zh": "\"元宙\"安欣癢止癢乳膏",
     "name_en": "Itchoff Itch Stopping Cream \"YC\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;PP 塑膠瓶裝 (polypropylene)",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -883,17 +1430,26 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "Each g contains: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第055898號",
     "name_zh": "“元宙”舒癢膚乳膏",
     "name_en": "Brisya cream“Y.C.”",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -905,17 +1461,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045782號",
     "name_zh": "\"元福\" 可倍松乳膏",
     "name_en": "CLOBESONE CREAM \"START\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁箔盒裝",
-    "drug_category": "",
+    "package": "鋁箔盒裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -923,17 +1486,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045673號",
     "name_zh": "\"元福\" 苾克 軟膏",
     "name_en": "PROBISALIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "慢性異性皮膚炎、神經性皮膚炎(單純苔癬)、牛皮癬、濕疹、扁平苔癬、頭皮皮脂漏皮膚炎、汗皰、尋常性魚鱗癬等炎症狀之解除。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -943,17 +1514,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第045751號",
     "name_zh": "\"元福\" 撲敏松乳膏",
     "name_en": "PROMISONE CREAM \"START\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "異位性皮膚炎、接觸性皮膚炎、神經性皮膚炎、濕疹。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": false,
@@ -961,17 +1540,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第061084號",
     "name_zh": "\"元福\"二聯乳膏",
     "name_en": "Gentesone Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;積層管裝;;鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝;;塑膠瓶裝;;積層管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療過敏性或發炎支皮膚病；如濕疹、皮膚炎及皮膚搔癢症。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -981,17 +1568,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each Gram contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第058944號",
     "name_zh": "\"元福\"吉時康乳膏",
     "name_en": "Griscomb Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹(異位性、接觸性、脂漏性、毛囊性、彎曲處、創傷後感染性、錢幣形、壅滯性及嬰兒濕疹)、外陰搔癢、神經性皮炎、外耳炎、肛門搔癢及牛皮癬。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1003,17 +1597,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043289號",
     "name_zh": "〝天仙〞易利潔乳膏",
     "name_en": "ELVIS CREAM \"T.C.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹、皮膚炎、尿布疹、昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1025,17 +1626,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第043332號",
     "name_zh": "\"天仙\"蚊蚤蟲傷乳膏",
     "name_en": "WENTSAOSHANG CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹、皮膚炎、去角質、昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1047,17 +1655,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(茉莉花香味) 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第042761號",
     "name_zh": "\"天仙\"雅可隆乳膏",
     "name_en": "\"TEINHSIEN\"ACOLOUM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺黴菌感染、如：足癬（香港腳）、股癬、汗斑、濕疹或皮膚炎、去角質層。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -1069,17 +1685,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029004號",
     "name_zh": "\"天良\"皮可復軟膏",
     "name_en": "WELL SKIN OINTMENT \"T.L.B.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬(香港腳)、股癬、汗斑。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -1091,17 +1715,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第025742號",
     "name_zh": "“天理”克黴炎乳膏",
     "name_en": "Kenazole Cream “Tan Li”",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕性黴菌病輪廓性濕疹、頑癬、環狀？疹、毛髮癬菌性、毛囊炎、鬚瘡",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1111,17 +1742,52 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第019277號",
+    "name_zh": "\"太田\"佳克炎軟膏",
+    "name_en": "JACOEN OINTMENT \"TAITEN\"",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹性外耳道炎、鼻腔副鼻腔手術創、急慢性濕疹小兒濕疹、蜂剌蟄瘧、火傷、進行性指掌角化？",
+    "ingredient": "BETAMETHASONE SODIUM PHOSPHATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "FRADIOMYCIN SULFATE (EQ TO NEOMYCIN SULFATE)"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "所查的分級表未收載此成分的外用製劑。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第033865號",
     "name_zh": "\"牛耳\"膚芳乳膏",
     "name_en": "ESCORT CREAM \"TIB\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎，急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1131,17 +1797,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第032971號",
     "name_zh": "“世達”益膚軟膏０．５毫克/公克（可洛貝他索丙酸）",
     "name_en": "YIHFU OINTMENT 0.5MG/GM (CLOBETASOL PROPIONATE)\"S.D.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、扁平苔癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -1149,17 +1822,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049312號",
     "name_zh": "〝仙台〞可立適乳膏 0.5 毫克/公克",
     "name_en": "Clolux Cream 0.5mg/gm〝sentai〞",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -1167,17 +1847,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第057113號",
     "name_zh": "\"仙台\"康適研乳膏",
     "name_en": "\"Sentai\" CoshiYan Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "異位性濕疹、錢幣形濕疹、外耳炎、接觸性濕疹、創傷後感染性濕疹、肛門搔癢、毛囊性濕疹、漏脂性濕疹、牛皮癬、外陰搔癢、神經性皮炎、彎曲處濕疹、壅滯性濕疹。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1189,17 +1876,51 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第000764號",
+    "name_zh": "\"仙台\"衛膚龍軟膏",
+    "name_en": "Weifulon Ointment “Sentai”",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹、過敏性皮膚炎、蕁麻疹",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第032006號",
     "name_zh": "\"北進\"保膚健乳膏0.5毫克/公克",
     "name_en": "COBESONE CREAM 0.5MG/G \"P.J.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑形狼瘡",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -1207,17 +1928,53 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.50 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第044361號",
+    "name_zh": "\"台裕\"膚可寧乳膏",
+    "name_en": "FUCONIN CREAM \"TAI YU\"",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;塑膠瓶裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "治療濕疹、過敏以及細菌或黴菌感染、發炎性皮膚病。",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "IODOCHLORHYDROXYQUIN",
+      "GENTAMICIN",
+      "TOLNAFTATE"
+    ],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料未標示酯類（dipropionate 或 valerate），強度差異大，無法分級。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第024225號",
     "name_zh": "\"正和\" 白雲軟膏（氟欣諾能）",
     "name_en": "WHITE CLOUD OINTMENT \"C.H.\" (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "尋常性白斑、女性顏面黑皮症、圓形脫毛症、乾癬、濕疹、皮膚炎群（進行性指掌角化症、苔癬、放射性皮膚炎、日光皮膚炎)",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -1225,17 +1982,51 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第020608號",
+    "name_zh": "\"正和\"抹得爽軟膏",
+    "name_en": "PREDNISOLONE OINTMENT \"C.H.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解皮膚搔癢、濕疹或皮膚炎、緩解皮膚刺激及尿布疹。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH 1GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第034008號",
     "name_zh": "\"正和\"倍舒軟膏0.05%（可洛貝他索）",
     "name_en": "BESOL CREAM 0.05% \"C.H.\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、乾癬、濕疹、皮膚炎、進行性指掌角皮症、苔癬、癢疹、掌蹠膿疱。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -1243,17 +2034,50 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第041885號",
+    "name_zh": "\"正和\"愛膚康軟膏",
+    "name_en": "IFLUCON OINT \"C.H.\"",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "鋁管裝;;塑膠容器裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第012901號",
     "name_zh": "\"正和\"愛膚爽軟膏",
     "name_en": "AYGAUSHON OINTMENT \"J.H.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "瓶裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -1263,17 +2087,24 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058524號",
     "name_zh": "\"正和\"樂益膚乳膏",
     "name_en": "Ecosin Cream \"C.H.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "真菌群、酵母菌群、黴菌群及革蘭氏陽性細菌混合感染所引起之皮膚和指甲感染症、如香港腳（足癬）禿髮癬、圓癬、紅癬、股癬、灰指甲、汗斑、濕疹性黴菌病、輪廓性濕疹、尿布疹、發炎性皮膚炎、毛囊炎、鬚瘡。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1283,17 +2114,69 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛部藥製字第062345號",
+    "name_zh": "\"永吉\"明松乳膏0.5毫克/公克(可洛貝他松)",
+    "name_en": "MINSONE CREAM 0.5MG/GM (CLOBETASONE) \"YUNG CHI\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠罐裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度濕疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛署藥製字第037923號",
+    "name_zh": "\"永吉\"明松乳膏0.5毫克/公克（可洛貝他松）",
+    "name_en": "MINSONE CREAM 0.5MG/GM (CLOBETASONE) \"YUNG CHI\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠罐裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度濕疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第038427號",
     "name_zh": "\"永勝\" 聯美乳膏",
     "name_en": "RAMIN CREAM \"EVEREST\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -1304,17 +2187,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.64MG) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037633號",
     "name_zh": "\"永勝\"友聯乳膏",
     "name_en": "\"EVEREST\" UNION CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎，急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑。",
     "ingredient": "BETAMETHASONE 17-VALERATE",
     "is_combination": true,
@@ -1326,17 +2217,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.610000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: (EQ. to Betamethasone.....0.5mg) 0.610000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038524號",
     "name_zh": "\"永勝\"安克乳膏０．１％（丙酮特安皮質醇）",
     "name_en": "ENCORT CREAM 0.1% (TRIAMCINOLONE ACETONIDE) \"EVEREST\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "異位性皮炎、皮脂溢出性皮炎、接觸性皮炎、慢性單純苔蘚、濕疹性皮炎、壅滯性皮炎、蟲咬、神經性皮膚炎、錢幣形濕疹",
     "ingredient": "TRIAMCINOLONE (ACETONIDE)",
     "is_combination": false,
@@ -1344,17 +2242,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第050128號",
     "name_zh": "“永勝”安膚康乳膏 0.05%",
     "name_en": "Amfulan cream 0.05%“EVEREST”",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急性濕疹、慢性濕疹、乳幼兒濕疹、脂漏性濕疹、貨幣狀濕疹、接觸性皮膚炎、異位性皮&#32932;炎。",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -1362,17 +2266,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037096號",
     "name_zh": "\"永勝\"得膚寧乳膏０．０５％（可洛貝他索丙酸）",
     "name_en": "DEFULIN CREAM 0.05% \"EVEREST\" (CLOBETASOL PROPIONATE)\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -1380,17 +2291,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH TABLET CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037563號",
     "name_zh": "\"永勝\"舒膚隆乳膏",
     "name_en": "SAFELON CREAM \"EVEREST\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -1400,17 +2319,77 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (EQ. Betamethasone.....0.5mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第037690號",
+    "name_zh": "\"永勝\"麗芙乳膏",
+    "name_en": "LEFOR CREAM \"EVEREST\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起之色素過度沈著，例如伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）接觸性皮膚炎，過敏性皮膚炎，雀斑、老人斑，職業病帶來的色素過度 沈著，里耳氏黑色素沈著症（ＲＩＥＨＬ？Ｓ ＭＥＬＡＮＯＳＩＳ）及疤痕的色素 過度沈著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "RETINOIC ACID (EQ TO TRETINOIN)(EQ TO VITAMIN A ACID)"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第037228號",
+    "name_zh": "\"永勝\"麗膚隆乳膏",
+    "name_en": "LEVALONE CREAM \"EVEREST\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第037226號",
     "name_zh": "\"生達\" 好傷疤軟膏",
     "name_en": "HOSAN OINTMENT \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癢疹、癤瘡、疱疹、濕疹、膿疱炎．",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -1421,17 +2400,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第004928號",
     "name_zh": "\"生達\" 彼膚妥軟膏",
     "name_en": "BETADERM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;罐裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "蕁麻疹、慢性濕疹、嬰兒性濕疹、銅幣性濕疹、脂漏性濕疹、異位性皮膚炎、類濕疹性皮膚炎、接觸性皮膚炎、神經性皮膚炎、牛皮癬、濕疹性乾癬、皮膚搔癢症",
     "ingredient": "BETAMETHASONE 17-VALERATE",
     "is_combination": true,
@@ -1442,17 +2429,50 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第007762號",
+    "name_zh": "\"生達\" 果得爽軟膏",
+    "name_en": "CRODEXA CREAM",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "瓶裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM OINTMENT CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035680號",
     "name_zh": "\"生達\" 舒疹乳膏0.5毫克/公克（可洛貝他素）",
     "name_en": "S.Z. CREAM 0.5MG/G \"STANDARD\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -1460,17 +2480,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026554號",
     "name_zh": "\"生達\" 舒爽乳膏",
     "name_en": "STADERM CREAM \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "真菌群、酵母菌群、黴菌群及革蘭氏陽性細菌混合感染所引起之皮膚和指甲感染症、如香港腳（足癬）禿髮癬、圓癬、紅癬、股癬、灰指甲、汗斑、濕疹性黴菌病、輪廓性濕疹、尿布疹、發炎性皮膚炎、毛囊炎、鬚瘡",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1480,17 +2507,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041801號",
     "name_zh": "\"生達\" 優樂乳膏",
     "name_en": "UREALOE CREAM \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;塑膠管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -1500,17 +2536,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第020998號",
     "name_zh": "\"生達\"百吉乳膏",
     "name_en": "BEGTI CREAM \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎，急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑。",
     "ingredient": "BETAMETHASONE 17-VALERATE",
     "is_combination": true,
@@ -1522,37 +2566,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第029573號",
-    "name_zh": "\"生達\"妥膚爽乳膏",
-    "name_en": "PRASONE CREAM \"STANDARD\"",
-    "aliases": [],
-    "dosage_form": "乳膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
-    "indication": "緩解因痔瘡引起之發炎、腫脹、搔癢及疼痛。",
-    "ingredient": "HYDROCORTISONE ACETATE",
-    "is_combination": true,
-    "other_ingredients": [
-      "PRAMOXINE HCL"
-    ],
-    "strength": "10.000000",
-    "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029574號",
     "name_zh": "\"生達\"爽吉軟膏",
     "name_en": "SONGI OINTMENT \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "慢性異位性皮膚炎、神經性皮膚炎（單純苔癬）牛皮癬、濕疹、扁平苔癬、頭皮皮脂漏皮膚炎、汗皰、尋常性魚鱗癬等發炎症狀之解除",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -1562,17 +2594,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (equivalent to 0.5mg of Betamethasone) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041437號",
     "name_zh": "\"生達\"雅膚乳膏",
     "name_en": "YA FU CREAM \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠容器裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "異位性濕疹、錢幣形濕疹、外耳炎、接觸性濕疹、創傷後感染性濕疹、肛門搔癢、毛囊性濕疹、漏脂性濕疹、牛皮癬、外陰搔癢、神經性皮炎、彎曲處濕疹、壅滯性濕疹。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1584,17 +2623,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH MG CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026684號",
     "name_zh": "\"生達\"膚克達乳膏0.1% (酪酸皮質醇)",
     "name_en": "Hycort Cream 0.10% \"Standard\" (Hydrocortisone-17-Butyrate)",
-    "aliases": [],
+    "aliases": [
+      "丁酸氫化可的松",
+      "酪酸皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE 17-BUTYRATE",
     "is_combination": false,
@@ -1602,17 +2648,49 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "英國將 0.1% 列為強效，不可視同一般 hydrocortisone。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第041840號",
+    "name_zh": "\"生達\"膚科拿乳膏",
+    "name_en": "ISOCONA CREAM \"STANDARD\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第023459號",
     "name_zh": "\"合成\"佑聯乳膏",
     "name_en": "UNIDERM CREAM \"HOCHENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染、治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -1624,37 +2702,77 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
-    "license_no": "衛署藥製字第023663號",
-    "name_zh": "“安成”硝酸衣可那唑丙酮特安皮質醇乳膏",
-    "name_en": "ECONAZOLE TRIAMCINOLONE CREAM “TWi”",
-    "aliases": [],
-    "dosage_form": "乳膏劑",
+    "license_no": "衛署藥製字第015462號",
+    "name_zh": "\"好貼\"佳麻軟膏",
+    "name_en": "GAMA OITMENT \"AID\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
     "package": "罐裝;;管裝",
-    "drug_category": "",
-    "indication": "濕疹、皮黴菌病、炎性皮膚病、尿布疹、膿皮病、頑癬、環狀？疹、毛囊炎",
-    "ingredient": "TRIAMCINOLONE ACETONIDE",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "蕁麻疹、濕疹、昆蟲咬傷、過敏性皮膚炎、皮膚搔癢症",
+    "ingredient": "PREDNISOLONE",
     "is_combination": true,
     "other_ingredients": [
-      "ECONAZOLE NITRATE"
+      "DIPHENHYDRAMINE",
+      "MENTHOL",
+      "ZINC OXIDE"
     ],
     "strength": "1.000000",
     "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
-    "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "strength_description": "EACH 1GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第052360號",
+    "name_zh": "“成大”療敏寧乳膏",
+    "name_en": "Laumini Cream“Chen Ta”",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "足癬(香港腳)、股癬、體癬、灰指甲、牛皮癬、蕁麻疹、頑癬、皮膚搔癢症及念珠菌感染。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "Each g contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛部藥製字第059752號",
     "name_zh": "\"成杏\"克黴菌乳膏",
     "name_en": "Resfungus Cream \"Chen Sing\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1664,17 +2782,52 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第047520號",
+    "name_zh": "\"汎生\" 海葵諾美白凝膠",
+    "name_en": "HIQUINOL WHITE GEL \"PANBIOTIC\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "外用凝膠劑",
+    "package": "塑膠軟管裝;;玻璃瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沉著，例如：伯洛克皮膚炎（Berloque Dermatitis）、接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑、職業病帶來的色素過度沉著、里耳氏黑色素沉著症（Riehl’s Melanosis）及疤痕的色素過度沉著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "TRETINOIN"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH G CONTAINS: 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036449號",
     "name_zh": "\"艾力特\" 克膚淨軟膏（貝他每松）",
     "name_en": "KEFUCHIEN OINTMENT \"ELT\" (BETAMETHASONE)。",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急、慢性濕疹、乳小兒濕疹、貨幣狀濕疹、脂漏性濕疹、皮膚炎、蕁麻疹、乾癬",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": false,
@@ -1682,17 +2835,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
-    "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 3,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036445號",
     "name_zh": "\"艾力特\" 膚妥新乳膏0.5公絲/公克（氟欣諾能）",
     "name_en": "FUTOSIN CREAM 0.5mg/GM \"ELT\" (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "尋常性白斑、圓形脫毛症、乾癬、濕疹、皮膚炎群、進行性指掌角化症、苔癬、放射線皮膚炎、日光皮膚炎",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -1700,17 +2859,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032501號",
     "name_zh": "“艾力特”安克黴寧親水性乳膏",
     "name_en": "ACOMAZINE CREAM \"ELT\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1720,17 +2886,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032503號",
     "name_zh": "“艾力特”氟欣諾隆軟膏250微公克/公克（丙酮氟欣諾隆）",
     "name_en": "FLUOCINOLONE ACETONIDE 250MCG/GM (FLUOCINOLONE) \"ELT\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓷瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、接觸性皮膚炎、陰部肛門搔癢症、蕁麻疹異常皮膚炎、火傷",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -1738,17 +2911,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032580號",
     "name_zh": "“艾力特”康膚消炎乳膏１公絲/公克（丙酮特安皮質醇）",
     "name_en": "KONFORT CREAM 1MG/GM (TRIAMCINOLONE) \"ELT\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性皮膚症、諸如：日晒、異位性皮炎、手足之濕疹、慢性單純性苔癬、濕疹性皮炎、嬰兒濕疹、乾癬、脂漏性皮炎、皮膚搔癢症、尿布疹、神經性皮炎",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -1756,17 +2936,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032173號",
     "name_zh": "\"西德有機\"利膚癒可乳膏",
     "name_en": "B&N TRIECO CREAM \"Shiteh\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁軟管",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -1776,17 +2963,52 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第032170號",
+    "name_zh": "〝西德有機〞炎癢靈乳膏",
+    "name_en": "ALLERCURE CREAM \"SHITEH\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "細菌性感染症、過敏性皮膚炎、痤瘡、昆蟲刺螫症、嬰孩苔癬、嬰孩濕布擦傷、濕疹、癢疹、乾癬、創傷、火傷、凍傷",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORAMPHENICOL",
+      "NEOMYCIN (SULFATE)"
+    ],
+    "strength": "3.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 3 3.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第030782號",
     "name_zh": "“西德有機”敏平軟膏０．５毫克/公克（可洛貝他索）",
     "name_en": "MIPING OINTMENT 0.5MG/G (CLOBETASOL) \"SHITEH\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁軟管;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -1794,17 +3016,54 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第019614號",
+    "name_zh": "\"杏輝\" 杏化潤柔滋霜",
+    "name_en": "SINPHARDERM-HC CREAM \"SINPHAR\"",
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
+    "dosage_form": "霜劑",
+    "package": "鋁管裝;;塑膠瓶裝;;塑膠軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、蚊蟲咬傷、皮膚炎、皮膚搔癢等疾患的症狀。",
+    "ingredient": "HYDROCORTISONE ACETATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "UREA"
+    ],
+    "strength": "10.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第019615號",
     "name_zh": "\"杏輝\" 杏聯軟膏",
     "name_en": "SINQUART CREAM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠罐裝;;積層鋁管裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁管裝;;積層鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑、濕疹或皮膚炎。急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -1816,17 +3075,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032051號",
     "name_zh": "\"杏輝\" 貝他每壯軟膏０．５公絲／公克（貝皮質醇）",
     "name_en": "BETAMETHASONE OINTMENT 0.5MG/GM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚炎、皮膚過敏及其他皮質類固醇具有療效之皮膚疾病",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": false,
@@ -1834,17 +3101,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第019616號",
     "name_zh": "\"杏輝\" 貝他每松軟膏",
     "name_en": "BETAMETHASONE OINTMENT \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "積層鋁管裝;;鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "積層鋁管裝;;塑膠罐裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚炎、皮膚過敏及其他皮質類固醇具有療效之皮膚疾病",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": false,
@@ -1852,17 +3127,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS:(原味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048391號",
     "name_zh": "\"杏輝\" 頓安膚乳膏",
     "name_en": "Metsone Cream 0.1% \"Sinphar\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -1870,17 +3151,46 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛部藥製字第061865號",
+    "name_zh": "\"杏輝\"可立特乳膏0.5毫克/公克",
+    "name_en": "Cloburate Cream 0.5mg/gm \"Sinphar\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度溼疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第036315號",
     "name_zh": "\"杏輝\"可立舒乳膏 0.5 毫克/公克（可洛貝他索）",
     "name_en": "CLOBETASOL CREAM 0.5MG/GM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;積層鋁管裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝;;積層鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -1888,17 +3198,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第028562號",
     "name_zh": "\"杏輝\"可立舒軟膏0.5毫克/公克（可洛貝他索）",
     "name_en": "CLOBETASOL OINTMENT 0.5MG/GM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;積層鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "溼疹、皮膚炎（指掌角皮症、苔癬、日光皮膚炎）癢疹、掌蹠膿疱症、乾癬",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -1906,17 +3223,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049877號",
     "name_zh": "“杏輝”必健乳膏",
     "name_en": "B-Gencin cream“Sinphar”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚癬、接觸性皮膚炎、異位性皮膚炎、皮膚溢出性皮膚炎、神經性皮膚炎、剝落性皮膚炎、日曬皮膚炎。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -1926,17 +3251,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第022540號",
     "name_zh": "\"杏輝\"必聯軟膏",
     "name_en": "EPIDREM OINTMENT \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "積層鋁管裝;;塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "過敏性皮膚炎、脂漏性濕疹、汗(痱子)腹股溝皮膚病、接觸性或細菌性皮膚炎、細菌性濕疹、慢性女陰炎、異位性濕疹、膿症、帶狀疹、膿性痤瘡(青春痘)股癬、體癬、香港腳。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -1948,17 +3281,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第034569號",
     "name_zh": "“杏輝”皮爽頭皮用液１毫克/毫升（貝皮質醇）",
     "name_en": "BESONG SCALP SOLUTION 1MG/ML ''SINPHAR''(BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療頭皮部嚴重發炎。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": false,
@@ -1966,17 +3307,26 @@ window.STEROID_PRODUCTS = [
     "strength": "",
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: (POTENCY) 1 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第035883號",
     "name_zh": "\"杏輝\"吉舒乳膏１０毫克/公克（乙酸皮質醇）",
     "name_en": "HYDROCORTISONE CREAM 10MG/GM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "積層鋁管裝;;鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝;;積層鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -1984,17 +3334,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第042269號",
     "name_zh": "\"杏輝\"貝他每麗軟膏",
     "name_en": "BETASAY OINTMENT \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "慢性異位性皮膚炎、神經性皮膚炎（單純苔癬）、牛皮癬、濕疹、扁平苔癬、頭皮皮脂漏皮膚炎、汗皰、尋常性魚鱗癬等發炎症狀之解除",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -2004,37 +3362,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第032013號",
-    "name_zh": "\"杏輝\"念黴松乳膏",
-    "name_en": "CAMISONE CREAM \"SINPHAR\"",
-    "aliases": [],
-    "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
-    "indication": "溼疹或皮膚炎及治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑。",
-    "ingredient": "HYDROCORTISONE",
-    "is_combination": true,
-    "other_ingredients": [
-      "MICONAZOLE NITRATE"
-    ],
-    "strength": "10.000000",
-    "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第021924號",
     "name_zh": "\"杏輝\"美康乳膏",
     "name_en": "MY COMB CREAM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "積層鋁管裝;;塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝;;積層鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、過敏性和發炎性皮膚病、續發性細菌或黴菌感染（念珠菌感染）",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2046,17 +3391,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049422號",
     "name_zh": "“杏輝”健聯乳膏",
     "name_en": "Betaclogen Cream“Sinphar”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;積層鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "積層鋁管裝;;鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -2067,17 +3420,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026636號",
     "name_zh": "\"杏輝\"悠力素乳膏",
     "name_en": "ULEX CREAM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "積層鋁管裝;;鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝;;積層鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹、皮膚炎群（包括進行性指掌角皮症、單純性苔癬、放射線皮膚炎、日光皮膚炎)、皮膚搔癢症、凍傷、乾癬、寄生性蟲體感染症（疥瘡）及昆蟲刺傷",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -2087,17 +3449,24 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第025567號",
     "name_zh": "\"杏輝\"欲克黴乳膏",
     "name_en": "ECONALONE CREAM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚因真菌群、酵母菌群、霉菌群所引起之皮膚病",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2107,17 +3476,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038049號",
     "name_zh": "\"杏輝\"喜美抗疤軟膏",
     "name_en": "CENTALLA OINTMENT \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "癢疹、癤瘡、濕疹、膿疱炎、疱疹。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -2128,17 +3506,26 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035825號",
     "name_zh": "\"杏輝\"雅若美白擦劑",
     "name_en": "Aczo Melquine-HT Lotion\"Sinphar\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "外用液劑",
-    "package": "塑膠罐裝;;鋁箔裝;;鋁管裝;;塑膠管裝",
-    "drug_category": "",
+    "package": "鋁箔裝;;鋁管裝;;塑膠罐裝;;塑膠管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "黑色素引起的色素過度沈著，例如伯洛克皮膚炎(BERLOQUE DERMATITIS)-接觸性皮膚炎，過敏性皮膚炎，雀斑，老人斑，職業病帶來的色素過度沈著，里耳氏黑色素沈著症(RIEHL'S MELANOSIS)，及疤痕的色素過度沈著。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -2149,17 +3536,48 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第041570號",
+    "name_zh": "\"杏輝\"膚理舒得軟膏",
+    "name_en": "FLUSALIC OINTMENT \"SINPHAR\"",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急慢性發炎之皮膚疾患、濕疹、神經性皮炎、扁平苔癬、紅斑性狼瘡、牛皮癬、魚鱗癬。",
+    "ingredient": "FLUMETHASONE PIVALATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "SALICYLIC ACID"
+    ],
+    "strength": "0.200000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.2 0.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "文獻不一致：0.02% 有列為弱效，也有列為中效，此處採較強分級。",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第025832號",
     "name_zh": "\"岳生\"安治癬乳膏",
     "name_en": "ANSUSEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚因真菌群、酵母菌群、黴菌群所引起之皮膚病",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2169,17 +3587,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第044394號",
     "name_zh": "\"岳生\"洛宜乳膏0.5毫克/公克",
     "name_en": "BETASOL CREAM 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -2187,17 +3612,50 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第044367號",
+    "name_zh": "\"岳生\"撲敏乳膏0.5毫克/公克",
+    "name_en": "BESTSON CREAM 0.5MG/GM",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "軟管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "異位性皮膚炎、接觸性皮膚炎、神經性皮膚炎、濕疹。",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料未標示酯類（dipropionate 或 valerate），強度差異大，無法分級。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第033253號",
     "name_zh": "\"明大\"愛膚樂乳膏",
     "name_en": "E-FLOW CREAM \"M.T.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2207,17 +3665,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第044241號",
     "name_zh": "\"明德\" 皮大夫乳膏",
     "name_en": "DR.PI.A.F. CREAM \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -2228,17 +3694,82 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第033967號",
+    "name_zh": "\"明德\" 欣保潤乳膏",
+    "name_en": "ZENCO CREAM \"MEIDER\"",
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "HYDROCORTISONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "UREA"
+    ],
+    "strength": "10.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS:(花香) 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第044504號",
+    "name_zh": "\"明德\" 康力媚美白凝膠",
+    "name_en": "KUMPLEMENT WHITE GEL \"MEIDER\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "外用凝膠劑",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過敏沉著，例如伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑、職業病帶來的色素過敏沉著、里耳氏黑色素沉著症（ＲＩＥＨＩＳ ＭＥＬＡＮＯＳＩＳ）及疤痕的色素過敏沉著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "TRETINOIN"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036752號",
     "name_zh": "\"明德\" 康麗軟膏",
     "name_en": "CONLEX OINTMENT \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癢疹、癤瘡疱疹、濕疹、膿疱炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -2249,17 +3780,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045228號",
     "name_zh": "\"明德\" 敏治菌 乳膏",
     "name_en": "MIZTIN CREAM \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、外耳炎、皮膚搔癢症、神經性皮膚炎、牛皮癬、頑癬、香港腳、外傷、化膿性皮膚病。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2271,17 +3809,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(伯莉): 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第020357號",
     "name_zh": "\"明德\" 淨膚隆軟膏",
     "name_en": "KINGDERON CREAM \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎，急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -2291,17 +3837,50 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.0MG) 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第041576號",
+    "name_zh": "\"明德\" 速化疹乳膏",
+    "name_en": "SWATEN CREAM \"MEIDER\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "由黴菌或細菌所引起之皮膚發炎及感染症。",
+    "ingredient": "DEXAMETHASONE ACETATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CLOTRIMAZOLE"
+    ],
+    "strength": "0.443000",
+    "strength_unit": "MG",
+    "strength_description": ". 0.443 0.443000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第025291號",
     "name_zh": "\"明德\" 喜多癬寧乳膏",
     "name_en": "SEEDO-SANIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2311,17 +3890,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(原味) 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第020620號",
     "name_zh": "\"明德\" 膚妥軟膏",
     "name_en": "FU-TUOO OINTMENT \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑，急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -2333,17 +3920,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.6MG) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032385號",
     "name_zh": "\"明德\" 膚麗安乳膏",
     "name_en": "FULIAN CREAM \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -2353,17 +3948,48 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第031321號",
+    "name_zh": "\"明德\" 複方使立潔乳膏",
+    "name_en": "SLIKA A CREAM \"MEIDER\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS(原味): 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛部藥製字第058142號",
     "name_zh": "\"近江兄弟\"平樂癢液",
     "name_en": "PINLOYEN Solution \"Omi-Brotherhood\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "外用液劑",
     "package": "PE塑膠瓶裝;;PP 塑膠瓶裝 (polypropylene)",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2374,17 +4000,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.100000",
     "strength_unit": "MG",
     "strength_description": "Each mL contains: 0.100000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041072號",
     "name_zh": "\"長安\" 刁皮寧乳膏０．５毫克/公克（可洛貝他索）",
     "name_en": "TAUPILIN CREAM 0.5MG/GM \"C.A.\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -2392,35 +4025,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(茉莉花香味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第041072號",
-    "name_zh": "\"長安\" 刁皮寧乳膏０．５毫克/公克（可洛貝他索）",
-    "name_en": "TAUPILIN CREAM 0.5MG/GM \"C.A.\" (CLOBETASOL)",
-    "aliases": [],
-    "dosage_form": "乳膏劑",
-    "package": "軟管裝",
-    "drug_category": "",
-    "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
-    "ingredient": "CLOBETASOL PROPIONATE",
-    "is_combination": false,
-    "other_ingredients": [],
-    "strength": "0.500000",
-    "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS:(紫羅蘭香味) 0.5 0.500000 MG",
-    "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041071號",
     "name_zh": "\"長安\" 妥彼信－吉軟膏",
     "name_en": "TORPISIN-G OINTMENT\"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療外傷、濕疹、過敏以及細菌或黴菌感染及發炎性皮膚炎",
     "ingredient": "FLUOCINONIDE",
     "is_combination": true,
@@ -2430,17 +4051,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS :(茉莉花香味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第024137號",
     "name_zh": "\"長安\" 妥彼信凝膠（氟欣諾能）",
     "name_en": "TORPISIN GEL \"C.A.\" (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "外用凝膠劑",
     "package": "瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "女性顏面黑皮症、乾癬、濕疹、尋常性白斑、圓形脫毛症、皮膚炎群、進行性指掌角化症、苔癬、放射線皮膚炎、日光皮膚炎、化腫性痤瘡、蚊蟲引起的過敏症",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -2448,17 +4075,51 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第028103號",
+    "name_zh": "\"長安\" 欣達凝膠０．２５公絲/公克（貝皮質醇）",
+    "name_en": "SINTA GEL 0.25MG/GM (BETAMETHASONE)",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "對副腎皮質類固醇具有感受性之皮膚症狀之緩解",
+    "ingredient": "BETAMETHASONE BENZOATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Int J Mol Sci 2017 (PMC5666882)"
   },
   {
     "license_no": "衛署藥製字第038984號",
     "name_zh": "\"長安\" 益膚康乳膏",
     "name_en": "YIH FU KANG CREAM \"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -2469,17 +4130,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(茉莉花香味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第039208號",
     "name_zh": "“長安”四效抗皮膚炎乳膏",
     "name_en": "Quad-core Cream”C.A.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑；濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -2491,17 +4160,48 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第034104號",
+    "name_zh": "\"長安\"立吉康乳膏",
+    "name_en": "LIGICON CREAM \"C.A.\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第036321號",
     "name_zh": "\"長安\"灰甲清藥用軟膏",
     "name_en": "ONYCHOMYCOSIS OINTMENT \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "髮癬菌、皮癬菌、酵母菌、黴菌、革蘭氏陽性菌及念珠狀菌、感染所引起之皮膚病、指甲癬（灰指甲）、濕疹、汗斑、丘疹、牛皮癬、體癬、頭癬、尿布疹、擦疹、足癬（香港腳）。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2511,17 +4211,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(JASMINE OIL) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038278號",
     "name_zh": "\"長安\"抗環黴疹乳膏",
     "name_en": "Ringworm Cream \"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性黴菌病、輪廓性濕疹、頑癬、環狀黴疹、毛髮徽菌性毛囊炎、鬚瘡",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2531,17 +4238,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043110號",
     "name_zh": "\"長安\"蚊蚤傷乳膏",
     "name_en": "WENTSAOSHANG CREAM \"C.E.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹、尿布疹、皮膚炎、昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -2553,17 +4268,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.214000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAIMS: 1.214 1.214000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第059718號",
     "name_zh": "\"長安\"蚊蚤癢乳膏",
     "name_en": "Wenzaoyang Cream \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "昆蟲咬傷、濕疹、尿布疹、皮膚炎或皮膚刺激所引起之疼痛及搔癢。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -2574,17 +4298,26 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (茉莉花香味) 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第025318號",
     "name_zh": "\"長安\"淨黴黴乳膏",
     "name_en": "CleanM.M. HC Cream \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "皮膚因真菌群或念珠菌種所引起之皮膚感染症。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -2594,17 +4327,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035887號",
     "name_zh": "\"長安\"速好乳膏",
     "name_en": "SUHAO CREAM \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -2614,17 +4355,25 @@ window.STEROID_PRODUCTS = [
     "strength": "",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.64MG)0.5 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034581號",
     "name_zh": "\"長安\"速康軟膏",
     "name_en": "SHUKANG OINTMENT \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -2634,17 +4383,70 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第037699號",
+    "name_zh": "\"長安\"復安軟膏",
+    "name_en": "FAUHAN OINTMENT \"C.A.\"",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "鋁軟管",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區（香港腳）、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS:茉莉花香味 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛署藥製字第027348號",
+    "name_zh": "\"長安\"舒捷乳膏1公絲/公克(安適諾寧)",
+    "name_en": "SAUGEA CREAM 1MG/GM (AMCINONIDE)",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "皮膚炎群、皮膚搔癢症、、癢疹群、蟲螫、濕疹、苔癬化型濕疹、尿布疹、牛皮癬、富貴手、苔癬、頑癬、掌蹠膿？症、紅皮症、圓形脫毛症、紅斑症、汗斑、頭癬、日光皮膚炎、股癬、體癬",
+    "ingredient": "AMCINONIDE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032726號",
     "name_zh": "\"長安\"雅可隆乳膏",
     "name_en": "ACOLOUM CREAM \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2654,17 +4456,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038762號",
     "name_zh": "\"長安\"雅可寧軟膏",
     "name_en": "ARCOLIN CREAM \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌所引起之皮膚感染症",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -2675,17 +4485,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS :(JASMINE OIL) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024351號",
     "name_zh": "\"長安\"預防傷口感染軟膏",
     "name_en": "NEO-Guard CREAM \"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁箔管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救，預防及減緩皮膚刀傷，刮傷，燙傷之感染．濕疹及皮膚炎．",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2695,17 +4512,49 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
+  },
+  {
+    "license_no": "衛署藥製字第006660號",
+    "name_zh": "\"長安\"適皮安軟膏",
+    "name_en": "SUPEAN OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝;;瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "皮膚搔癢症、乾癬、火傷、凍傷、小兒濕疹、蕁麻疹、藥物性皮膚炎、神經皮膚炎、接觸性皮膚炎",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "5.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH 1GM CONTAINS: 5 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第042671號",
     "name_zh": "\"長安\"濕疹乳膏",
     "name_en": "ECZEMA CREAM \"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎及暫時緩解皮膚搔癢。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2715,17 +4564,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第025903號",
     "name_zh": "\"保濟堂\"克黴安乳膏",
     "name_en": "\"PAOCHITANG\" ECONA CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2735,17 +4591,50 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第008924號",
+    "name_zh": "\"信東\"舒膚欣軟膏",
+    "name_en": "SUFUCIN OINTMENT \"S.T.\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "急性、慢性濕疹、小兒濕疹、脂漏性濕疹、貨幣狀濕疹、接觸性皮膚炎、藥物性皮膚炎、神經性皮膚炎、皮膚搔癢症、蕁麻疹、乾癬、紅皮症、昆蟲刺傷",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON"
+    ],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第020926號",
     "name_zh": "\"信隆\"扶得康軟膏（氟欣諾隆）",
     "name_en": "FUTOCAN CREAM (FLUO CINOLONE)\"SHINLON\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急、慢性濕疹、乳幼兒濕疹、接觸性皮膚炎、神經性皮膚炎、皮膚搔癢症、蕁麻疹、藥物疹、乾癬、水泡、蟲咬傷",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -2753,17 +4642,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第023711號",
     "name_zh": "\"南光\"皮得朗乳膏",
     "name_en": "PIDELON CREAM \"N.K.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2773,17 +4669,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CREAM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第023000號",
     "name_zh": "〝南部〞膚利優乳膏",
     "name_en": "FLIYO CREAM \"N.T.\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "圓形脫毛症、乾癬、濕疹、皮膚炎群、進行性指掌角化症、苔癬、放射線皮膚炎、日光皮膚炎",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -2791,17 +4693,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第031851號",
     "name_zh": "\"南都\"優可拿乳膏",
     "name_en": "ECONAZONE CREAM \"N.T.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2811,17 +4720,53 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第022733號",
+    "name_zh": "\"恆安\"待克妥軟膏",
+    "name_en": "DYKATOU OINTMENT \"H.A.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "瓶裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解皮膚搔癢；緩解皮膚刺激及尿布疹；溼疹或皮膚炎。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第023018號",
     "name_zh": "\"恆安\"陶美乳膏",
     "name_en": "TARMOL CREAM \"H.A.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎及去角質。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -2831,17 +4776,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第022850號",
     "name_zh": "\"恒安\"彼膚美軟膏",
     "name_en": "BEVAMEN OINTMENT \"H.A.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑；溼疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -2853,17 +4806,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029354號",
     "name_zh": "\"政德\"可必爽水溶性軟膏0.5毫克",
     "name_en": "CLOBESOL CREAM 0.5MG \"GENTLE\" (CLOBETASOL PROPIONATE)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、皮膚炎群（進行性指掌角化症、苔癬）掌蹠膿疱症、乾癬",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -2871,17 +4831,85 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第024170號",
+    "name_zh": "\"政德\"舒膚軟膏",
+    "name_en": "Shufu Ointment \"Gentle\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "罐裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "搔癢、昆蟲刺傷、蕁麻疹、濕疹、過敏性皮膚炎、凍傷、火傷、汗疹",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE",
+      "LIDOCAINE",
+      "METHYL SALICYLATE",
+      "CAMPHOR"
+    ],
+    "strength": "1.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.25 1.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第023131號",
+    "name_zh": "\"昱任\" 愛膚保軟膏",
+    "name_en": "AIFUPO OINTMENT \"Y.U.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
+    "indication": "搔癢、昆蟲刺傷、蕁麻疹、濕疹、凍傷、火傷、過敏性皮膚炎",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE",
+      "LIDOCAINE",
+      "METHYL SALICYLATE",
+      "CAMPHOR",
+      "MENTHOL OIL"
+    ],
+    "strength": "1.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第010381號",
     "name_zh": "\"派頓\" 皮特康癒膚軟膏",
     "name_en": "PATRONCORT-F OINTMENT \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "管裝;;鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "管裝;;塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急、慢性濕疹、乳兒濕疹、異位性皮膚炎、接觸性皮膚炎、蕁麻疹、火傷、刀傷、擦傷",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2891,17 +4919,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第022474號",
     "name_zh": "\"派頓\" 希療可乳膏",
     "name_en": "HIRUCORT CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "炎症性疾患、外傷後之腫脹",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -2911,17 +4948,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048178號",
     "name_zh": "\"派頓\" 貝德派乳膏",
     "name_en": "Betapro Cream \"Patron\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "接觸性皮膚炎、異位性皮膚炎、神經性皮膚炎、過敏性皮膚炎、濕疹。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": false,
@@ -2929,17 +4974,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (as equivalent to betamethasone 0.5mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第047906號",
     "name_zh": "\"派頓\" 呼樂乳膏",
     "name_en": "Furo Cream \"Patron\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -2947,17 +4998,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032848號",
     "name_zh": "\"派頓\" 德膚舒乳膏０．５公絲/公克（可洛貝他索）",
     "name_en": "DERMOSOL CREAM 0.5MG/G \"PATRON\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -2965,17 +5023,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第042760號",
     "name_zh": "\"派頓\"皮特康癒膚乳膏",
     "name_en": "PATRONCORT-F CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;錫軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染、濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -2985,17 +5050,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第050249號",
     "name_zh": "“派頓”皮舒乳膏10毫克/公克",
     "name_en": "Dotisone Cream 10mg/gm“Patron”",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -3003,17 +5077,46 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第049731號",
+    "name_zh": "“派頓”皮樂舒乳膏 0.05%(可洛貝他松)",
+    "name_en": "Piloso cream 0.05%(Clobetasone)“Patron”",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁軟管",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度濕疹、脂漏性皮炎、及其他對類固醇有反應的皮膚疾患。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第056302號",
     "name_zh": "“派頓”艾可納乳膏",
     "name_en": "Ecolone Cream“Patron”",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3023,17 +5126,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第048771號",
     "name_zh": "“派頓”克樂欣乳膏",
     "name_en": "Clobecin Cream“Patron”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -3044,17 +5155,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： (eq to Betamethasone─0.5mg) 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046323號",
     "name_zh": "\"派頓\"海奇娜乳膏",
     "name_en": "HYCHINO CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "錫軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "黑色素引起的色素過度沉著，例如伯洛克皮膚炎(BER LOQUE DERMATITIS)，接觸性皮膚炎，過敏性皮膚炎、雀斑、老人斑、職業病帶來的色素過度沉著、里耳氏黑色素沉著症(RIEHL'S MELANOSIS)，及疤痕的色素過度沉著。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -3065,17 +5185,53 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH G CONTAINS： 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第052536號",
+    "name_zh": "“派頓”海娜凝膠",
+    "name_en": "Hydenoin Gel“Patron”",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "外用凝膠劑",
+    "package": "塑膠軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過敏沉著，例如伯洛克皮膚炎（Berloque Dermatitis）接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑、職業病帶來的色素過度沉著、里耳氏黑色素沉著症（Riehls Melanosis）及疤痕的色素過度沉著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "TRETINOIN"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains： 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第042438號",
     "name_zh": "\"派頓\"舒卡因乳膏",
     "name_en": "SONECAINE CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;錫軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -3087,17 +5243,47 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第034834號",
+    "name_zh": "\"派頓\"愈速康乳膏",
+    "name_en": "ISUCON CREAM \"PATRON\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第050170號",
     "name_zh": "“派頓”膚皮樂乳膏 0.25%",
     "name_en": "Desone Cream 0.25%“Patron”",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、燒傷、曬傷、昆蟲咬傷等皮膚感染症。",
     "ingredient": "DESOXIMETASONE",
     "is_combination": false,
@@ -3105,17 +5291,23 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049853號",
     "name_zh": "“派頓”膚樂欣乳膏 0.5 毫克/公克",
     "name_en": "Funocin Cream 0.5mg/g“Patron”",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、乾癬、進行性指掌角化症、苔蘚、放射線皮膚炎、日光皮膚炎、蕁麻疹樣苔癬、蕁麻疹、掌蹠性膿&#30129;症、圓形脫毛型、尋常性白斑、女性顏面黑皮症。",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -3123,17 +5315,74 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第021998號",
+    "name_zh": "\"皇佳\" 克膚適乳膏",
+    "name_en": "CROXA CREAM \"ROYAL\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁箔軟管",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第047846號",
+    "name_zh": "\"皇佳\" 膚適康 乳膏",
+    "name_en": "Fluzole cream \"Royal\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指(趾)間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第035471號",
     "name_zh": "\"皇佳\"可達爽乳膏0.5毫克/公克",
     "name_en": "COTASOL CREAM \"ROYAL\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -3141,17 +5390,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第021062號",
     "name_zh": "“約克”安施克乳膏",
     "name_en": "AMCICORT CREAM \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;PP 塑膠瓶裝 (polypropylene)",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚炎、過敏性及接觸性皮膚炎、類風濕性關節炎所引起之關節腫脹",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -3159,17 +5415,48 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第035460號",
+    "name_zh": "“約克”依思朗乳膏",
+    "name_en": "ISONALON CREAM \"Y.K.\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁軟管裝;;塑膠瓶裝(HDPE)",
+    "drug_category": "須由醫師處方使用",
+    "indication": "足癬(香港腳)、股癬、體癬、灰指甲、牛皮癬、蕁麻疹、頑癬、皮膚搔癢症及念珠菌感染",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第026177號",
     "name_zh": "\"約克\"施黴能乳膏",
     "name_en": "SMELON CREAM \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;PP 塑膠瓶裝 (polypropylene)",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "髮癬菌、皮癬菌、黴菌、革蘭氏陽性菌及念珠菌感染所引起之皮膚病、指甲癬（灰指甲）濕疹、汗斑、丘疹、牛皮癬、體癬、股癬、鬚癬、尿布疹、擦疹、足癬（香港腳）念珠狀菌陰唇炎、龜頭炎、頭癬",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3179,17 +5466,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026337號",
     "name_zh": "\"約克\"樂膚明乳膏",
     "name_en": "LOFMIN CREAM \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝(HDPE)",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑、濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -3199,17 +5495,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035814號",
     "name_zh": "“約克”膚立美乳膏",
     "name_en": "FOREVER CREAM \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝(HDPE);;鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "適用於下列皮膚感染的局部治療：紅色毛癬菌、鬚瘡毛癬菌、絮狀表 皮癬菌、大小芽胞菌所引起之足癬、股癬、頭癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -3219,17 +5523,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049332號",
     "name_zh": "“約克”膚敏寧乳膏 0.1%",
     "name_en": "Dermone Cream 0.1%“Y.K.”",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -3237,17 +5547,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041892號",
     "name_zh": "\"約克\"優舒軟膏",
     "name_en": "U-SOL OINTMENT \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急慢性濕疹、脂漏性濕疹、接觸性皮膚炎、異位性皮膚炎、皮膚搔癢症、神經性皮膚炎、蕁麻疹。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -3257,17 +5576,24 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第012534號",
     "name_zh": "\"美\"膚好可特親水軟膏",
     "name_en": "FLUHAOCORT OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、接觸性皮膚炎、藥物性皮膚炎、乾癬、神經性皮膚炎、皮膚搔癢症、蕁麻疹、凍瘡、火傷、創傷、昆蟲咬傷",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -3275,17 +5601,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第045804號",
     "name_zh": "\"美西\" 四聯乳膏",
     "name_en": "SOLAIN CREAM \"M.S.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如:足癬(香港腳)、股癬、汗斑、濕疹或皮膚炎。急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE 17-VALERATE",
     "is_combination": true,
@@ -3297,17 +5631,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.610000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.610000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036765號",
     "name_zh": "\"美西\"必治安乳膏",
     "name_en": "PRURINON CREAM \"M.S\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -3317,17 +5659,52 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: (eq to betamethasone base 0.5mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第017435號",
+    "name_zh": "\"美西\"克敏軟膏",
+    "name_en": "KEMIN OINTMENT \"MAY SEE\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON"
+    ],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第025883號",
     "name_zh": "\"美的\" 灰甲淨藥用乳膏",
     "name_en": "Nail Fungus FAPG Cream \"M.D.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "皮膚因真菌群或念珠菌種所引起之皮膚感染症",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -3337,17 +5714,23 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第021880號",
     "name_zh": "\"美的\" 萬達乳膏",
     "name_en": "WANT CREAM \"M.D.\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、搔癢、尿布疹、汗疹、燙傷、刀傷、過敏性皮膚炎、昆蟲咬傷、牛皮癬、黴菌感染急性期、細菌性皮膚炎、膿痂疹、疔、癰、癤、綠膿菌感染症、單純性？疹、日曬症、外傷瘢痕圓形脫毛症",
     "ingredient": "FLUOCINONIDE",
     "is_combination": true,
@@ -3357,17 +5740,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS：(茉莉花香味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第024250號",
     "name_zh": "\"美的\" 膚必寧乳膏",
     "name_en": "Fubining Cream \"M.D.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3377,17 +5767,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS (百花香香味) : 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第042278號",
     "name_zh": "\"美的\"燒燙傷乳膏",
     "name_en": "BURN CREAM \"M.D.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染，濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3397,35 +5794,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第046296號",
-    "name_zh": "\"美時\" 皮質醇 2.5% 乳膏",
-    "name_en": "CORT. S. 2.5% CREAM \"LOTUS\"",
-    "aliases": [],
-    "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;軟管裝",
-    "drug_category": "",
-    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀",
-    "ingredient": "HYDROCORTISONE ACETATE",
-    "is_combination": false,
-    "other_ingredients": [],
-    "strength": "25.000000",
-    "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS： 25.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第029825號",
     "name_zh": "\"美時\" 皮質醇軟膏１％（乙酸皮質醇）",
     "name_en": "Cort. S. Ointment 1% \"Lotus\" (HYDROCORTISONE ACETATE)",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -3433,17 +5821,26 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "內衛藥製字第006268號",
     "name_zh": "\"健康\" 害可消軟膏",
     "name_en": "HYCORZOL OINTMENT \"HEALTH\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎．",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -3454,17 +5851,24 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第021472號",
     "name_zh": "\"健康\" 景泰力乳膏（安西諾隆）",
     "name_en": "KINGTRILONE CREAM (TRIAMCINOLONE) \"HEALTH\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹或皮膚炎．",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -3472,17 +5876,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第040245號",
     "name_zh": "\"國嘉\"愛康膚乳膏",
     "name_en": "KOJARCORT CREAM\"KOJAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚因真菌群、酵母菌群、徽菌群所引起之皮膚病",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3492,17 +5903,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041578號",
     "name_zh": "\"培力\"皮益康軟膏",
     "name_en": "PECONAZOLE OINTMENT \"P.L.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚因真菌群、酵母菌群、霉菌群所引起之皮膚感染症",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3512,17 +5930,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第055983號",
     "name_zh": "“培力”宜斑淨乳膏",
     "name_en": "Cleanfleck cream“P.L.”",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "臉部中度至重度肝斑之短期治療，合併各項防曬措施，包括使用防曬劑。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3533,17 +5958,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.100000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.100000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第038264號",
     "name_zh": "\"得力\"黴皮保軟膏",
     "name_en": "MEIPYBAO OINTMENT \"TE LI\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "罐裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3553,17 +5985,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第044377號",
     "name_zh": "〝救人〞去癢乳膏",
     "name_en": "ANTIITCHING CREAM \"C.J.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;塑膠軟管裝;;玻璃容器裝",
-    "drug_category": "",
+    "package": "玻璃容器裝;;塑膠軟管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解皮膚搔癢、濕疹、皮膚炎、昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢、去角質。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -3575,17 +6015,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038417號",
     "name_zh": "\"凱信\"消炎抗疤軟膏",
     "name_en": "SHUYAN CHUBA OINTMENT \"KASHIN\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹、癢疹、癤瘡、皰疹、膿皰炎",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -3596,17 +6045,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第024878號",
     "name_zh": "\"富邦\"皮利康乳膏",
     "name_en": "PERICON CREAM \"F.B\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3616,17 +6072,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第012227號",
     "name_zh": "\"惠民\" 優碘可得爽軟膏",
     "name_en": "BETTER-IODINE HYDROCORTISONE OINTMENT \"WEI-MING\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "火傷、刀傷、創傷、凍傷、接觸性皮膚炎、濕疹、尿布疹、皮膚葡萄球菌、鏈球菌感染症（膿痂疹、膿庖疹、化膿性皮膚炎、皮膚潰瘍、癤、痤瘡、尋常毛瘡）白癬菌感染症（頭部白癬、汗庖狀白癬）藥疹、蕁麻疹",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -3636,17 +6101,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041923號",
     "name_zh": "\"渡邊\"膚可朗軟膏",
     "name_en": "FUCOLON OINTMENT \"Watanabe.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠盒裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑，緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3656,17 +6128,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第014390號",
     "name_zh": "\"華盛頓\"氫化可體松軟膏",
     "name_en": "HYDROCORTISONE OINTMENT \"WST\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -3674,17 +6155,50 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM OINTMENT CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第013520號",
+    "name_zh": "\"華琳\"每得爽軟膏",
+    "name_en": "METHASONE OINTMENT \"H.L.\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH G CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第007443號",
     "name_zh": "\"華琳\"濕膚克寧軟膏",
     "name_en": "PARACORT OINTMENT \"H.L.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、濕疹性皮膚炎、接觸性皮膚炎、過敏性皮膚炎、皮膚搔癢症、蕁麻疹、昆蟲咬螫症、凍瘡",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -3692,17 +6206,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034107號",
     "name_zh": "\"華貿\"倍膚清乳膏",
     "name_en": "SOFULUN Cream “F.M.”",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -3710,17 +6231,53 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛部藥製字第058563號",
+    "name_zh": "\"華貿\"順麗淨乳膏",
+    "name_en": "Sunreigin Cream \"F.M.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "搔癢、昆蟲刺傷、蕁麻疹、濕疹、過敏性皮膚炎、神經性皮膚炎、凍傷、火傷。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "LIDOCAINE",
+      "CHLORPHENIRAMINE MALEATE"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains: 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第035865號",
     "name_zh": "“華貿”愛膚寧乳膏",
     "name_en": "DIPRODERM CREAM“F.M.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚癬、接觸性皮膚炎、異位性皮膚炎、皮脂溢出性皮膚炎、神經性 皮膚炎、剝落性皮膚炎、日晒皮膚炎。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -3730,17 +6287,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第039770號",
     "name_zh": "“華貿”優利膚乳膏",
     "name_en": "BETAMOX CREAM“F.M.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或徽菌所引起之皮膚感染症",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -3751,37 +6316,50 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(迷迭香香味) 0.643 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第004649號",
     "name_zh": "“華興”力卡朗軟膏",
     "name_en": "LI KA LANG OINTMENT“H.S.”",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性皮膚症之合併細菌感染",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
     "other_ingredients": [
-      "NEOMYCIN (SULFATE)"
+      "NEOMYCIN SULFATE"
     ],
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032938號",
     "name_zh": "\"華興\"去敏軟膏0.25％",
     "name_en": "CHEMIN OINTMENT 0.25% \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、燒傷、晒傷、昆蟲咬傷等皮膚感染症",
     "ingredient": "DESOXIMETASONE",
     "is_combination": false,
@@ -3789,17 +6367,24 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM OINTMENT CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036265號",
     "name_zh": "〝華興〞康喜乳膏0.5公絲/公克（可洛貝他索）",
     "name_en": "CLOSIL CREAM 0.5MG/GM \"H.S.\"(CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、盤狀紅斑性狼瘡、扁平苔癬。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -3807,17 +6392,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037511號",
     "name_zh": "\"華興\"康膚寧乳膏",
     "name_en": "C.G.B. CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或徽菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -3828,17 +6421,75 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.643 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第005102號",
+    "name_zh": "“華興”萬膚寧軟膏",
+    "name_en": "WANFUNIN OINTMENT“H.S.”",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解皮膚搔癢。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH 1GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第036270號",
+    "name_zh": "\"華興\"黛施乳膏",
+    "name_en": "DISO CREAM \"H.S.\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "軟管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黴菌及Ｇ（＋）細菌所引起之皮膚病如：發炎性皮膚炎、濕疹、嬰兒尿布疹、香港腳、汗斑及皮癬。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第025816號",
     "name_zh": "\"陽生\" 雅膚寧乳膏",
     "name_en": "YEAFULIN CREAM \"Y.S.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3848,17 +6499,53 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(茉莉香) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第008582號",
+    "name_zh": "\"陽生\"佳隆軟膏",
+    "name_en": "CARON OINTMENT \"Y.S.\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝;;罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹、皮膚炎、蕁麻疹、藥物疹、火傷、皮膚搔癢症",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORHEXIDINE HCL",
+      "DIPHENHYDRAMINE"
+    ],
+    "strength": "25.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH 100GM CONTAINS: 25 25.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049169號",
     "name_zh": "\"黃氏\" 可體舒乳膏",
     "name_en": "Costil Cream \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -3866,17 +6553,45 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第045919號",
+    "name_zh": "\"黃氏\" 抗膚敏乳膏",
+    "name_en": "CONFUMIN CREAM \"H.S.\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁軟管",
+    "drug_category": "須由醫師處方使用",
+    "indication": "敏感性皮膚炎、接觸性皮膚炎、神經性皮膚炎、濕疹性皮膚炎、幼兒溼疹及牛皮癬。",
+    "ingredient": "HALCINONIDE MICRO",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045672號",
     "name_zh": "\"黃氏\" 抹爽乳膏",
     "name_en": "MOSONE CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -3884,17 +6599,99 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第048091號",
+    "name_zh": "\"黃氏\" 紓普乳膏",
+    "name_en": "Superson Cream \"H.S.\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急、慢性皮膚炎、濕疹及癬症。",
+    "ingredient": "DIFLORASONE DIACETATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第046485號",
+    "name_zh": "\"黃氏\" 膚炎寧乳膏",
+    "name_en": "CONFUIN CREAM \"H.S.\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "異位性濕疹、濕疹樣濕疹、壅滯性濕疹、接觸性濕疹、脂漏性濕疹、錢幣形濕疹、嬰兒濕疹、神經性皮炎、牛皮癬。",
+    "ingredient": "HALCINONIDE MICRO",
+    "is_combination": true,
+    "other_ingredients": [
+      "NEOMYCIN SULFATE",
+      "NYSTATIN"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "內衛藥製字第000813號",
+    "name_zh": "\"黃氏\"好膚康軟膏",
+    "name_en": "HOFUCON OINTMENT \"H.S.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "蕁麻疹、急慢性濕疹、皮膚炎、蟲咬傷、火傷、藥物疹、嬰兒苔癬、皮膚肛門及外陰部搔癢症、以及皮膚傷口之消炎、殺菌等",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "IODOCHLORHYDROXYQUIN",
+      "DIPHENHYDRAMINE HCL"
+    ],
+    "strength": "2.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2 2.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第041464號",
     "name_zh": "\"黃氏\"抗黴優乳膏",
     "name_en": "ANTIFUNGUS CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3904,17 +6701,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第059289號",
     "name_zh": "\"黃氏\"悠黴乳膏",
     "name_en": "Clortrima Cream \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -3924,17 +6729,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each Gram contains: 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第031086號",
     "name_zh": "\"塩野義\"舒膚通膠液(貝他每松二丙酸鹽)",
     "name_en": "SEPTON SOL (BETAMETHASONE DIPROPIONATE) \"SHIONOGI\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、皮膚炎群（進行性指掌角皮症、威達耳氏ＶＩＤＡＬ？Ｓ苔癬）、乾癬掌蹠膿？疹、紅皮症",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": false,
@@ -3942,17 +6755,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "內衛藥製字第016638號",
     "name_zh": "\"新喜\"安西拿朗軟膏",
     "name_en": "ANCINALONE OINTMENT \"N.C.P.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚炎、濕疹黴菌皮炎、搔癢症",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -3962,17 +6782,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第047912號",
     "name_zh": "\"溫士頓\" 皮得康乳膏 0.1%",
     "name_en": "Pydercon Cream 0.1% \"Winston\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "積層管裝;;鋁軟管;;塑膠軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠軟管裝;;積層管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -3980,17 +6806,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048034號",
     "name_zh": "\"溫士頓\" 美膚娜軟膏0.1%",
     "name_en": "Mena Ointment 0.1% \"Winston\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -3998,17 +6830,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
-    "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.1% 軟膏列為第 3 或 4 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第031303號",
     "name_zh": "\"溫士頓\" 滿汝意軟膏0.5毫克/公克",
     "name_en": "MULTIGIVE OINTMENT 0.5MG/G \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "積層管裝;;塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "積層管裝;;鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "消炎、抗過敏",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -4016,17 +6855,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM (1000MG) CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第031302號",
     "name_zh": "\"溫士頓\"滿汝意乳膏０．５公絲/公克（氯貝他索丙酸）",
     "name_en": "MULTIGIVE CREAM 0.5MG/G (CLOBETASOL PROPIONATE) \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "PE塑膠瓶裝;;積層管裝;;鋁管裝",
-    "drug_category": "",
+    "package": "積層管裝;;PE塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "消炎、抗過敏",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -4034,39 +6880,55 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第023729號",
     "name_zh": "\"瑞士\"快得健乳膏",
     "name_en": "QUADRIGEN CREAM \"SWISS\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "罐裝;;鋁軟管裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;罐裝;;鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療濕疹、過敏以及細菌或黴菌感染、發炎性皮膚病",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
     "other_ingredients": [
-      "IODOCHLORHYDROXYQUIN",
       "GENTAMICIN SULFATE",
-      "TOLNAFTATE"
+      "TOLNAFTATE",
+      "IODOCHLORHYDROXYQUIN"
     ],
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (e.q. to Betamethasone) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032217號",
     "name_zh": "\"瑞士\"欣欣乳膏０．５毫克（貝皮質醇）",
     "name_en": "SHIN-SHIN CREAM \"SWISS\" 0.5MG (BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "接觸性皮膚炎、異位性皮膚炎、神經性皮膚炎、剝落性皮膚炎、日曬皮膚炎、皮脂溢出性皮炎",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": false,
@@ -4074,17 +6936,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.643 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032505號",
     "name_zh": "\"瑞士\"欣欣軟膏５００微公克/公克（貝皮質醇）",
     "name_en": "SHIN-SHIN OINTMENT. 500MCG/GM \"SWISS\"(BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、皮膚炎群（進行性指掌角皮症、包含威達耳氏苔癬）、乾癬、掌蹠膿疱症、紅皮症",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": false,
@@ -4092,17 +6962,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.643MG 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第020751號",
     "name_zh": "\"瑞士\"爽朗優乳膏",
     "name_en": "SONLON-U CREAM \"SWISS BRAND\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -4112,17 +6989,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第023626號",
     "name_zh": "\"瑞士\"達膚舒乳膏",
     "name_en": "DAFRIN-H CREAM\"SWISS\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "罐裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染、如：足癬（香港腳）、股癬、汗斑、濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -4132,17 +7018,24 @@ window.STEROID_PRODUCTS = [
     "strength": "11.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: *IROFLEUR A-101943 (eq. to Hydrocrotisone 10 MG) 11.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032181號",
     "name_zh": "\"瑞士\"膚欣乳膏５００微公克/公克（可洛貝他索）",
     "name_en": "C.P.P. CREAM 500MCG/G \"SWISS\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁箔軟管;;鋁箔管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、溼疹",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -4150,17 +7043,51 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第041808號",
+    "name_zh": "\"瑞安\" 皮利爽乳膏５公絲/公克（培尼皮質醇）",
+    "name_en": "PURSONE CREAM 5MG/GM\"PURZER\"(PREDNISOLNE)",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "皮膚搔養症、乾癬、火傷、凍傷、小兒濕疹、蕁麻疹、藥物性皮膚炎、神精皮膚炎、接觸性皮膚炎。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "5.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS : 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第039088號",
     "name_zh": "\"瑞安\" 嬌膚爽乳膏１０毫克/公克（皮質醇）",
     "name_en": "HYDROSONE CREAM 10MG/G (HYDROCORTISONE) \"PURZER\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠容器裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;塑膠容器裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": false,
@@ -4168,35 +7095,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GERAM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第038075號",
-    "name_zh": "\"瑞安\"可體灌腸液1.667毫克/毫升(皮質醇)",
-    "name_en": "CORTEMA ENEMA 1.667MG/ML (HYDROCORTISONE) \"PURZER\"",
-    "aliases": [],
-    "dosage_form": "外用液劑",
-    "package": "塑膠容器裝",
-    "drug_category": "",
-    "indication": "潰瘍性結腸炎的輔助治療。",
-    "ingredient": "HYDROCORTISONE",
-    "is_combination": false,
-    "other_ingredients": [],
-    "strength": "1.667000",
-    "strength_unit": "MG",
-    "strength_description": "EACH ML CONTAINS: 1.667 1.667000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034911號",
     "name_zh": "\"瑞安\"克膚樂乳膏0.5毫克/公克（可洛貝他索）",
     "name_en": "DERMOLEX CREAM 0.5MG/G \"PURZER\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "HDPE塑膠罐裝;;鋁塑管裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "HDPE塑膠罐裝;;鋁軟管裝;;鋁塑管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -4204,17 +7120,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.50 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034915號",
     "name_zh": "\"瑞安\"倍膚爽擦劑０．５毫克/公克（貝皮質醇）",
     "name_en": "Betasone Lotion 0.5mg/g \"Purzer\" (Betamethasone)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、皮膚炎群（進行性指掌角皮症、威達耳氏ＶＩＤＡＬ'Ｓ苔癬）、乾癬、掌蹠庖疹、紅皮症。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": false,
@@ -4222,17 +7146,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第016862號",
     "name_zh": "\"裕心\"得膚克親水軟膏（氟欣諾能）",
     "name_en": "TOPCORT CREAM \"RICHEVER\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急性濕疹、慢性濕疹、乳幼兒濕疹、脂漏性濕疹、貨幣狀濕疹、接觸性皮膚炎、異位性皮膚炎",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -4240,17 +7170,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第060143號",
     "name_zh": "\"嘉林\"舒尼乳膏0.5毫克/公克(可洛貝他索)",
     "name_en": "Betaderm Cream 0.5mg/gm (Clorbetasol)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -4258,17 +7195,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第059768號",
     "name_zh": "\"嘉林\"嘉聯乳膏",
     "name_en": "\"C.L.\"Chia Lam Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝(HDPE);;鋁軟管裝;;塑膠瓶裝(HDPE)",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及緩減皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬(香港腳)、股癬、汗斑。",
     "ingredient": "BETAMETHASONE 17-VALERATE",
     "is_combination": true,
@@ -4280,17 +7225,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第025573號",
     "name_zh": "\"嘉林\"潤膚乳膏",
     "name_en": "DERMFU CREAM \"C.L.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -4300,17 +7254,47 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第041057號",
+    "name_zh": "\"壽元\" 可貝乳膏０．５％毫克/公克（可洛貝他松）",
+    "name_en": "CLOBA CREAM 0.5MG/GM\"S.Y\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "管裝;;塑膠容器裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度溼疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS:(有香料) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第037069號",
     "name_zh": "\"壽元\" 倍達乳膏０．５毫克/公克",
     "name_en": "BETA CREAM 0.5MG/GM \"S.Y.\" (BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠容器裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;塑膠容器裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、皮膚炎群（進行性指掌角皮症、包含威達耳氏苔癬）、乾癬掌蹠膿症、紅皮症。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": false,
@@ -4318,17 +7302,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(櫻花香) (0.64) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037432號",
     "name_zh": "\"壽元\" 福新乳膏０．０２５％（氟欣諾隆）",
     "name_en": "FLUOCIN CREAM 0.025% \"S.Y.\" (FLUOCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;PP 塑膠瓶裝 (polypropylene)",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、乳兒濕疹、貨幣狀濕疹、脂漏性濕疹、過敏性濕疹、接觸性皮膚炎、藥物性皮膚炎、乾癬、神經性皮膚炎、皮膚搔癢症、凍瘡",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -4336,17 +7327,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第032264號",
     "name_zh": "\"壽元\"可洛貝達乳膏５００微公克（氯貝他索丙酸）",
     "name_en": "CLOBETA CREAM 500MCG \"S.Y.\"(CLOBETASOL 17-PROPIONATE)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、扁平治癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -4354,17 +7352,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(原味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032105號",
     "name_zh": "\"壽元\"膚康乳膏",
     "name_en": "FUCON CREAM \"S.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;瓶裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;瓶裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性黴菌病、輪廓性濕疹、頑癬、環狀？疹、毛髮癬菌性毛囊炎鬚瘡",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -4374,17 +7379,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(櫻花香) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032288號",
     "name_zh": "\"壽元\"膚達爽乳膏",
     "name_en": "FUTUSOA CREAM \"S.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "火傷、刀傷、搔癢症、接觸性皮膚炎、濕疹、蕁麻疹等",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -4394,17 +7407,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.220000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(櫻花香配方) 1.220000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041990號",
     "name_zh": "\"壽元\"優爽乳膏2.5公絲/公克（去氫氧迪皮質醇）",
     "name_en": "USON CREAM 2.5MG/GM \"S.Y.\" (DESOXIMETASONE)",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、燒傷、晒傷、昆蟲咬傷等皮膚感染症。",
     "ingredient": "DESOXIMETASONE",
     "is_combination": false,
@@ -4412,17 +7431,51 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第044260號",
+    "name_zh": "“寧疤寧”袪斑乳膏(複方)",
+    "name_en": "“080”Antispots Cream (Complex)",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "玻璃容器裝;;軟管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沉著，例如：伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）－接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑、職業病帶來的色素過度沉著、里耳氏黑色素沉著症（ＲＩＥＨＬ’Ｓ ＭＥＬＡＮＯＳＩＳ）、及疤痕的色素過度沉著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "TRETINOIN",
+      "HYDROQUINONE"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026861號",
     "name_zh": "\"榮民\" 皮癬珍乳膏",
     "name_en": "Pecigen Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕性黴菌病如香港腳、金錢癬、股癬、輪廓性濕疹、頑癬、環狀？疹、毛髮菌性毛囊炎、鬚瘡",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -4432,17 +7485,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第021664號",
     "name_zh": "\"榮民\" 膚爽乳膏0.025%",
     "name_en": "FLUSONLEN CREAM 0.025%",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -4450,17 +7510,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第049907號",
     "name_zh": "“榮民”皮立淨軟膏 0.5 毫克/公克",
     "name_en": "Pevigen Ointment 0.5mg/gm (Clobetasol Propionate)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠罐裝;;塑膠軟管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠軟管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -4468,17 +7535,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045232號",
     "name_zh": "“瑪科隆”特適膚 乳膏",
     "name_en": "TERABAST CREAM“MACRO”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁軟管",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬(香港腳)、股癬、汗斑、濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -4490,17 +7565,52 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第009087號",
+    "name_zh": "\"福元\" 療膚軟膏",
+    "name_en": "NEOPREF OINTMENT \"F.Y.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎。急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "NEOMYCIN SULFATE"
+    ],
+    "strength": "5.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第049721號",
     "name_zh": "”福元”四聯乳膏",
     "name_en": "Four-unite Cream“F.Y.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝;;塑膠軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;塑膠軟管裝;;鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及緩減皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -4512,17 +7622,51 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第033006號",
+    "name_zh": "\"福元\"貝他每松乳膏",
+    "name_en": "Betamethasone Cream \"F.Y.\"",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹、尿布疹、嬰兒濕疹、汗疹、外耳炎、神經性皮膚炎、牛皮癬、皮脂溢出性皮膚炎、過敏性及接觸性皮膚炎",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料未標示酯類（dipropionate 或 valerate），強度差異大，無法分級。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第049842號",
     "name_zh": "“福元”欣三聯乳膏",
     "name_en": "Three-unite Cream“F.Y.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠軟管裝;;塑膠瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;塑膠軟管裝;;鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -4533,17 +7677,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第058023號",
     "name_zh": "\"福元\"倍若宜乳膏",
     "name_en": "Berolin Cream \"F.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、乾癬、濕疹、皮膚炎症(進行性指掌角皮症)、苔癬、癢疹、掌蹠膿疱症。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -4551,17 +7702,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043002號",
     "name_zh": "\"歐業\" 妥耐敏乳膏",
     "name_en": "\"O.Y.\" TONAMIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "軟管裝;;罐裝;;盒裝",
-    "drug_category": "",
+    "package": "盒裝;;軟管裝;;罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑、濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -4573,17 +7732,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036499號",
     "name_zh": "\"歐業\" 愛膚娜軟膏",
     "name_en": "\"O.Y.\" ELIO OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癢疹、癤瘡、皰疹、濕疹、膿皰炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -4594,17 +7762,48 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.0 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第047401號",
+    "name_zh": "\"歐業\" 療黴樂乳膏",
+    "name_en": "LAMIZOLE CREAM \"O-YE\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "足癬(香港腳)、股癬、體癬、灰指甲、牛皮癬、蕁麻疹、頑癬、皮膚搔癢症及念珠菌感染。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第033226號",
     "name_zh": "\"歐業\"淨膚爽乳膏0.5毫克/公克（可洛貝他索）",
     "name_en": "JINFSONE CREAM 0.5MG/GM \"O.Y.\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "罐裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -4612,17 +7811,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM 1000MG CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034307號",
     "name_zh": "“歐業”維皮康乳膏",
     "name_en": "“O.Y.” VIVICOME CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -4632,17 +7838,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CREAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043447號",
     "name_zh": "\"膚博氏\"百膚炎乳膏",
     "name_en": "BETAMYCINE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;１０００公克以下裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠罐裝;;１０００公克以下裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；溼疹或皮膚炎。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -4652,17 +7866,49 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第034989號",
+    "name_zh": "\"膚博氏\"黴益清乳膏",
+    "name_en": "MAY YICHIN CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "罐裝;;鋁軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "足癬（香港腳）、股癬、體癬、灰指甲、牛皮癬、蕁麻疹、頑癬、皮膚搔癢症及念珠菌感染。",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第044117號",
     "name_zh": "\"衛達\" 可必淨乳膏",
     "name_en": "CLOBEGEN CREAM \"WEIDAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -4673,17 +7919,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (Equiv. to Betamethasone.....0.5mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032988號",
     "name_zh": "\"衛達\"益可康乳膏",
     "name_en": "ECORT CREAM \"WEIDAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚因真菌群、酵母菌群、黴菌群所引起之皮膚病",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -4693,17 +7946,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第061531號",
     "name_zh": "\"衛達\"悠適聯乳膏",
     "name_en": "U-WELL Cream \"Weidar\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及緩減皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -4715,17 +7976,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.600000",
     "strength_unit": "MG",
     "strength_description": "Each GM contains: (eq to BETAMETHASONE 0.5 mg) 0.600000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第028607號",
     "name_zh": "\"衛達\"達膚治乳膏0.5毫克/公克",
     "name_en": "DERMOCURE CREAM 0.5MG/GM\"WEIDAR\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、溼疹、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -4733,17 +8001,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032856號",
     "name_zh": "\"衛達\"衛康恩乳膏",
     "name_en": "WEICORT-N CREAM \"WEIDAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠罐裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "革蘭氏陽性菌、陰性菌所引起的皮膚疾患",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -4753,17 +8028,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第019778號",
     "name_zh": "\"賜利優\"脫膚敏親水軟膏",
     "name_en": "TOFUMIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑；溼疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -4775,17 +8058,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023687號",
     "name_zh": "“龍杏”膚得寧乳膏（氟欣諾能）",
     "name_en": "FUDELIN CREAM (FLUOCINONIDE)\"L.S.\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急性濕疹、慢性濕疹、主婦濕疹、乳幼兒濕疹、脂漏性濕疹、貨幣狀濕疹、接觸性皮膚炎、過敏性皮膚炎、異位性皮膚炎、脂溢性皮膚炎、蕁麻疹、皮膚搔癢症、尋常性乾癬、牛皮癬",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -4793,17 +8082,50 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAISN: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第023834號",
+    "name_zh": "“優良”貝特膚軟膏",
+    "name_en": "BETASONE OINTMENT",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "罐裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "緩解下列皮膚的發炎疾狀、如濕疹、幼兒濕疹、異位性皮炎、接觸性皮炎、皮脂漏性皮炎、神經性皮炎、牛皮癬、慢性單純苔癬、錢幣狀皮炎、扁平苔癬、？疹狀皮炎",
+    "ingredient": "BETAMETHASONE BENZOATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Int J Mol Sci 2017 (PMC5666882)"
   },
   {
     "license_no": "衛署藥製字第029532號",
     "name_zh": "\"優良\"膚優寧乳膏（可洛貝他索）",
     "name_en": "DERMASOL CREAM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "盒裝;;罐裝;;軟管裝",
-    "drug_category": "",
+    "package": "罐裝;;軟管裝;;盒裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -4811,17 +8133,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第018023號",
     "name_zh": "\"優良\"優膚力霜劑",
     "name_en": "FUNGIDERMA CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "過敏性、發炎性與念珠菌黴菌及酵母菌之皮膚感染",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -4831,17 +8160,24 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH 5GM CONTAINS: 5.000000 MG",
-    "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第016705號",
     "name_zh": "\"優良\"優膚霜劑（安西諾隆）",
     "name_en": "EUDERMA CREAM (TRIAMCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、幼兒濕疹、異位性皮炎、？疹狀皮炎、接觸性皮炎、皮脂漏性皮炎、神經性皮炎、牛皮癬、擦疹、慢性單純性苔癬、錢幣狀皮炎、停滯性皮炎、扁平苔癬",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -4849,17 +8185,52 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛部藥製字第060209號",
+    "name_zh": "\"優良生醫\"克敏止癢乳膏",
+    "name_en": "K-MINO Cream \"UHC\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;PP 塑膠瓶裝 (polypropylene)",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE",
+      "LIDOCAINE"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains: 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第034372號",
     "name_zh": "\"應元\" 膚康０．０５％乳膏（可洛貝他索丙酸）",
     "name_en": "FUCON 0.05% CREAM (CLOBETASOL PROPIONATE) \"Y.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "罐裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -4867,17 +8238,51 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第037068號",
+    "name_zh": "\"應元\"美膚寧乳膏",
+    "name_en": "MEFULIN CREAM \"Y.Y.\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沈著，例如伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）－接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑職業病帶來的色素過度沈著、里耳氏黑色素沈著症（ＲＩＥＨＬ'Ｓ ＭＥＬＡＮＯＳＩＳ），及疤痕的色素過度沈著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "RETINOIC ACID (EQ TO TRETINOIN)(EQ TO VITAMIN A ACID)"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "ECAH GM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第030754號",
     "name_zh": "”應元”復皮康乳膏",
     "name_en": "HUPICON CREAM \"Y.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "黴菌及革蘭氏陽性菌所引起之皮膚病、濕疹、尿布疹、香港腳、汗斑",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -4887,17 +8292,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第023185號",
     "name_zh": "\"聯邦\"泛聯黴素軟膏",
     "name_en": "TETRADERM CREAM \"Union\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如:足癬(香港腳)、股癬、汗斑、濕疹或皮膚炎。急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -4909,17 +8322,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第031446號",
     "name_zh": "\"羅得\" 可得舒乳膏０．５公絲/公克（可洛貝他索）",
     "name_en": "CLOTASOL CREAM 0.5MG/GM \"R.T\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -4927,37 +8347,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第046172號",
-    "name_zh": "\"羅得\" 治瘡軟膏",
-    "name_en": "DEPILES OINTMENT \"ROOT\"",
-    "aliases": [],
-    "dosage_form": "軟膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
-    "indication": "緩解因痔瘡所引起的症狀(疼痛、灼熱、搔癢、腫脹、痔出血)，及預防局部感染。",
-    "ingredient": "HYDROCORTISONE",
-    "is_combination": true,
-    "other_ingredients": [
-      "CINCHOCAINE HYDROCHLORIDE"
-    ],
-    "strength": "5.000000",
-    "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS： 5.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035287號",
     "name_zh": "\"羅得\" 愛膚康乳膏",
     "name_en": "AYFUCO CREAM \"ROOT\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "黴菌感染性濕疹、尿布疹、頑癬、環狀疱疹、毛髮癬菌性毛囊炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -4967,8 +8374,12 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第047977號",
@@ -4977,7 +8388,7 @@ window.STEROID_PRODUCTS = [
     "aliases": [],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎以及搔癢症狀。如:溼疹、包括異位性、初期和盤狀溼疹;結節性癢疹;乾癬(不包括廣泛性板塊之乾癬)、神經性皮膚炎、包括單純苔癬、扁平苔癬、脂漏性皮膚炎、接觸性過敏反應、圓盤狀紅斑性狼瘡、一般性紅皮症全身性類固醇治療之輔助治療、螫刺症、汗疹(痱子)。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -4985,17 +8396,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第040037號",
     "name_zh": "\"羅得\" 賜連乳膏",
     "name_en": "QUADRUPLE CREAM \"ROOT\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "軟管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑；濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -5007,8 +8426,12 @@ window.STEROID_PRODUCTS = [
     "strength": "0.600000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 0.6 0.600000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048582號",
@@ -5017,7 +8440,7 @@ window.STEROID_PRODUCTS = [
     "aliases": [],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎以及搔癢症狀，如：濕疹，包括異位性、初期和盤狀濕疹；牛皮癬(不包括蔓延性斑之牛皮癬)；神經性皮膚病，包括單純苔癬；扁平苔癬、皮脂漏皮膚炎、接觸性過敏反應、盤狀性紅斑性狼瘡 、一般性紅皮症全身性類固醇治療之輔助治療、蟲咬、粟粒疹。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -5025,17 +8448,24 @@ window.STEROID_PRODUCTS = [
     "strength": "50.000000",
     "strength_unit": "MCG",
     "strength_description": "Each Gm contains: 50.000000 MCG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第061837號",
     "name_zh": "“羅得國際”保膚康乳膏",
     "name_en": "Paufuco Cream ”Root NT”",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5045,17 +8475,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each Gm Contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第039073號",
     "name_zh": "\"寶齡\"敵過敏洗劑１．０％（乙酸皮質醇）",
     "name_en": "HYDROSONE LOTION 1.0% (HYDROCORTISONE ACETATE) \"BOWLIN\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "洗劑",
-    "package": "塑膠瓶裝;;玻璃瓶裝",
-    "drug_category": "",
+    "package": "玻璃瓶裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "溼疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -5063,17 +8502,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041425號",
     "name_zh": "\"護民\"黴可安乳膏",
     "name_en": "MAICHOAN CREAM \"H.M.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5083,17 +8529,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM NITRATE: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第017315號",
     "name_zh": "一膚清水溶性軟膏",
     "name_en": "ZEOGEN CREAM \"METRO\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "罐裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、皮膚炎、毛囊炎、汗 、尿布疹、接觸性皮膚炎、神經性皮膚炎、苔癬、乾癬、外耳炎、皮脂溢出性皮膚炎、化膿性皮疹、火傷、燙傷、防止感染",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -5103,17 +8557,68 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第055940號",
+    "name_zh": "乃克敏軟膏",
+    "name_en": "Honex Ointment",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹、過敏性及接觸性皮膚炎、神經性皮膚炎、牛皮癬、皮脂溢出性濕疹、尿布疹、汗疹。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛署藥輸字第022754號",
+    "name_zh": "乃利爽脂肪性軟膏",
+    "name_en": "NERISONE FATTY OINTMENT",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹、過敏性及接觸性皮膚炎、神經性皮膚炎、牛皮癬、皮脂溢出性濕疹、尿布疹、汗疹。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛部藥製字第058945號",
     "name_zh": "力克黴乳膏",
     "name_en": "Likame cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5123,17 +8628,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "白麝香Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024338號",
     "name_zh": "三松乳膏",
     "name_en": "TRISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "香港腳、頑癬、股癬、圓癬、紅癬、汗斑、念珠菌感染症、濕疹、尿布疹",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5143,17 +8655,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038184號",
     "name_zh": "三聯乳膏",
     "name_en": "TRIDERMSONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;塑膠容器裝",
-    "drug_category": "",
+    "package": "塑膠容器裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或徽菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -5164,17 +8684,79 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(有香料) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第028802號",
+    "name_zh": "允消化敏軟膏",
+    "name_en": "WINSOLVE BUMIN OINTMENT",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲叮咬、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON"
+    ],
+    "strength": "0.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第028924號",
+    "name_zh": "允消膚來享軟膏",
+    "name_en": "WINSOLVE FLARZON OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶盒裝;;鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；濕疹或皮膚炎；昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "NITROFURAZONE",
+      "LIDOCAINE"
+    ],
+    "strength": "2.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2 2.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第031657號",
     "name_zh": "允消膚帝乳膏",
     "name_en": "WINSOLVE ZOYCE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管裝;;塑膠罐裝;;塑膠管裝",
-    "drug_category": "",
+    "package": "塑膠管裝;;鋁軟管裝;;塑膠罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑；濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -5186,17 +8768,56 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM (1000MG) CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第044235號",
+    "name_zh": "元福四聯親水性軟膏",
+    "name_en": "QUAINTCREAM CREAM",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;鋁管裝;;塑膠瓶裝;;積層鋁塑軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎；急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染：如足癬（香港腳）、股癬、汗斑。",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "GENTAMICIN SULFATE",
+      "TOLNAFTATE",
+      "IODOCHLORHYDROXYQUIN"
+    ],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料未標示酯類（dipropionate 或 valerate），強度差異大，無法分級。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第038011號",
     "name_zh": "友聯優疤能乳膏",
     "name_en": "UELIAN LEPOLES CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "疱疹、癢疹、癤瘡、濕疹、膿疱炎",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -5207,17 +8828,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026856號",
     "name_zh": "天天勇康膚乳膏",
     "name_en": "Daily Kang Fu Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5227,17 +8855,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第029173號",
     "name_zh": "手福乳膏",
     "name_en": "HANDLIFE CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -5247,17 +8884,53 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第050012號",
+    "name_zh": "止膚炎癢軟膏",
+    "name_en": "Diphensolon Ointment",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "鋁軟管",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第018298號",
     "name_zh": "止癢樂軟膏",
     "name_en": "YANLO OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -5267,17 +8940,25 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第055003號",
     "name_zh": "水漾外用液 1 毫克/毫升 (貝皮質醇)",
     "name_en": "Being lotion Solution 1mg/mL",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療頭皮部嚴重發炎。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": false,
@@ -5285,17 +8966,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each mL contains： (1.214mg) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第033381號",
     "name_zh": "卡耐乳膏",
     "name_en": "CAINA CREAM \"YUNG SHIN\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹（異位性、接觸性、脂漏性、毛囊性、彎曲處、創傷後感染性錢幣形、壅滯性及嬰兒濕疹），外陰瘙癢，神經性皮炎、外耳炎、肛門瘙癢及牛皮癬。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5307,17 +8995,46 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINE: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第045917號",
+    "name_zh": "可貝軟膏",
+    "name_en": "CLOBA OINTMENT",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;鋁軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度濕疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛部藥製字第060509號",
     "name_zh": "可貝諾膚凝膠0.05%",
     "name_en": "Clobenofe Gel 0.05%",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用凝膠劑",
-    "package": "HDPE塑膠罐裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;HDPE塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、扁平苔癬、牛皮癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -5325,17 +9042,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (Clobetasol 17-Propionate) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049063號",
     "name_zh": "可易適泡沫液",
     "name_en": "Vimax Foaming Solution",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用液劑",
     "package": "鋁罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -5343,17 +9067,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第047406號",
     "name_zh": "可柔膚乳膏",
     "name_en": "DERMOFUTE CREAM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠罐裝;;積層管裝",
-    "drug_category": "",
+    "package": "積層管裝;;塑膠罐裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "消炎 、抗過敏。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -5361,17 +9092,54 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "內衛藥製字第002746號",
+    "name_zh": "可麗藥膏",
+    "name_en": "KERY OINTMENT \"C.C.P.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "尋常性痤瘡、尋常性毛瘡",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HEXACHLOROPHENE",
+      "SULFUR",
+      "ZINC OXIDE",
+      "PANTHENOL"
+    ],
+    "strength": "0.100000",
+    "strength_unit": "GM",
+    "strength_description": "EACH 100GM CONTAINS: 0.1 0.100000 GM",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第015080號",
     "name_zh": "台裕勇士軟膏",
     "name_en": "Y.T.II Ointment \"Tai Yu\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "革蘭氏陽性菌及陰性菌所引起之局部感染諸症、創傷、火傷、表皮化膿性感染、膿皮症、皮膚炎、濕疹、小兒濕疹、脂漏性濕疹",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5381,17 +9149,82 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第047847號",
+    "name_zh": "司百寧軟膏",
+    "name_en": "Spalin Ointment",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "鋁軟管;;塑膠罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "蚊蟲刺傷、皮膚癢、火傷、急慢性濕疹、小兒濕疹、皮膚炎、蕁麻疹、膿痂疹、毛囊炎、汗?等。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "METHYL SALICYLATE",
+      "CAMPHOR",
+      "DIPHENHYDRAMINE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "Each Gm Contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第005404號",
+    "name_zh": "司膚爽軟膏",
+    "name_en": "SUFZON OINTMENT \"YUNG CHI\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎、急救，預防及減緩皮膚刀傷、刮傷、燙傷之感染，昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "NITROFURAZONE",
+      "LIDOCAINE"
+    ],
+    "strength": "2.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2 2.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第021573號",
     "name_zh": "四益乳膏",
     "name_en": "SCHEREE CREAM \"BOWLIN\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑；溼疹或皮膚炎。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -5403,17 +9236,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第050141號",
     "name_zh": "四寧乳膏",
     "name_en": "T.G.B. Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝;;鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝;;塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "異位性濕疹、錢幣形濕疹、外耳炎、接觸性濕疹、創傷後感染性濕疹、肛門搔癢、毛囊性濕疹、漏脂性濕疹、牛皮癬、外陰搔癢、神經性皮炎、彎曲處濕疹、壅滯性濕疹。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5425,17 +9265,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第012001號",
     "name_zh": "四聯親水性軟膏",
     "name_en": "QUADRICREM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;積層鋁塑軟管裝;;鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管;;塑膠瓶裝;;積層鋁塑軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹和其他過敏，感染及發炎性皮膚病",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -5447,17 +9295,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049529號",
     "name_zh": "必乃爾軟膏",
     "name_en": "B-N-O Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、外耳炎、皮膚炎、皮脂溢出。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -5467,17 +9323,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： (1.22mg) 1.000000 MG",
-    "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 3,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第019088號",
     "name_zh": "必汝爽－健水溶性軟膏",
     "name_en": "BENISON-G OINTMENT \"GENTLE\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "傅染性膿痂疹、膿痂疹性濕疹、化膿性皮疹、火傷及燙傷之感染、表在性皮膚感染症、綠膿菌感染症、濕疹及皮膚炎、痤瘡",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -5487,17 +9351,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第011081號",
     "name_zh": "必汝爽水溶性軟膏０．１％",
     "name_en": "BENISON CREAM 0.1% \"GENTLE\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、接觸性皮膚炎、藥物性皮膚炎、過敏性皮膚炎、乾癬、苔癬、皮膚搔癢症、火傷、燙傷、濕疹性外耳道炎",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": false,
@@ -5505,17 +9377,48 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第041979號",
+    "name_zh": "必克敏乳膏",
+    "name_en": "BECLOMIN CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急慢性濕疹、小兒濕疹、脂漏性濕疹、濕疹性皮膚炎、接觸性皮膚炎、皮脂溢性皮膚炎、過敏性皮膚炎、？疹性皮膚炎、神經性皮膚炎、炎症性角化症、膿？症、蕁麻疹、凍傷、昆蟲刺傷。",
+    "ingredient": "BECLOMETHASONE DIPROPIONATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "NEOMYCIN (SULFATE)"
+    ],
+    "strength": "0.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Int J Mol Sci 2017 (PMC5666882)；Indian J Dermatol 2019 指引 (PMC6537677)"
   },
   {
     "license_no": "衛署藥製字第040778號",
     "name_zh": "永勝安黴能軟膏",
     "name_en": "EVEREST AMENON Ointment",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "髮癬菌、皮癬菌、酵母菌、黴菌、革蘭氏陽性菌及念珠狀菌感染所引起之皮膚病、指甲癬（灰指甲）、濕疹、汗斑、丘疹、牛皮癬、體癬、頭癬、股癬、鬚癬、尿布疹、擦疹、足癬（香港腳）。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5525,17 +9428,53 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第043249號",
+    "name_zh": "玉采乳膏〝溫士頓〞",
+    "name_en": "EASY CREAM \"WINSTON\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沉著，例如：伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）－接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑、職業病帶來的色素過度沉著、里耳氏黑色素沉著症（ＲＩＥＨＬ？Ｓ ＭＥＬＡＮＯＳＩＳ）、及疤痕的色素過度沉著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "TRETINOIN"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第044077號",
     "name_zh": "玉麗乳膏〝溫士頓〞",
     "name_en": "HUMIDY CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -5545,17 +9484,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第013647號",
     "name_zh": "甘德松親水性軟膏",
     "name_en": "GENTASONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;積層鋁塑軟管裝;;塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管裝;;積層鋁塑軟管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療過敏性及發炎性之皮膚病，如濕疹、皮膚搔癢症及皮膚炎",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -5565,17 +9512,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "1.EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第023674號",
     "name_zh": "皮可爽乳膏",
     "name_en": "ECONSONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;鋁軟管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁軟管裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5585,17 +9539,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第028578號",
     "name_zh": "皮立潔乳膏０．５公絲/公克（可洛貝他索）",
     "name_en": "PIRIGEN CREAM 0.5MG/MG (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、乾癬、濕疹、皮膚炎症（進行性指掌角皮症）苔癬、癢疹、掌蹠膿？症",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -5603,17 +9564,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049172號",
     "name_zh": "皮多欣乳膏",
     "name_en": "Betocin Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -5625,17 +9594,45 @@ window.STEROID_PRODUCTS = [
     "strength": "0.600000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains (薄荷) (eq. Betamethasone....0.5mg) 0.600000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第026858號",
+    "name_zh": "皮佳治乳膏０．２５公絲/公克（貝克每松）",
+    "name_en": "PROPADOM CREAM 0.25MG/GM (BECLOMETHASONE)\"N.C.P.\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹及皮膚炎、包括皮脂溢出性及日晒皮膚炎、牛皮癬、過敏性皮膚炎、包括單純苔癬、擦爛、盤狀紅斑性狼瘡",
+    "ingredient": "BECLOMETHASONE DIPROPIONATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Int J Mol Sci 2017 (PMC5666882)；Indian J Dermatol 2019 指引 (PMC6537677)"
   },
   {
     "license_no": "衛署藥製字第029439號",
     "name_zh": "立妥膚軟膏",
     "name_en": "LTOFLA OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、脂漏性濕疹、貨幣狀濕疹、接觸性皮膚炎、尋常性乾癬、異位性皮膚炎、圓形脫毛症、尋常性白斑（蕁麻疹樣苔癬、粟粒疹或小丘疹、固定蕁麻疹）",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -5643,17 +9640,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "內衛藥製字第010309號",
     "name_zh": "立確朗軟膏",
     "name_en": "DELTALON OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、暫時緩解皮膚搔癢",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -5667,17 +9673,50 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "GM",
     "strength_description": "EACH 100GM CONTAINS: 0.500000 GM",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第004836號",
+    "name_zh": "伐根水溶性軟膏",
+    "name_en": "PHAGEN CREAM",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "急、慢性濕疹皮膚炎、毛囊炎、尿布疹、汗？、接觸性皮膚炎、神經性皮炎、嬰兒濕疹、苔癬、乾癬、外耳炎、皮脂溢出性皮膚炎",
+    "ingredient": "DEXAMETHASONE PHOSPHATE (SODIUM)",
+    "is_combination": true,
+    "other_ingredients": [
+      "NEOMYCIN (SULFATE)"
+    ],
+    "strength": "",
+    "strength_unit": "GM",
+    "strength_description": "EACH GM CONTAINS: (0.0012GM) 0.001 GM",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037128號",
     "name_zh": "各宜乳膏0.5毫克/公克",
     "name_en": "EUCLOBE CREAM 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -5685,17 +9724,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (茉莉花香味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043983號",
     "name_zh": "吉時乳膏〝溫士頓〞",
     "name_en": "GRIST CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層管裝;;鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹（異位性、接觸性、脂漏性、毛囊性、彎曲處、創傷後感染性、錢幣形、壅滯性及嬰兒濕疹）、外陰搔癢、神經性皮炎、外耳炎、肛門搔癢及牛皮癬。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5707,17 +9753,83 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "內衛藥製字第003521號",
+    "name_zh": "好皮Ｐ．Ｔ．軟膏（外用）",
+    "name_en": "HAPPY P.T. OINTMENT (EXTERNAL USE)",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "管裝;;罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹、藥物疹、過敏性皮膚炎、蕁麻疹、皮膚搔癢症、一般創傷、蟲剌傷、擦傷、痤傷",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "TOCOPHEROL ACETATE ALPHA DL-",
+      "HEXACHLOROPHENE",
+      "CHLORPHENIRAMINE MALEATE",
+      "VITAMIN A"
+    ],
+    "strength": "300.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH 100GM CONTAINS: 300 300.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛部藥製字第058276號",
+    "name_zh": "好膚寧乳膏",
+    "name_en": "P.D.S. Cream",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝;;罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "接觸性皮膚炎、糜爛性皮膚炎、小兒濕疹、過敏性濕疹、神經性皮膚炎、凍傷、蕁麻疹、藥物性皮膚炎、感染性皮膚炎。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL",
+      "SULFANILAMIDE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第032882號",
     "name_zh": "守膚軟膏",
     "name_en": "SALIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "慢性異位性皮膚炎、神經性皮膚炎（單純苔癬）牛皮癬、濕疹、扁平苔癬、頭皮皮脂漏皮膚炎、汗皰、尋常性魚鱗癬等發炎症狀之解除。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -5727,17 +9839,26 @@ window.STEROID_PRODUCTS = [
     "strength": "",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.64MG)0.5 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038141號",
     "name_zh": "安利疤軟膏",
     "name_en": "AN-LIYO OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁軟管;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁軟管",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癢疹、癤瘡、皰疹、濕疹、膿皰炎",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -5748,17 +9869,81 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第008444號",
+    "name_zh": "安的新藥膏",
+    "name_en": "ANIESIN OINTMENT \"GREAT ASIA\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "香港腳、頑癬（繡球瘋）頭部白癬、顏面白癬、皮膚搔？症、皮膚黴菌病",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "UNDECYLENIC ACID",
+      "UNDECYLENATE ZINC",
+      "BENZOCAINE (ETHYL AMINOBENZOATE)",
+      "HEXACHLOROPHENE"
+    ],
+    "strength": "2.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2 2.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛部藥輸字第027927號",
+    "name_zh": "安思泰樂泡沫劑",
+    "name_en": "Enstilar 50 micrograms/g + 0.5 mg/g Cutaneous Foam",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "泡沫劑",
+    "package": "鋁罐瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "成人尋常性牛皮癬(psoriasis vulgaris)外用治療。",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CALCIPOTRIOL"
+    ],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each g contains: as dipropionate (0.643mg) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045667號",
     "name_zh": "安膚樂乳膏",
     "name_en": "ELISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "積層鋁塑軟管裝;;塑膠瓶裝;;鋁軟管裝;;塑膠軟管裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;積層鋁塑軟管裝;;鋁軟管裝;;塑膠軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢對緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -5766,17 +9951,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS:(原味) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第034821號",
     "name_zh": "安黴隆親水性乳膏",
     "name_en": "AMELON CREAM \"EVEREST\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "髮癬菌、皮癬菌、黴菌、革蘭氏陽性菌及念珠狀菌、感染所引起之皮膚病、指甲癬（灰指甲）濕疹、汗斑、丘疹、牛皮癬、體癬、頭癬、股癬、鬚癬、尿布疹、擦疹、足癬（香港腳）、念珠狀菌陰唇炎、龜頭炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5786,17 +9978,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH 1G CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第017634號",
     "name_zh": "百利環素親水軟膏",
     "name_en": "BAILYFUNG CREAM \"C.F.T.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療濕疹和其他過敏、感染及發炎性皮膚病",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -5808,17 +10008,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038047號",
     "name_zh": "百佳軟膏",
     "name_en": "BAIGA OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癢疹，癤瘡，皰疹，濕疹，膿皰炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -5829,17 +10038,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第025236號",
     "name_zh": "百達妥乳膏",
     "name_en": "BETATOL CREAM \"H.K.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療濕疹及其他過敏感染和發炎性皮膚炎。",
     "ingredient": "BETAMETHASONE 17-VALERATE",
     "is_combination": true,
@@ -5851,17 +10068,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第042696號",
     "name_zh": "百膚安乳膏",
     "name_en": "BEVAN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑，及濕疹或皮膚炎、去角質。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5873,17 +10097,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第039077號",
     "name_zh": "百賜安乳膏",
     "name_en": "BESTAN CREAM \"C.F.T.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -5893,17 +10125,48 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第041452號",
+    "name_zh": "艾尼乳膏",
+    "name_en": "ANNIE CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠罐裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）區間、手部、腹股溝之黴菌感染。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": ". 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第040796號",
     "name_zh": "艾美隆乳膏",
     "name_en": "TRIMALON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -5913,17 +10176,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS :(玫瑰味) 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046419號",
     "name_zh": "艾若膚 乳膏 0.1%",
     "name_en": "ELOFUTE CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -5931,17 +10200,49 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第043591號",
+    "name_zh": "艾迪乳膏",
+    "name_en": "ID CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間、手部、腹股溝之黴菌感染。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS(有香料) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第043920號",
     "name_zh": "克皮癬乳膏",
     "name_en": "CLOBEGEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -5952,17 +10253,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.643 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034966號",
     "name_zh": "克洛索０．０５％乳膏（可洛貝他索丙酸）〝成大〞",
     "name_en": "CLOSOL 0.05% CREAM (CLOBETASOL PROPIONATE) \"CHEN TA\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -5970,17 +10278,48 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第037240號",
+    "name_zh": "克疹乳膏",
+    "name_en": "CORTOLONE CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之徽菌感染症。",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第030838號",
     "name_zh": "克達爽乳膏0.5毫克/公克(可洛貝他索)",
     "name_en": "KOTASON CREAM 0.5MG/G (CLOBETASOL) \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -5988,17 +10327,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥輸字第026712號",
     "name_zh": "克樂膚乳膏",
     "name_en": "Clotrisone Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "適用於下列皮膚感染的局部治療：由紅色毛癬菌（TRICHOPHYTON RUB RUM）鬚瘡毛癬菌（TRICHOPHYTON MENTAGROPHYTES）絮狀表皮癬菌（EPIDERMOPHYTON FLOCCOSUM）大小芽胞菌（MICROSPORON CANIS）所引起之足癬、股癬、頭癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -6008,17 +10355,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037067號",
     "name_zh": "克膚炎乳膏",
     "name_en": "CLOFUSONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "適用於下皮膚感染的局部治療：紅色毛癬菌、鬚瘡毛癬菌、絮狀表皮癬菌、大小芽胞菌所引起之足癬、股癬、頭癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -6028,17 +10383,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "ECAH GM CNOTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036939號",
     "name_zh": "克膚軟膏",
     "name_en": "CENTICA OINTMENT \"ROYAL\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癢疹、癤瘡疹、疱疹、濕疹、膿疱炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -6049,17 +10413,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034912號",
     "name_zh": "克膚樂擦劑０．５毫克/公克（可洛貝他索）",
     "name_en": "Dermolex Lotion 0.5mg/g \"Purzer\" (Clobetasol)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、肩平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -6067,17 +10438,54 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAH CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第045038號",
+    "name_zh": "克膚癢乳膏",
+    "name_en": "C.H. CREAM",
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "HYDROCORTISONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058104號",
     "name_zh": "克適保軟膏",
     "name_en": "Calfine Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "尋常性牛皮癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -6087,17 +10495,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (Equiv. to Betamethasone 0.5mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第037580號",
     "name_zh": "克癬乳膏",
     "name_en": "CLOSONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;塑膠容器裝",
-    "drug_category": "",
+    "package": "塑膠容器裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬．",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -6107,17 +10523,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026968號",
     "name_zh": "克癬寧乳膏",
     "name_en": "KASANLIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "黴菌感染性濕疹、發炎性黴菌感染和由黴菌及革蘭氏陽性細菌混合感染的皮膚病",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -6127,17 +10550,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043215號",
     "name_zh": "克黴速乳膏〝信隆〞",
     "name_en": "CLOBE CREAM \"S.L.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -6147,17 +10578,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第030783號",
     "name_zh": "利膚可舒乳膏０．５毫克/公克（可洛貝他索）",
     "name_en": "MANNIN CREAM 0.5MG/G (CLOBETASOL) \"SHITEH\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -6165,17 +10603,49 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第038502號",
+    "name_zh": "利膚康黴乳膏",
+    "name_en": "B.&N. ISOCON-F CREAM \"SHITEH\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "軟管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第019362號",
     "name_zh": "妥達健乳膏",
     "name_en": "TODERMGEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "蕁麻疹、慢性濕疹、嬰兒性濕疹、銅幣性濕疹、脂漏性濕疹、異位性皮膚炎、類濕疹性皮膚炎、接觸性皮膚炎、神經性皮膚炎、牛皮癬、濕疹性乾癬、皮膚搔癢症",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -6187,17 +10657,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (Potency) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038712號",
     "name_zh": "妥膚定乳膏",
     "name_en": "TOPIDIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、（異位性、接觸性、脂漏性、毛囊性、彎曲處、創傷後感染性錢幣形、壅滯性及嬰兒濕疹）、外陰瘙癢、神經性皮炎、外耳炎、肛門瘙癢及牛皮癬",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -6209,17 +10686,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTANS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026792號",
     "name_zh": "妥膚欣乳膏0.5毫克/公克（氟欣諾能）",
     "name_en": "TOFUSIN CREAM 0.5MG/GM (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "尋常性白斑、圓形脫毛症、乾癬、濕疹、皮膚炎群（進行性指掌角化症、苔癬、放射線皮膚炎、日光皮膚炎）",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -6227,17 +10710,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第028546號",
     "name_zh": "妥膚淨（Ｒ）益潤膏０．５公絲/公克（氟欣諾能）",
     "name_en": "TOPSYM (R) EMOLLIENT 0.5MG/GM (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁軟管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;鋁軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹與皮膚炎、乾癬、掌蹠膿疱症、圓形脫毛症、癢疹",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -6245,17 +10734,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH 1.0GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第018063號",
     "name_zh": "妥膚淨乳膏（氟欣諾能）",
     "name_en": "TOPSYM CREAM (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "瓶裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急性濕疹、慢性濕疹、乳、小兒濕疹、脂漏性濕疹、貨幣狀濕疹、接觸性皮膚炎、異位性皮膚炎、尋常性乾癬、圓形脫毛症、尋常性白斑、掌蹠膿疱症、癢疹類（蕁麻疹樣苔癬、粟粒疹或小丘疹、固定蕁麻疹）",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -6263,17 +10758,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第029739號",
     "name_zh": "妥膚淨洗劑（氟欣諾能）",
     "name_en": "TOPSYM LOTION (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、皮膚炎（進行性指掌角皮症、女性顏面黑皮症、慢性單純苔癬、放射線皮膚炎、日光皮膚炎）癢疹（蕁麻疹樣苔癬、嬰兒苔癬、固定蕁麻疹）乾癬、掌蹠性膿疱症、圓形脫毛症、尋常性白斑",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -6281,17 +10782,23 @@ window.STEROID_PRODUCTS = [
     "strength": "",
     "strength_unit": "MG",
     "strength_description": "EACH 1G CONTAINS: (MICRONIZED) 0.5 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第018088號",
     "name_zh": "妥膚淨軟膏（氟欣諾能）",
     "name_en": "TOPSYM OINTMENT (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急性濕疹、慢性濕疹、乳、小兒濕疹、脂漏性濕疹、貨幣狀濕疹、接觸性皮膚炎、異位性皮膚炎、尋常性皮膚炎、尋常性乾癬、圓形脫毛症、尋常性白斑、掌蹠膿疱症、癢疹類（蕁麻疹樣苔癬、粟粒疹或小丘疹、固定蕁麻疹）",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -6299,17 +10806,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045595號",
     "name_zh": "宏美軟膏 0.1%",
     "name_en": "HONMET OINTMENT 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -6317,17 +10830,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
-    "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.1% 軟膏列為第 3 或 4 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第008765號",
     "name_zh": "快治能軟膏",
     "name_en": "KAZUIN OINTMENT \"YUNG CHI\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "軟管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -6337,17 +10859,77 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第035826號",
+    "name_zh": "快樂乳膏",
+    "name_en": "COLOR CREAM",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "鋁塑管裝;;鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沈著，例如伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）－接觸性皮膚炎，過敏性皮膚炎，雀斑，老 人斑職業病帶來的色素過度沈著，里耳氏黑色素沈著症（ＲＩＥＨＬ？Ｓ ＭＥＬＡＮＯＳＩＳ），及疤痕的色素過度沈著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "RETINOIC ACID (EQ TO TRETINOIN)(EQ TO VITAMIN A ACID)"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第013395號",
+    "name_zh": "快樂軟膏",
+    "name_en": "JOY OINTMENT",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹、尿布疹、嬰兒濕疹、汗疹、牛皮癬、神經性皮膚炎、皮脂溢出性皮膚炎、過敏性及接觸性皮膚炎",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "2.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2 2.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料未標示酯類（dipropionate 或 valerate），強度差異大，無法分級。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第037431號",
     "name_zh": "抑黴菌乳膏",
     "name_en": "INHFUNGUS CREAM \"CHEN TA\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -6357,17 +10939,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(1) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024993號",
     "name_zh": "抗皮寧乳膏０．５公絲（氟欣若能）",
     "name_en": "CAN-PEI-LEEN CREAM 0.5MG",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、接觸性皮膚炎、異位性皮膚炎、尋常性乾癬、圓形脫毛症、掌蹠膿？、癢疹類過敏性皮膚炎、陰部及肛門癢症、膿皮症、尋常性白斑",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -6375,17 +10963,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036771號",
     "name_zh": "抗疤治瘡乳膏",
     "name_en": "CENESONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癤瘡、癢疹、濕疹、皰疹、膿皰炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -6396,17 +10993,26 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥輸字第021369號",
     "name_zh": "抗得黴－Ｈ乳膏",
     "name_en": "CANDIPLAS H CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑；濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -6416,17 +11022,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032419號",
     "name_zh": "杏貝他健乳膏",
     "name_en": "Sinbeta derm cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "積層鋁管裝;;塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁管裝;;積層鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -6436,17 +11050,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(有香味) 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第040543號",
     "name_zh": "灼復健複方乳膏",
     "name_en": "SWIVAZIN-HN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癢疹、癤瘡、疱疹、濕疹、膿疱炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -6457,17 +11080,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041980號",
     "name_zh": "見達松乳膏",
     "name_en": "GENTASON CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹或皮膚炎、急救、預防及緩解皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -6477,17 +11108,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(一般配方) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第050035號",
     "name_zh": "貝他膚軟膏",
     "name_en": "Betacylic Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "慢性異位性皮膚炎、神經性皮膚炎(單純苔蘚)、牛皮癬、濕疹、扁平苔蘚、頭皮皮脂漏皮膚炎、汗皰、尋常性魚鱗癬等發炎症狀之解除。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -6497,17 +11136,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第045349號",
     "name_zh": "貝克軟膏",
     "name_en": "BESALIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、慢性異位性皮膚炎、神經性皮膚炎(單純苔癬)、濕疹扁平苔癬、汗庖、皮脂漏皮膚炎、尋常魚鱗癬等之發炎症狀解除。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -6517,17 +11164,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第042798號",
     "name_zh": "貝若菲液1毫克/公撮",
     "name_en": "BENOVATE SOLUTION 1MG/ML",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療頭皮部嚴重發炎。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": false,
@@ -6535,17 +11190,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: (1.21MG) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第045341號",
     "name_zh": "貝迪乳膏",
     "name_en": "BADINE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚炎、皮膚過敏及其他皮質類固醇具有療效之皮膚疾病。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -6555,17 +11218,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "(原味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045249號",
     "name_zh": "貝迪軟膏",
     "name_en": "BADINE OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚炎、皮膚過敏及其他皮質類固醇具有療效之皮膚疾病。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": false,
@@ -6573,17 +11244,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048692號",
     "name_zh": "貝特沙軟膏",
     "name_en": "Betasa Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、慢性異位性皮膚炎、神經性皮膚炎(單純苔癬)、扁平苔癬、濕疹、汗？、皮脂漏皮膚炎、尋常性魚鱗癬等之發炎症狀解除。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -6593,17 +11272,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： eq. to Betamethasone 0.5 mg 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第035055號",
     "name_zh": "貝莎克軟膏",
     "name_en": "BECYLIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "慢性異位性皮膚炎、神經性皮膚炎（單純苔癬）牛皮癬、濕疹、扁平苔癬、頭皮皮脂漏皮膚炎、汗皰、尋常性魚鱗癬等發炎症狀之解除。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -6613,17 +11300,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAION: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第011652號",
     "name_zh": "貝達松藥膏",
     "name_en": "BETTERSONE OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療過敏或發炎性之皮膚病如濕疹、皮膚搔癢症、皮膚炎、乾癬",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -6633,17 +11328,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM OF OINTMENT CONTAINS: 1 1.000000 MG",
-    "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 3,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036963號",
     "name_zh": "貝膚適乳膏",
     "name_en": "BENCOGEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠容器裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚癬、接觸性皮膚炎、異位性皮膚炎、皮膚溢出性皮膚炎、神經性皮膚炎、剝落性皮 膚炎、日曬皮膚炎。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -6653,17 +11356,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(無香料含薄荷) (EQ. TO BETAMETHASONE 0.5MG) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034353號",
     "name_zh": "佳利乳膏",
     "name_en": "METAGIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;塑膠軟管裝;;積層管裝",
-    "drug_category": "",
+    "package": "積層管裝;;塑膠罐裝;;塑膠軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染、濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -6674,17 +11385,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第021845號",
     "name_zh": "佳膚乳膏",
     "name_en": "BEAUTYSKIN CREAM \"ROYAL\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急性濕疹、慢性濕疹、嬰兒性濕疹、銅幣狀濕疹、脂漏性濕疹、異位性皮膚炎、類濕疹性皮膚炎、接觸性皮膚炎、神經性皮膚炎、牛皮癬、濕疹性乾癬、皮膚搔癢症、急性蕁麻疹",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -6695,17 +11414,105 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第037354號",
+    "name_zh": "使立安濕癬乳膏",
+    "name_en": "SLICKAN CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠罐裝;;鋁管裝;;塑膠軟管裝;;積層管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛署藥製字第007167號",
+    "name_zh": "固爾膚軟膚",
+    "name_en": "KONIF OINTMENT \"CHEN TA\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "過敏性皮膚炎、各種皮膚搔癢症、濕疹、藥物疹",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL",
+      "L-MENTHOL",
+      "ZINC OXIDE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "內衛藥製字第016343號",
+    "name_zh": "奇黴素軟膏",
+    "name_en": "PAPAMYCIN OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "瓶裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染、濕疹或皮膚炎。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORAMPHENICOL",
+      "NEOMYCIN SULFATE"
+    ],
+    "strength": "3.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 3 3.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第032534號",
     "name_zh": "宜皮康乳膏",
     "name_en": "EPICON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮黴菌群、酵母菌群及霉菌群所引起感染症、真菌群併發性濕疹、尿布疹、輪廓性濕疹、頑癬、擦爛、毛髮、癬菌性毛囊炎、鬚瘡、香港腳、汗斑、以及由真菌和革蘭氏陽性菌混合感染之皮膚諸症",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -6715,17 +11522,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第007728號",
     "name_zh": "宜而爽軟膏",
     "name_en": "YIRU SUN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;罐裝;;管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急、慢性濕疹、嬰兒濕疹、貨幣狀濕疹、脂漏性濕疹、接觸性皮膚炎、藥物性皮膚炎、異位性皮膚炎、皮膚搔癢症、嬰兒苔癬、尋麻疹、凍傷、紅皮症、乾癬、蚊蟲咬傷",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -6735,17 +11551,24 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第040149號",
     "name_zh": "宜蒂乳膏",
     "name_en": "E.T. CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -6755,17 +11578,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第030465號",
     "name_zh": "怡皮爽液（貝皮質醇）",
     "name_en": "EPISONE SOLUTION (BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、接觸性皮膚炎、過敏性皮膚炎、神經性皮膚炎、異位性皮膚炎、牛皮癬、蕁麻疹、脂漏性皮膚炎",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": false,
@@ -6773,17 +11604,52 @@ window.STEROID_PRODUCTS = [
     "strength": "",
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: (1.2MG) 1.0 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛部藥製字第060214號",
+    "name_zh": "抹得安乳膏",
+    "name_en": "MO-DE-AN Cream",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "鋁軟管裝;;PP 塑膠瓶裝 (polypropylene)",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚病患的症狀。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE",
+      "LIDOCAINE"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each g contains: 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第023662號",
     "name_zh": "易可舒乳膏",
     "name_en": "ECOSONE CREAM \"BOWLIN\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性、黴菌性、輪廓性濕疹、頑癬、環狀？疹、毛髮癬菌性毛囊炎、鬚瘡",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -6793,17 +11659,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043027號",
     "name_zh": "易立潔乳膏",
     "name_en": "ELVIS CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹、皮膚炎、尿布疹及昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -6815,17 +11689,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.214000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.214 1.214000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第060476號",
     "name_zh": "易得安減黴乳膏",
     "name_en": "Ether-An Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性黴菌病、輪廓性濕疹、頑癬、環狀疱疹、毛髮癬菌性毛囊炎、鬚瘡。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -6835,17 +11716,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第031096號",
     "name_zh": "易得安濕癬乳膏",
     "name_en": "VIGORDONOR CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "積層管裝;;塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;積層管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬及體癬",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -6855,17 +11744,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第050085號",
     "name_zh": "易得寧乳膏",
     "name_en": "Yidening Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝;;積層管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝;;積層管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "過敏性皮膚病和細菌或黴菌所引起的皮膚感染症。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -6876,17 +11773,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each Gram Contains： 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第048746號",
     "name_zh": "易麗膚泡沫液",
     "name_en": "Belux Foaming Solutiom",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "鋁罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、接觸性皮膚炎、過敏性皮膚炎、神經性皮膚炎、異位性皮膚炎、牛皮癬、蕁麻疹、脂漏性皮膚炎。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": false,
@@ -6894,17 +11799,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029722號",
     "name_zh": "欣富爾可寧乳膏0.5毫克/公克",
     "name_en": "FLUCONIN S CREAM 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "罐裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、乾癬、進行性指掌角化症、苔癬、放射線皮膚炎、日光皮膚炎、蕁麻疹樣苔癬、蕁麻疹、掌蹠性膿？症、圓形脫毛症、尋常性白斑、女性顏面黑皮症",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -6912,17 +11823,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043981號",
     "name_zh": "欣膚淨乳膏",
     "name_en": "NEOCOMB CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、（異位性、接觸性、脂漏性、毛囊性、彎曲處、創傷後感染性錢幣形、壅滯性及嬰兒濕疹）、外陰瘙癢、神經性皮炎、外耳炎、肛門瘙癢及牛皮癬。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -6934,17 +11852,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(有香料): 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045069號",
     "name_zh": "欣膚樂乳膏 0.1%",
     "name_en": "EVERSONE CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;盒裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝;;盒裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -6952,17 +11876,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023012號",
     "name_zh": "欣適聯乳膏",
     "name_en": "SINSODERM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁軟管裝;;鋁塑管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染、治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -6973,18 +11905,26 @@ window.STEROID_PRODUCTS = [
     ],
     "strength": "0.500000",
     "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049710號",
     "name_zh": "治菌好親水性乳膏",
     "name_en": "Sohouo Hydrophilic Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -6995,38 +11935,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： (eq. to Betamethasone 0.5mg) 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥輸字第025103號",
-    "name_zh": "治膚康乳膏",
-    "name_en": "Tamicort Cream",
-    "aliases": [],
-    "dosage_form": "乳膏劑",
-    "package": "鋁管裝",
-    "drug_category": "",
-    "indication": "治療敏感性皮膚和細菌或黴菌所引起之皮膚病感染症。",
-    "ingredient": "BETAMETHASONE DIPROPIONATE",
-    "is_combination": true,
-    "other_ingredients": [
-      "CLOTRIMAZOLE",
-      "GENTAMICIN SULFATE"
-    ],
-    "strength": "0.640000",
-    "strength_unit": "MG",
-    "strength_description": "Each gm contains: (eq. to Betamethasone 0.5mg) 0.640000 MG",
-    "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036031號",
     "name_zh": "治膚寧乳膏",
     "name_en": "BEFUMED CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -7036,17 +11963,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第059706號",
     "name_zh": "泡癒速 乳膏",
     "name_en": "ACYCLO-H Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;塑膠軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "用於成人及青少年(12歲(含)以上)復發性唇疱疹的早期治療",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -7056,17 +11992,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "每gm中含： 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026155號",
     "name_zh": "炎康乳膏",
     "name_en": "ECONAT CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝;;積層管裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝;;積層管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性黴菌病、輪廓性濕疹、頑癬、環狀？疹、毛髮癬菌性毛囊炎、鬚瘡",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7076,17 +12019,47 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第042080號",
+    "name_zh": "育麗素軟膏",
+    "name_en": "EURAXIL OINTMENT",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "管裝;;罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎",
+    "ingredient": "PREDNISONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "所查的分級表未收載此成分的外用製劑。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第046540號",
     "name_zh": "芙美爽乳膏 1毫克/公克",
     "name_en": "FUMESONE CREAM 1MG/GM",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -7094,17 +12067,52 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第043628號",
+    "name_zh": "芙蓉霜乳膏",
+    "name_en": "FURON CREAM",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沉著，例如伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）、接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑、職業病帶來色素過度沉著、里耳氏黑色素沉著症（ＲＩＥＨＬＳ ＭＥＬＡＮＯＳＩＳ）及疤痕的色素過度沉著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "TRETINOIN"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第059404號",
     "name_zh": "金-雅可寧軟膏",
     "name_en": "G-ARCOLIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如：足癬 (香港腳)、股癬、汗斑、濕疹或皮膚炎。急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -7116,17 +12124,103 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains:(茉莉花香味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第043914號",
+    "name_zh": "保艾乳膏",
+    "name_en": "TICARE CERAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: (MICRONIZED) 1 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "內衛藥製字第012173號",
+    "name_zh": "保你明軟膏",
+    "name_en": "PAONIMIN OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急慢性濕疹、金錢狀濕疹、滲出性濕疹及其合併感染症、皮脂溢出性濕疹、過敏性皮膚炎、藥物性皮膚炎、皮膚搔癢症、蕁麻疹、小兒濕疹、紅斑疹",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE"
+    ],
+    "strength": "5.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "內衛藥製字第013507號",
+    "name_zh": "保利通軟膏",
+    "name_en": "PRESOLON OINTMENT \"CBC\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "化膿性潰瘍、濕疹、過敏性皮膚炎、濕疹樣皮膚炎",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "NEOMYCIN SULFATE",
+      "CHLORPHENIRAMINE MALEATE"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第049418號",
     "name_zh": "保康美乳膏",
     "name_en": "Pocommi Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹：(異位性、接觸性、脂漏性、毛囊性、彎曲處、創傷後感染、錢幣型、壅滯性及嬰兒濕疹)、外陰搔癢、神經性皮膚炎、外耳炎、肛門搔癢及牛皮癬。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7138,17 +12232,104 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each Gm contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "內衛藥製字第011680號",
+    "name_zh": "保您康藥膏",
+    "name_en": "PRENICOL OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹、細菌性炎症、感染性皮膚炎",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORAMPHENICOL"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第039001號",
+    "name_zh": "保舒寧乳膏",
+    "name_en": "BAOSHU Cream",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠軟管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "NITROFURAZONE",
+      "LIDOCAINE"
+    ],
+    "strength": "2.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2 2.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "內衛藥製字第010966號",
+    "name_zh": "保膚多寧軟膏",
+    "name_en": "POFUTONIN OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第041983號",
     "name_zh": "保膚克乳膏0.25毫克/公克（丙酮氟洛皮質醇）",
     "name_en": "POFUCO CREAM 0.25MG/GM (FLUOCINOLONE ACETONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -7156,17 +12337,78 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
+  },
+  {
+    "license_no": "衛部藥輸字第026191號",
+    "name_zh": "冠保鎮癢消炎液",
+    "name_en": "SNOW ORIGIN EX LOTION A",
+    "aliases": [],
+    "dosage_form": "外用液劑",
+    "package": "塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "搔癢、昆蟲咬傷、蕁麻疹、過敏性皮膚炎、各種皮膚搔癢症",
+    "ingredient": "Prednisolone Valerate Acetate",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL",
+      "L-MENTHOL",
+      "DL-CAMPHOR",
+      "Isopropylmethylphenol"
+    ],
+    "strength": "1.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each mL contains: 1.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛部藥輸字第026885號",
+    "name_zh": "冠保鎮癢消炎軟膏",
+    "name_en": "SNOW ORIGIN EX OINTMENT",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "Prednisolone Valerate Acetate",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON",
+      "TOCOPHEROL ACETATE",
+      "Isopropylmethylphenol"
+    ],
+    "strength": "0.150000",
+    "strength_unit": "GM",
+    "strength_description": "Each 100g contains: 0.150000 GM",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第012999號",
     "name_zh": "勇皮親水性軟膏",
     "name_en": "BETA CORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "蕁麻疹、慢性濕疹、嬰兒濕疹、銅幣狀濕疹、脂漏性濕疹、異位性皮膚炎、類濕疹性皮膚炎、接觸性皮膚炎、神經性皮膚炎、牛皮癬、濕疹性乾癬、急性 麻疹、皮膚搔癢症",
     "ingredient": "BETAMETHASONE 17-VALERATE",
     "is_combination": true,
@@ -7177,17 +12419,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第043936號",
     "name_zh": "勇膚乳膏",
     "name_en": "YUFO CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢、濕疹、去角質。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7199,17 +12448,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛部藥輸字第026171號",
     "name_zh": "威若美得乳膏0.1%",
     "name_en": "Vizomet cream 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -7217,17 +12472,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041797號",
     "name_zh": "威聯乳膏",
     "name_en": "WOLEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管;;塑膠軟管裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;塑膠軟管裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "蕁麻疹、濕疹、皮膚炎、牛皮癬、乾癬、皮膚搔癢。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -7239,17 +12502,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "原配方EACH GM CONTAINS: 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥輸字第022938號",
     "name_zh": "帝普健乳膏",
     "name_en": "DIPROGENTA CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚癬、接觸性皮膚炎、異位性皮膚炎、皮膚溢出性皮膚炎、神經性皮膚炎、剝落性皮膚炎、日曬皮膚炎。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -7259,17 +12530,78 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第037039號",
+    "name_zh": "思爾媚乳膏",
+    "name_en": "SUMAY CREAM",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠容器裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沈著，例如伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）－接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑、職業病帶來色素過度沈著、里耳氏黑色素沈著症（ＲＩＥＨＬ？Ｓ ＭＥＬＡＮＯＳＩＳ）及疤痕的色素過度沈著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "RETINOIC ACID (EQ TO TRETINOIN)(EQ TO VITAMIN A ACID)"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥輸字第025013號",
+    "name_zh": "柔倍絲藥用頭皮洗劑 500 μg/g",
+    "name_en": "Clobex 500μg/g shampoo",
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
+    "dosage_form": "洗髮劑",
+    "package": "瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "局部性治療成人之中度頭皮乾癬。",
+    "ingredient": "CLOBETASOL PROPIONATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "500.000000",
+    "strength_unit": "ug",
+    "strength_description": "Each gram contains： 500.000000 ug",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 1,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第059264號",
     "name_zh": "柔緹淨乳膏",
     "name_en": "Ucort Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管裝;;PP 塑膠瓶裝 (polypropylene)",
-    "drug_category": "",
+    "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -7279,17 +12611,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第013894號",
     "name_zh": "氟欣諾隆水溶性軟膏",
     "name_en": "FLUOCINOLONE CREAM \"CHIUANN FENG TARNG\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "罐裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急、慢性濕疹、乳兒濕疹、脂漏性疹、過敏性濕疹、異位性濕疹、接觸性皮膚炎、藥物性皮膚炎、乾癬、神經性皮膚炎、皮膚搔癢症、苔癬、昆蟲刺螫症、濕疹性外耳道炎",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -7297,17 +12636,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第032434號",
     "name_zh": "洋洋軟膏",
     "name_en": "YUNG-YUNG OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -7318,17 +12666,24 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第028254號",
     "name_zh": "洛濕康乳膏",
     "name_en": "LOSUCON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "蕁麻疹、濕疹、嬰兒性濕疹、異位性皮膚炎、黴菌性皮膚炎、接觸性皮膚炎、神經性皮膚炎、濕疹性乾癬及皮膚搔癢症",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7338,17 +12693,51 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第044413號",
+    "name_zh": "活力白乳膏",
+    "name_en": "HOLIP CREAM",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠軟管裝;;玻璃瓶裝;;鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沉著，例如：伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）、接觸性皮膚炎、雀斑、老人斑、職業病帶來的色素過度沉著、里耳氏黑色素沉著症（ＲＩＥＨＬ’Ｓ ＭＥＬＡＮＯＳＩＳ）及疤痕的色素過度沉著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "TRETINOIN"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS:(原味) 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048085號",
     "name_zh": "派頓皮特康乳膏",
     "name_en": "Patroncort Cream \"Patron\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -7356,17 +12745,52 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
+  },
+  {
+    "license_no": "衛部藥製字第061794號",
+    "name_zh": "疥止癢乳膏",
+    "name_en": "Scaxenan Cream",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CROTAMITON"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "Each Gm Contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041661號",
     "name_zh": "疥好乳膏 〝十全〞",
     "name_en": "CRO CREAM \"S.C.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急慢性濕疹、脂漏性濕疹、接觸性皮膚炎、異位性皮膚炎、皮膚搔癢症、神經性皮膚炎、 蕁痲疹。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -7376,17 +12800,25 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043621號",
     "name_zh": "美西吉乳膏",
     "name_en": "B.C.G. CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -7397,17 +12829,51 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "無香料含薄荷EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第011097號",
+    "name_zh": "美的皮藥膏",
+    "name_en": "BITEPY OINTMENT",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "火傷外部防止化膿、皮膚粘膜之化膿性疾患、濕疹、蕁麻疹",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "PYRIDOXINE HCL"
+    ],
+    "strength": "0.050000",
+    "strength_unit": "GM",
+    "strength_description": "EACH 100GM CONTAINS: 0.05 0.050000 GM",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043962號",
     "name_zh": "美姬乳膏",
     "name_en": "B G CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑、濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -7419,17 +12885,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.610000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(有香料): (eq to Betamethasone 0.5 mg) 0.610000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥輸字第016738號",
     "name_zh": "美樂得蒙乳膏",
     "name_en": "MEDODERMONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -7437,17 +12910,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥輸字第016732號",
     "name_zh": "美樂得蒙軟膏",
     "name_en": "MEDODERMONE OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -7455,17 +12935,51 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第038010號",
+    "name_zh": "美膚樂乳膏",
+    "name_en": "REMELONE CREAM",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠軟管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沈著，例如伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）、接觸性皮膚炎、雀斑、老人斑、職業病帶來的色素過度沈著、里耳氏黑色素沈著症（ＲＩＥＨＬ？Ｓ ＭＥＬＡＮＯＳＩＳ）及疤痕的色素過度沈著",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "RETINOIC ACID (EQ TO TRETINOIN)(EQ TO VITAMIN A ACID)"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045388號",
     "name_zh": "倍可舒軟膏",
     "name_en": "BECLOSOL OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、扁平苔癬、牛皮癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -7473,17 +12987,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045205號",
     "name_zh": "倍可舒凝膠",
     "name_en": "BECLOSOL GEL",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用凝膠劑",
-    "package": "塑膠罐裝;;塑膠管裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、扁平苔癬、牛皮癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -7491,17 +13012,50 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第057229號",
+    "name_zh": "倍可舒頭皮洗劑0.5毫克/公克",
+    "name_en": "Beclosol Wash Shampoo 0.5mg/g",
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
+    "dosage_form": "洗髮劑",
+    "package": "塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "局部性治療成人之中度頭皮乾癬。",
+    "ingredient": "CLOBETASOL-17-PROPIONATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 1,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045289號",
     "name_zh": "倍立克軟膏",
     "name_en": "BETASALIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "慢性異位性皮膚炎、神經性皮膚炎、(單純苔癬)、牛皮癬、濕疹、扁平苔癬、頭皮皮脂漏皮膚炎、汗皰、尋常性魚鱗癬等發炎症狀之解除。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -7511,17 +13065,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049652號",
     "name_zh": "倍克健乳膏",
     "name_en": "Trisec Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -7532,17 +13094,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045340號",
     "name_zh": "倍宜乳膏",
     "name_en": "BASOL CREAM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -7550,17 +13119,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(原味) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045337號",
     "name_zh": "倍宜軟膏",
     "name_en": "BASOL OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -7568,17 +13144,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(原味)： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第044919號",
     "name_zh": "倍絡宜乳膏０．５毫克／公克(可洛貝他索)",
     "name_en": "BELOLIN CREAM 0.5MG/GM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;積層鋁塑軟管裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠瓶裝;;積層鋁塑軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "生皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -7586,17 +13169,49 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "處方1 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛部藥製字第061519號",
+    "name_zh": "倍絡宜洗髮精 500 μg/g",
+    "name_en": "Belolin Shampoo 500 μg/g",
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
+    "dosage_form": "洗髮劑",
+    "package": "瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "局部性治療成人之中度頭皮乾癬。",
+    "ingredient": "CLOBETASOL PROPIONATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each gram contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 1,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045105號",
     "name_zh": "倍絡宜軟膏０．５毫克/公克(可洛貝他索)",
     "name_en": "BELOLIN OINTMENT 0.5MG/GM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -7604,17 +13219,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058221號",
     "name_zh": "倍舒宜乳膏",
     "name_en": "Pesulin Cream",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -7622,17 +13244,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第027519號",
-    "name_zh": "倍達健親水性軟膏",
+    "name_zh": "倍達健親水性乳膏",
     "name_en": "BETAGEN CREAM",
-    "aliases": [],
-    "dosage_form": "軟膏劑",
-    "package": "罐裝;;管裝",
-    "drug_category": "",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹（異位性、小兒錢幣形）皮膚搔癢症、接觸性皮炎、皮脂溢出性皮炎、神經性皮炎、擦爛、傳染性膿痂疹、化膿性皮疹、燙傷、癰、癤乾癬",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -7642,17 +13272,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029279號",
     "name_zh": "倍達舒乳膏（可洛貝他索）",
     "name_en": "BESTASOL CREAM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、扁平苔癬、牛皮癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -7660,35 +13297,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(清涼配方): 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第029279號",
-    "name_zh": "倍達舒乳膏（可洛貝他索）",
-    "name_en": "BESTASOL CREAM (CLOBETASOL)",
-    "aliases": [],
-    "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
-    "indication": "濕疹、扁平苔癬、牛皮癬、盤狀紅斑性狼瘡",
-    "ingredient": "CLOBETASOL-17-PROPIONATE",
-    "is_combination": false,
-    "other_ingredients": [],
-    "strength": "0.500000",
-    "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS(勁涼配方): 0.500000 MG",
-    "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043913號",
     "name_zh": "倍膚寧凝膠０．０５％〝信隆〞",
     "name_en": "BEFURINE GEL 0.05% \"S.L.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用凝膠劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -7696,17 +13322,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第008678號",
     "name_zh": "倍賜爽水溶性軟膏",
     "name_en": "BETASON CREAM \"LITA\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "表在性皮膚感染症、綠膿菌感染症、一般濕疹、及各種皮膚炎、化膿性皮疹、痤瘡、牛皮癬、蕁麻疹、乾癬、苔癬及火傷、燙傷之感染",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -7716,17 +13350,48 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第038159號",
+    "name_zh": "宴膚乳膏",
+    "name_en": "AZOL-CORT CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠罐裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第037187號",
     "name_zh": "恩－福新乳膏",
     "name_en": "NEO-FLUOCIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;塑膠容器裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7736,17 +13401,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(有香料) 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛部藥製字第059064號",
     "name_zh": "悅潤慕斯液0.5毫克/公克",
     "name_en": "Eczeq Foaming Solution 0.5mg/gm",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用液劑",
     "package": "鋁罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -7754,17 +13426,48 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第023631號",
+    "name_zh": "特膚康乳膏（氟克諾隆）",
+    "name_en": "TOPICON CREAM (FLUCLOROLONE)",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠軟管裝;;鋁管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "接觸性、異位性、溢脂性皮膚炎（濕疹）及牛皮癬",
+    "ingredient": "FLUCLORONIDE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第034668號",
     "name_zh": "疹益乳膏",
     "name_en": "ECZEM CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑；溼疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -7774,17 +13477,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.0 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第027166號",
     "name_zh": "益可膚乳膏",
     "name_en": "ECOFU CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠管裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7794,17 +13504,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045851號",
     "name_zh": "益四聯乳膏",
     "name_en": "IN-QUADEICREN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "溼疹(異位性、接觸性、脂漏性、毛囊性、彎曲性、創傷後感染性、錢幣形、壅滯性及嬰兒濕疹)、外陰搔癢、神經性皮炎、外耳炎、肛門搔癢及牛皮癬。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7816,17 +13533,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026906號",
     "name_zh": "益必爽乳膏",
     "name_en": "EPISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7836,17 +13560,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024571號",
     "name_zh": "益皮康乳膏",
     "name_en": "EPARCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "由真菌群、酵母菌群、黴菌群感染所引起之皮膚病",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7856,17 +13587,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第059753號",
     "name_zh": "益皮康乳膏",
     "name_en": "Epicort Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性黴菌病、輪廓性濕疹、頑癬、環狀疱疹、毛髮癬菌性毛囊炎、鬚瘡。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7876,17 +13614,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第040780號",
     "name_zh": "益皮膚乳膏",
     "name_en": "EPIFU CREAM \"SENTAI\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁箔袋盒裝;;塑膠容器裝",
-    "drug_category": "",
+    "package": "塑膠容器裝;;鋁箔袋盒裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7896,17 +13641,48 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第049883號",
+    "name_zh": "益柔軟膏",
+    "name_en": "Softnsupple Ointment",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急慢性之發炎、皮膚疾患、角質化、濕疹、過敏性皮炎、苔癬、牛皮癬、扁平苔癬、慢性紅斑狼瘡、手掌和腳掌膿&#30129;症、魚鱗癬。",
+    "ingredient": "FLUMETHASONE PIVALATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "SALICYLIC ACID"
+    ],
+    "strength": "0.200000",
+    "strength_unit": "MG",
+    "strength_description": "Each gram contains： 0.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "文獻不一致：0.02% 有列為弱效，也有列為中效，此處採較強分級。",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第024610號",
     "name_zh": "益寧乳膏",
     "name_en": "ECONIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚炎、濕疹、香港腳、汗斑、紅癬、灰指甲、手癬、腹股溝癬、念珠菌性陰道炎、頑癬、膿？性濕疹",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7916,8 +13692,12 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049274號",
@@ -7925,8 +13705,8 @@ window.STEROID_PRODUCTS = [
     "name_en": "FLUSONE CREAM 0.05%",
     "aliases": [],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎及搔癢症狀，如：溼疹，包括異位性、初期和盤狀溼疹；結節性癢疹；乾癬(不包括廣泛性板塊之乾癬)、神經性皮膚炎，包括單純苔蘚、扁平苔蘚、脂漏性皮膚炎、接觸性過敏反應、圓盤狀紅斑性狼瘡、一般性紅皮症全身類固醇治療之輔助治療、螯刺症、汗疹(痱子)。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -7934,17 +13714,48 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第032881號",
+    "name_zh": "益膚隆乳膏",
+    "name_en": "E.F. CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS(櫻花香): 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第047999號",
     "name_zh": "益癬淨乳膏",
     "name_en": "Esanzine Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7954,17 +13765,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043003號",
     "name_zh": "祛膚敏乳膏〝溫士頓〞",
     "name_en": "CHU-FU CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠罐裝;;塑膠軟管裝;;塑膠罐裝;;塑膠罐裝;;積層管裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;積層管裝;;塑膠罐裝;;塑膠罐裝;;鋁管裝;;塑膠軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "過敏性皮膚病和細菌或黴菌所引起的皮膚感染症。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -7975,17 +13794,53 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第040475號",
+    "name_zh": "祛癢舒軟膏",
+    "name_en": "CHIUH-YEANG-SHU OINTMENT \"N.C.P\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "蕁麻疹、濕疹、過敏性皮膚炎。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE",
+      "HEXACHLOROPHENE",
+      "LIDOCAINE"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": ". 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第024253號",
     "name_zh": "祛黴速乳膏",
     "name_en": "CHUMEISU Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -7995,17 +13850,68 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第032898號",
+    "name_zh": "祝好乳膏0.5毫克/公克（可洛貝他松）",
+    "name_en": "GOODLUCK CREAM 0.5MG/GM (CLOBETASONE)",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度濕疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛署藥製字第032897號",
+    "name_zh": "祝好軟膏0.5毫克/公克（可洛貝他松）",
+    "name_en": "GOODLUCK OINTMENT 0.5MG/GM (CLOBETASONE)",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "鋁管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度濕疹、脂漏性皮炎、其他對類固醇有反應的皮膚疾患",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第035788號",
     "name_zh": "納新淨乳膏",
     "name_en": "NYCINDIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "淺表性細菌感染、淺性念珠菌及（或）細菌感染、或併發之皮膚炎（如異位性、濕疹樣、錢幣形、接觸性、滲出性、皮脂溢出性、濕疹、神經性皮膚炎）、外耳炎、創傷後感染性濕疹、牛皮癬、靜脈瘤濕疹、嬰兒濕疹。",
     "ingredient": "TRIAMCINOLONE (ACETONIDE)",
     "is_combination": true,
@@ -8017,17 +13923,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041633號",
     "name_zh": "除敏炎外用液０．１％（戊酸貝皮質醇）〝井田〞",
     "name_en": "BETASONE SOLUTION 01.% (BETAMETHASONE VALEARATE) \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、接觸性皮膚炎、過敏性皮膚炎、神經性皮膚炎、異位性皮膚炎、牛皮癬、蕁麻疹、脂漏性皮膚炎。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": false,
@@ -8035,17 +13949,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041672號",
     "name_zh": "除黴乳膏〝井田〞",
     "name_en": "ZUME CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "皮膚因真菌群或念珠菌種所引起之皮膚感染症。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -8055,17 +13978,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032319號",
     "name_zh": "健特膚乳膏",
     "name_en": "GENTADERM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝;;鋁塑管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "皮膚癬、接觸性皮膚炎、異位性皮膚炎、皮膚溢出性皮膚炎、神經性皮膚炎、剝落性皮膚炎、日晒皮膚炎",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -8075,17 +14006,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第035968號",
     "name_zh": "健膚爽乳膏",
     "name_en": "QUARDISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "軟管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑、濕疹或皮膚炎。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -8097,17 +14036,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048461號",
     "name_zh": "健膚舒乳膏",
     "name_en": "Molison Cream",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -8115,17 +14060,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each Gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第018322號",
     "name_zh": "健膚隆親水軟膏",
     "name_en": "GENDERON CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、反膚炎、皮膚搔癢症、癢疹群、蟲刺傷、乾癬、粃糠疹、紅斑症、紅皮症、藥疹、中毒疹、圓形脫毛症、熱傷（瘢痕）火傷、刀傷、凍瘡、天疱瘡、傳染性膿痂疹、化膿性皮疹、痔核、苔癬",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -8135,17 +14088,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023133號",
     "name_zh": "康可麗乳膏",
     "name_en": "EXTRACOMB CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁塑管裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;鋁塑管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、過敏性和發炎性皮膚病、細菌、黴菌之感染症",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -8157,17 +14117,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043284號",
     "name_zh": "康康消炎乳膏",
     "name_en": "TEINA CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠容器裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠容器裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癤瘡、癢疹、濕疹、皰疹、膿皰炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -8178,17 +14147,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第031063號",
     "name_zh": "康淨膚軟膏",
     "name_en": "KANFU CREAM \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "溼疹(異位性、接觸性、濕脂性、毛囊性、彎曲性、創傷後感染性、錢幣形、壅滯性及嬰兒性濕疹)、外陰搔癢、神經性皮炎、外耳炎、肛門搔癢及牛皮癬。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -8200,17 +14176,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第052539號",
     "name_zh": "康衛四聯乳膏",
     "name_en": "Fourcom Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。治療皮膚表淺性黴菌感染，如：足癬(香港腳)、股癬。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -8222,17 +14206,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第050094號",
     "name_zh": "康黴淨乳膏",
     "name_en": "Contrizol Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療敏感性皮膚病和細菌或黴菌所引起之皮膚感染症。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -8243,17 +14235,54 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： (Equiv. to Betamethasone 0.5mg ) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "內衛藥製字第010302號",
+    "name_zh": "強力抗癢軟膏",
+    "name_en": "KANGYAN-S OINTMENT \"W.T.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急、慢性濕疹、皮膚炎、皮膚搔癢症、蕁麻疹、陰囊濕疹（繡球瘋）、蚊蟲咬剌傷",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL",
+      "DL-METHYLEPHEDRINE HCL",
+      "CAMPHOR",
+      "MENTHOL"
+    ],
+    "strength": "2.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥輸字第022648號",
     "name_zh": "得克膚軟膏",
     "name_en": "DERMACOMBIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "異位性濕疹、接觸性濕疹、毛囊性濕疹、外陰瘙癢、錢幣形濕疹、創傷後感染性濕疹、漏脂性濕疹、神經性皮炎、嬰兒濕疹、外耳炎、肛門瘙癢、牛皮癬、彎曲處濕疹、壅滯性濕疹。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -8265,17 +14294,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH G CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第031978號",
     "name_zh": "得治黴乳膏",
     "name_en": "TRINAZOLE CREAM \"YUNG CHI\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;塑膠罐裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;塑膠罐裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性、黴菌性、輪廓性濕疹、頑癬、環狀？疹、毛髮癬菌性毛囊炎、鬚瘡",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -8285,17 +14321,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第050078號",
     "name_zh": "得美康乳膏",
     "name_en": "Dermaca Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;塑膠瓶裝;;塑膠瓶裝;;塑膠瓶裝;;鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;塑膠瓶裝;;塑膠瓶裝;;鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -8305,17 +14349,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047596號",
     "name_zh": "得美膚軟膏",
     "name_en": "Dermofute Ointment",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠瓶裝;;積層管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;積層管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "消炎、抗過敏。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -8323,17 +14374,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048225號",
     "name_zh": "得倍舒軟膏0.05%",
     "name_en": "Debesol Ointment 0.05%",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠罐裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "溼疹、牛皮癬、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -8341,17 +14399,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058603號",
     "name_zh": "得益淨軟膏",
     "name_en": "Daichiu ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "尋常性牛皮癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -8361,17 +14427,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (eq. to Betamethasone 0.5mg) 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第058409號",
     "name_zh": "得益淨凝膠",
     "name_en": "Daichiu gel",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用凝膠劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "治療頭皮牛皮癬 治療非頭皮部位之輕度至中度尋常性牛皮癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -8381,17 +14455,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.643000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (Betamethasone 0.5mg) 0.643000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第048358號",
     "name_zh": "得舒康乳膏0.25%",
     "name_en": "Desosone Cream 0.25%",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、燒傷、曬傷、昆蟲咬傷等皮膚感染症。",
     "ingredient": "DESOXIMETASONE",
     "is_combination": false,
@@ -8399,17 +14479,24 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "內衛藥製字第001602號",
     "name_zh": "得膚欣軟膏",
     "name_en": "DIFUCIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急、慢性濕疹、乳幼兒濕疹、接觸性皮膚炎、神經性皮膚炎、蕁麻疹、陰部及肛門內搔癢症、蟲刺、乾癬、膿痂疹、創傷、擦傷、火傷、凍瘡",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -8419,17 +14506,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥輸字第023936號",
     "name_zh": "得膚寶軟膏劑",
     "name_en": "DAIVOBET OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "尋常性牛皮癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -8439,17 +14534,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS： 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥輸字第026228號",
     "name_zh": "悠你膚(可洛貝他索)乳膏0.5毫克/公克",
     "name_en": "Univate Cream 0.05% W/W",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -8457,17 +14559,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥輸字第026154號",
     "name_zh": "悠你膚軟膏0.5毫克/公克(可洛貝他索)",
     "name_en": "UNIVATE Ointment 0.5mg/gm (Clobetasol)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -8475,17 +14584,47 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第035188號",
+    "name_zh": "悠利康乳膏０．０５％（可洛貝他松）〝應元〞",
+    "name_en": "EULIGAN CREAM 0.05% (CLOBETASONE) \"Y.Y.\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "罐裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度濕疹、脂漏性皮炎、及其他對類固醇有反應的皮膚疾患。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第030509號",
     "name_zh": "悠利膚軟膏",
     "name_en": "U. LIFU OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹和其他過敏、感染和發炎性皮膚病",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -8497,17 +14636,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥輸字第026205號",
     "name_zh": "悠倪膚-胭 乳膏",
     "name_en": "Uniflex-N Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE 17-VALERATE",
     "is_combination": true,
@@ -8517,8 +14664,12 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047028號",
@@ -8527,7 +14678,7 @@ window.STEROID_PRODUCTS = [
     "aliases": [],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎以及搔癢症狀。如:溼疹、包括異位性、初期和盤狀溼疹;結節性癢疹;乾癬(不包括廣泛性板魂之乾癬)、神經性皮膚炎、包括單純苔癬、扁平苔癬、脂漏性皮膚炎、接觸性過敏反應、圓盤狀紅斑性狼瘡、一般性紅皮症全身性類固醇治療之輔助治療、螫刺症、汗疹(痱子)。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -8535,8 +14686,12 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047834號",
@@ -8545,7 +14700,7 @@ window.STEROID_PRODUCTS = [
     "aliases": [],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎以及搔癢症狀，如：溼疹，包括異位性、初期和盤狀溼疹；牛皮癬(不包括蔓延性斑之牛皮癬)；神經性皮膚病，包括單純苔癬；扁平苔癬、皮脂漏皮膚炎、接觸性過敏反應、盤狀性紅斑性狼瘡、一般性紅皮症全身性類固醇治療之輔助治療、蟲咬、粟粒疹。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -8553,17 +14708,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.050000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.050000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第003682號",
     "name_zh": "悠敏軟膏",
     "name_en": "EUMIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -8573,17 +14737,25 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035181號",
     "name_zh": "悠樂膚乳膏",
     "name_en": "UTRASONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "適用於下列皮膚感染的局部治療：由紅色毛癬菌、鬚瘡毛癬菌、絮狀表皮癬菌、大小芽胞菌所引起之足癬、股癬、頭癬。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -8593,17 +14765,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONITAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046542號",
     "name_zh": "敏怡軟膏 0.1%",
     "name_en": "MINYEAR OINTMENT 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性質之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -8611,17 +14789,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS： 1.000000 MG",
-    "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.1% 軟膏列為第 3 或 4 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041725號",
     "name_zh": "敏炎寧乳膏〝井田〞",
     "name_en": "MENLIN CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -8631,17 +14817,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第058610號",
     "name_zh": "敏得朗軟膏",
     "name_en": "Biderlon Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹、搔癢、皮炎(接觸性、溢脂性、神經性、日曬、剝落)、牛皮癬、火傷、刀傷、凍傷。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -8651,17 +14845,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第044969號",
     "name_zh": "敏撲寧乳膏0.5毫克/公克",
     "name_en": "CIPROSONE CREAM 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "積層鋁塑軟管裝;;塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝;;積層鋁塑軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "接觸性皮膚炎、異位性皮膚炎(過敏性皮膚炎)、神經性皮膚炎、溼疹。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": false,
@@ -8669,17 +14871,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains:(無添加香料) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045245號",
     "name_zh": "敏撲寧軟膏0.5毫克/公克",
     "name_en": "CIPROSONE OINTMENT 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚炎、皮膚過敏及其他皮質類固醇具有療效之皮膚疾病。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": false,
@@ -8687,17 +14897,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "原味 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第037387號",
     "name_zh": "敏膚淨乳膏２．５％",
     "name_en": "HYDROXINE CREAM 2.5%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠容器裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;塑膠容器裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -8707,17 +14926,26 @@ window.STEROID_PRODUCTS = [
     "strength": "25.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 25 25.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037562號",
     "name_zh": "敏膚淨洗劑２．５％",
     "name_en": "HYDROXINE LOTION 2.5%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠容器裝;;玻璃容器裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢；溼疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -8727,17 +14955,49 @@ window.STEROID_PRODUCTS = [
     "strength": "25.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 25 25.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第014244號",
+    "name_zh": "敏膚寧軟膏（貝他每松）",
+    "name_en": "MINFULIN CREAM (BETAMETHASONE) \"O.C.\"",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹、脂漏性皮膚炎、接觸性皮膚炎、異位性皮膚炎、神經性皮膚炎、過敏性皮膚炎、牛皮癬、紅皮症、灼傷、晒斑",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料未標示酯類（dipropionate 或 valerate），強度差異大，無法分級。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第048359號",
     "name_zh": "曼特松乳膏",
     "name_en": "Mentasone Cream",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -8745,17 +15005,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains:(無香味) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第024307號",
     "name_zh": "淨膚敏親水軟膏",
     "name_en": "GENBETA OINTMENT \"Y.C.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -8765,17 +15033,49 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第033729號",
+    "name_zh": "淨黴乳膏",
+    "name_en": "ISORADIN CREAM \"YUNG SHIN\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黴菌感染性濕疹、發炎性黴菌感染和由黴菌及革蘭氏陽性細菌混合感染的皮膚病灶",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第017795號",
     "name_zh": "爽文親水軟膏",
     "name_en": "SOFT CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -8785,17 +15085,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第018514號",
     "name_zh": "爽膚軟膏（貝他每松）",
     "name_en": "PEIJISONE CREAM (BETAMETHASONE) \"ATOBI\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、皮膚炎",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": false,
@@ -8803,17 +15111,24 @@ window.STEROID_PRODUCTS = [
     "strength": "",
     "strength_unit": "%",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 0.1 %",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第058099號",
     "name_zh": "理膚寧乳膏(可洛貝他索)",
     "name_en": "LI FU NING Cream",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、溼疹。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -8821,17 +15136,55 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第041982號",
+    "name_zh": "脫耐敏乳膏",
+    "name_en": "TOLNAMIN CREAM",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹或皮膚炎，治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑，急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "GENTAMICIN",
+      "TOLNAFTATE",
+      "IODOCHLORHYDROXYQUIN"
+    ],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料未標示酯類（dipropionate 或 valerate），強度差異大，無法分級。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第051713號",
     "name_zh": "莎莉霜軟膏",
     "name_en": "Salisone Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "慢性異位性皮膚炎、神經性皮膚炎(單純苔癬)、牛皮癬、濕疹、扁平苔癬、頭皮皮脂漏皮膚炎、汗皰、尋常性魚鱗癬等發炎症狀之解除。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -8841,17 +15194,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "每克中含有： (eq. to Betamethasone 0.5mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046448號",
     "name_zh": "袪黴諾乳膏",
     "name_en": "TRIMYZOLE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "皮膚因真菌群、酵母菌群、黴菌群所引起之皮膚病。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -8861,17 +15221,50 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第037510號",
+    "name_zh": "速納乳膏",
+    "name_en": "SONA CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁軟管;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區（香港腳）、手部、腹股溝之黴菌感染症",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第046752號",
     "name_zh": "雪美乳膏",
     "name_en": "SHEUE MEI CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "溼疹或皮膚炎、去角質。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -8881,17 +15274,50 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第036275號",
+    "name_zh": "喜袪斑凝膠",
+    "name_en": "TRI HYDROQUINONE GEL \"SUC\"",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "外用凝膠劑",
+    "package": "軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沈著，例如伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）－接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑、職業病帶來的色素過度沈著、里耳氏黑色素沈著症（ＲＩＥＨＬ？Ｓ ＭＥＬＡＮＯＳＩＳ）、及疤痕的色素過度沈著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "RETINOIC ACID (EQ TO TRETINOIN)(EQ TO VITAMIN A ACID)"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第047692號",
     "name_zh": "喜膚能乳膏0.1%W/W",
     "name_en": "Momesone Cream 0.1% W/W",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -8899,17 +15325,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047540號",
     "name_zh": "喜膚能洗劑0.1% W/W",
     "name_en": "MOMESONE LOTION 0.1% W/W",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -8917,17 +15349,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047625號",
     "name_zh": "喜膚能軟膏0.1%",
     "name_en": "Momesone Ointment 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -8935,17 +15373,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
-    "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.1% 軟膏列為第 3 或 4 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第012292號",
     "name_zh": "富力好軟膏",
     "name_en": "FU-LI-HAO OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、異位性皮膚炎、接觸性皮膚炎、過敏性皮膚炎、神經性皮膚炎、皮脂溢出性皮膚炎、蕁麻疹、火傷、膿皰症、皮膚搔癢慢性單純苔癬、牛皮癬",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -8955,17 +15400,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第027386號",
     "name_zh": "富貴爽乳膏",
     "name_en": "EURESON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。(Urea作用:可暫時緩解皮膚刺激或角質軟化)",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -8975,17 +15429,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第003373號",
     "name_zh": "富爾可寧軟膏",
     "name_en": "FLUCONIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁塑管裝;;鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、異位性皮膚炎、接觸性皮膚炎、過敏性皮膚炎、蕁麻疹、膿痂疹、膿皮症（疔、天？瘡）創傷、切傷、擦傷、火傷、凍傷",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -8995,17 +15456,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036582號",
     "name_zh": "富麗康乳膏",
     "name_en": "FULICORN CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -9015,17 +15485,51 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "內衛藥製字第005853號",
+    "name_zh": "普力能藥膏",
+    "name_en": "PRENIN OINTMENT \"N.C.P.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "罐裝;;軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎，暫時緩解皮膚搔癢。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE"
+    ],
+    "strength": "2.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第043693號",
     "name_zh": "普洛乳膏",
     "name_en": "CLOB CREAM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、牛皮癬、扁平苔癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -9033,17 +15537,110 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS (有香料) 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第004240號",
+    "name_zh": "普樂膚寧軟膏",
+    "name_en": "PREDNISOLONE OINTMENT \"C.M.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "瓶裝;;軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "蕁麻疹、汗疹、昆蟲剌傷、過敏性皮膚炎、皮膚搔癢症",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "L-MENTHOL",
+      "ZINC OXIDE",
+      "DIPHENHYDRAMINE HCL"
+    ],
+    "strength": "100.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH 100GM CONTAINS: 100 100.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛部藥輸字第027984號",
+    "name_zh": "無比止癢消炎液 伊艾克斯",
+    "name_en": "MUHI EX Liniment",
+    "aliases": [],
+    "dosage_form": "外用液劑",
+    "package": "PP 塑膠瓶裝 (polypropylene)",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "Prednisolone Valerate Acetate",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL",
+      "L-MENTHOL",
+      "DL-CAMPHOR",
+      "Isopropylmethylphenol"
+    ],
+    "strength": "1.500000",
+    "strength_unit": "MG",
+    "strength_description": "Each mL contains: 1.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛部藥輸字第026801號",
+    "name_zh": "無比止癢消炎液",
+    "name_en": "MUHI S2a Liniment",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "擦劑",
+    "package": "PP 塑膠瓶裝 (polypropylene)",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解皮膚搔癢、蚊蟲咬傷、濕疹、尿布疹、皮膚炎等皮膚疾患症狀",
+    "ingredient": "DEXAMETHASONE ACETATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL",
+      "L-MENTHOL",
+      "DL-CAMPHOR",
+      "GLYCYRRHETIC ACID (EQ TO GLYCYRRHETINIC ACID)"
+    ],
+    "strength": "0.250000",
+    "strength_unit": "MG",
+    "strength_description": "Complete ingredients and amounts：each mL contains the following ingredients： 0.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048276號",
     "name_zh": "無花乾癬軟膏",
     "name_en": "BECANEX Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "尋常性牛皮癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -9053,17 +15650,78 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥輸字第025159號",
+    "name_zh": "絲玫歐凝膠",
+    "name_en": "Xamiol Gel",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "外用凝膠劑",
+    "package": "塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "治療頭皮牛皮癬 治療非頭皮部位之輕度至中度尋常性牛皮癬",
+    "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
+    "is_combination": true,
+    "other_ingredients": [
+      "CALCIPOTRIOL"
+    ],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第034040號",
+    "name_zh": "舒舒乳膏",
+    "name_en": "S.S. CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "香港腳、頑癬、腹股溝黴菌感染、皮膚搔癢症、指（趾）間區，手部之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第056635號",
     "name_zh": "舒維康乳膏0.25%",
     "name_en": "Serviocort Cream 0.25%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -9071,17 +15729,26 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第056788號",
     "name_zh": "舒維康乳膏1%",
     "name_en": "Serviocort Cream 1%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -9089,17 +15756,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第055425號",
     "name_zh": "舒樂膚乳膏 0.05%",
     "name_en": "Shu Le Fu Cream 0.05%",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、扁平苔癬、盤狀紅斑性狼瘡、濕疹。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -9107,17 +15781,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第058016號",
     "name_zh": "舒膚能乳膏0.1%",
     "name_en": "Shu Fu Neng Cream 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -9125,17 +15805,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029852號",
     "name_zh": "舒膚爽乳膏5毫克/公克(丙酮特安皮質醇)",
     "name_en": "SFUSONE CREAM 5MG/G (TRIAMCINOLONE ACETONIDE) \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "抗發炎、止癢及抗過敏作用，如：過敏性皮膚炎、接觸性皮膚炎、濕疹、慢性單純苔癬、蟲咬、燙傷",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -9143,38 +15830,52 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
-    "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.5% 列為第 3 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041656號",
     "name_zh": "黃氏力抗消炎乳膏",
     "name_en": "LICAN CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染、濕疹及皮膚炎。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
     "other_ingredients": [
-      "NEOMYCIN (FRADIOMYCIN)",
-      "BETAMETHASONE"
+      "NEOMYCIN (FRADIOMYCIN)"
     ],
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第043120號",
     "name_zh": "傳欣乳膏 1毫克/公克",
     "name_en": "TRANCINE CREAM 1MG/GM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性皮膚症諸如：日曬、異位性皮炎、接觸性皮炎、手足之濕疹、濕疹性皮炎、嬰兒濕疹、脂漏性皮炎、皮膚搔癢症、尿布疹、慢性單純性苔癬、乾癬神經性皮炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -9182,17 +15883,51 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "ECAH GRAM CONTAINS:(花香) 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第000905號",
+    "name_zh": "愈安軟膏",
+    "name_en": "IAN OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎、暫時緩解皮膚搔癢．",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL"
+    ],
+    "strength": "2.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH 1GM CONTAINS: 2 2.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第032272號",
     "name_zh": "意比舒乳膏",
     "name_en": "EPISON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "盒裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;盒裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -9202,17 +15937,50 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第035428號",
+    "name_zh": "愛汝膚乳膏",
+    "name_en": "ISOZUF CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "軟管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第037542號",
     "name_zh": "愛美欣乳膏",
     "name_en": "HYCECIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癢疹、癤瘡、泡疹、濕疹、膿泡炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -9223,17 +15991,50 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第042029號",
+    "name_zh": "愛迪乳膏",
+    "name_en": "IDIF CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "足癬（香港腳）、股癬、體癬、灰指甲、牛皮癬、蕁麻疹、頑癬、皮膚搔癢症及念珠菌感染。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第012677號",
     "name_zh": "愛碘水溶性軟膏",
     "name_en": "EIDEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "皮膚外傷（擦傷、割傷、燒傷、昆蟲咬傷）炎症性皮膚炎、過敏性皮膚炎、濕疹、痱疹、香港腳等疾患之消炎、消腫、止癢）",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -9243,17 +16044,129 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH (1G) CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第032832號",
+    "name_zh": "愛潔乳膏",
+    "name_en": "AEJY CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "足癬（香港腳）、股癬、體癬、灰指甲、牛皮癬、蕁麻疹、頑癬、皮膚搔癢症及念珠菌感染",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛署藥製字第034004號",
+    "name_zh": "愛膚克乳膏",
+    "name_en": "ISOCORT CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁塑管裝;;鋁軟管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛署藥製字第030733號",
+    "name_zh": "愛膚乳膏",
+    "name_en": "DERMACON CREAM",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "搔癢、蚊蟲咬傷、濕疹、皮膚炎、蕁麻疹、汗疹、皮膚感染、打撲傷、凍傷、燙傷",
+    "ingredient": "PREDNISOLONE ACETATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "LIDOCAINE HCL",
+      "CHLORHEXIDINE HCL",
+      "CHLORPHENIRAMINE MALEATE",
+      "L-MENTHOL",
+      "D-CAMPHOR"
+    ],
+    "strength": "1.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.25 1.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第037501號",
+    "name_zh": "愛膚隆乳膏",
+    "name_en": "ISOLON CREAM \"H.S.\"",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠容器裝;;軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間、區（香港腳）、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第039648號",
     "name_zh": "新可乳膏",
     "name_en": "Neocort Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染、濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -9263,17 +16176,25 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043853號",
     "name_zh": "新美乳膏",
     "name_en": "CB CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -9283,17 +16204,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(無香料含薄荷配方) (eq. to Betamethasone 0.5 mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第010221號",
     "name_zh": "溫刻通水溶性軟膏",
     "name_en": "WINCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "積層管裝;;塑膠軟管裝;;鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "積層管裝;;塑膠瓶裝;;鋁軟管;;塑膠軟管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "異位皮膚炎、濕疹、錢幣形濕疹、一般紅皮症、外耳炎、皮脂溢性皮膚炎、過敏性皮膚炎、濕疹黴菌性皮膚炎",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -9303,17 +16231,56 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第046483號",
+    "name_zh": "溫膚敏乳膏",
+    "name_en": "Win-Fu Cream",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "鋁箔管裝;;積層管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "溼疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染、治療皮膚表淺性黴菌感染、如足癬(香港腳)、股癬、汗斑。",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "GENTAMICIN",
+      "TOLNAFTATE",
+      "IODOCHLORHYDROXYQUIN"
+    ],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料未標示酯類（dipropionate 或 valerate），強度差異大，無法分級。",
+    "potency_source": ""
   },
   {
     "license_no": "衛署藥製字第015414號",
     "name_zh": "瑞膚樂軟膏",
     "name_en": "SELFRA OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急慢性濕疹、嬰兒濕疹、皮膚搔癢症、蕁麻疹、藥物性皮膚炎、接觸性皮膚炎、異位性皮膚炎、神經性皮膚炎",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -9323,17 +16290,24 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第011564號",
     "name_zh": "萬達康親水性軟膏",
     "name_en": "WANTACORT CREAM \"W.T.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、皮膚炎、皮膚搔癢症、苔癬、急性蕁麻疹、蜂刺螫症、凍瘡、乾癬",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -9341,17 +16315,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第049079號",
     "name_zh": "腫寧乳膏",
     "name_en": "Herin Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "炎症性疾患、外傷後之腫脹。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -9361,17 +16344,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第057332號",
     "name_zh": "達可松乳膏",
     "name_en": "Topclosol Cream",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、扁平苔癬、牛皮癬、盤狀紅斑性狼瘡。",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -9379,17 +16369,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第027923號",
     "name_zh": "達膚康乳膏",
     "name_en": "DAFUCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑；溼疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -9399,17 +16398,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第013923號",
     "name_zh": "嘉膚康水溶性軟膏〝嘉信〞",
     "name_en": "GENTACON CREAM \"C.S.P.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "瓶裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、皮膚炎、皮膚搔癢症、傳染性膿痂疹、化膿性皮疹、火傷、燙傷之防止併發二次感染症",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -9419,17 +16426,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第043327號",
     "name_zh": "寧而寧乳膏〝成大〞",
     "name_en": "NINERLNIN CREAM \"CHEN TA\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -9439,17 +16454,107 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第039941號",
+    "name_zh": "寧疤寧敏感止癢乳膏",
+    "name_en": "080 Mingan Antiitching Cream",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "管裝;;塑膠容器裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "搔癢、蚊蟲咬傷、汗疹、蕁麻疹、斑疹、濕疹、皮膚炎、皮膚感染燙傷、凍傷",
+    "ingredient": "PREDNISOLONE ACETATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "LIDOCAINE HCL",
+      "CHLORPHENIRAMINE MALEATE",
+      "CHLORHEXIDINE HCL",
+      "MENTHOL",
+      "CAMPHOR",
+      "METHYL SALICYLATE"
+    ],
+    "strength": "1.200000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS : 1.2 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第004454號",
+    "name_zh": "寧速朗軟膏",
+    "name_en": "NEOSULON OINTMENT",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "過敏性皮膚炎、濕疹、神經性皮膚炎、小兒濕疹、脂溢出性皮膚炎、晒斑、昆蟲咬傷、外耳炎",
+    "ingredient": "DEXAMETHASONE SODIUM PHOSPHATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "NEOMYCIN (SULFATE)"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第014118號",
+    "name_zh": "福美藥膏",
+    "name_en": "FUMEI OINTMENT \"IDEAL\"",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "神經性皮膚炎、慢性細菌性或黴菌性皮胼胝濕疹、牛皮癬、扁平苔癬、慢性紅斑狼瘡、手掌及腳底、膿包病、慢性汗？、魚鱗癬及角化過度症",
+    "ingredient": "FLUMETHASONE PIVALATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "SALICYLIC ACID"
+    ],
+    "strength": "0.020000",
+    "strength_unit": "GM",
+    "strength_description": "EACH 100GM OINTMENT CONTAINS: 0.02 0.020000 GM",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "文獻不一致：0.02% 有列為弱效，也有列為中效，此處採較強分級。",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第027667號",
     "name_zh": "福將親水性軟膏",
     "name_en": "FOURACT CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -9461,17 +16566,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS(A): 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第044089號",
     "name_zh": "福聯乳膏",
     "name_en": "SUPERFOUR CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹（異位性、接觸性、脂漏性、毛囊性、彎曲處、創傷後感染性錢幣形、壅滯性及嬰兒濕疹）、外陰瘙癢、神經性皮炎、外耳炎、肛門瘙癢及牛皮癬",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -9483,17 +16595,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第042804號",
     "name_zh": "精漢堂萬寧軟膏10毫克/公克(皮質醇)",
     "name_en": "CHING HAN TAN OINTMENT 10 MG/GM (HYDROCORTISONE)",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "玻璃瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": false,
@@ -9501,17 +16622,26 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058026號",
     "name_zh": "精漢堂萬寧軟膏5毫克/公克 (乙酸皮質醇)",
     "name_en": "Ching Han Tan Ointment 5mg/gm (Hydrocortisone Acetate)",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "玻璃瓶裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": false,
@@ -9519,17 +16649,25 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第061448號",
     "name_zh": "儂好乳膏",
     "name_en": "Allgood Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;PP 塑膠瓶裝 (polypropylene)",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎；急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染：如足癬(香港腳)、股癬、汗斑。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -9541,8 +16679,12 @@ window.STEROID_PRODUCTS = [
     "strength": "0.600000",
     "strength_unit": "MG",
     "strength_description": "Each Gm contains: (eq. to Betamethasone.....0.5mg) 0.600000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049338號",
@@ -9550,8 +16692,8 @@ window.STEROID_PRODUCTS = [
     "name_en": "Deflusone DMS Cream",
     "aliases": [],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎以及搔癢症狀，如：溼疹，包括異位性、初期和盤狀溼疹；結節性癢疹；乾癬(不包括廣泛性板塊之乾癬)；神經性皮膚炎，包括單純苔癬；扁平苔癬、脂漏性皮膚炎、接觸性過敏反應、圓盤狀紅斑性狼瘡、一般性紅皮症全身性類固醇治療之輔助治療、螯刺症、汗疹(痱子)。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -9559,17 +16701,52 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第043266號",
+    "name_zh": "慕白淡斑乳膏",
+    "name_en": "MUMBAI DEPIGMENT CREAM",
+    "aliases": [
+      "地塞米松"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠軟管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黑色素引起的色素過度沉著，例如伯洛克皮膚炎（ＢＥＲＬＯＱＵＥ ＤＥＲＭＡＴＩＴＩＳ）、接觸性皮膚炎、過敏性皮膚炎、雀斑、老人斑、職業病帶來色素過度沉著、里耳氏黑色素沉著症（ＲＩＥＨＬＳ ＭＥＬＡＮＯＳＩＳ）及疤痕的色素過度沉著。",
+    "ingredient": "DEXAMETHASONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "HYDROQUINONE",
+      "RETINOIC ACID (EQ TO TRETINOIN)(EQ TO VITAMIN A ACID)"
+    ],
+    "strength": "0.300000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.3 0.300000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 7,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034128號",
     "name_zh": "樂利康乳膏",
     "name_en": "CLOTRISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -9579,17 +16756,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(有香料) (EQ. TO BETAMETHASONE 0.5MG) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037620號",
     "name_zh": "樂爽止癢擦劑１．０％",
     "name_en": "PRASONE LOTION 1.0%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠容器裝;;玻璃容器裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢；溼疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -9599,17 +16785,26 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第039610號",
     "name_zh": "樂爽舒適乳膏",
     "name_en": "PRASONE SMOOTH CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "package": "瓶裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "溼疹或皮膚炎；昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -9619,17 +16814,81 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "內衛藥製字第002759號",
+    "name_zh": "樂爾爽－Ｎ軟膏",
+    "name_en": "DONISON-N OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "罐裝;;軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解濕疹、尿布疹、蚊蟲叮咬、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "NITROFURAZONE"
+    ],
+    "strength": "0.200000",
+    "strength_unit": "GM",
+    "strength_description": "EACH 100GM CONTAINS: 0.2 0.200000 GM",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛部藥製字第058309號",
+    "name_zh": "樂膚健乳膏",
+    "name_en": "LaFu Cream",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "搔癢、昆蟲刺傷、蕁麻疹、濕疹、過敏性皮膚炎、凍傷、火傷。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE",
+      "LIDOCAINE",
+      "METHYL SALICYLATE"
+    ],
+    "strength": "1.250000",
+    "strength_unit": "MG",
+    "strength_description": "Each gram contains: 1.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第047920號",
     "name_zh": "樂膚淨乳膏0.1%",
     "name_en": "Lanbason Cream 0.1%",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、脂漏性皮膚炎、接觸性皮膚炎、異位皮膚炎、神經性皮膚炎、過敏性皮膚炎、牛皮癬、紅皮症、灼傷、曬斑、凍瘡、蕁麻疹。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": false,
@@ -9637,17 +16896,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第033250號",
     "name_zh": "歐膚軟膏",
     "name_en": "AULAX OINTMENT \"M.T.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹 、尿布疹、蚊蟲咬傷 、皮膚搔癢、皮膚炎等皮膚疾患的症狀",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -9657,17 +16925,24 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第044616號",
     "name_zh": "潔樂擦乳膏0.1%",
     "name_en": "ABOCOAT CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "丁酸氫化可的松",
+      "酪酸皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "積層管裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;積層管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE BUTYRATE",
     "is_combination": false,
@@ -9675,17 +16950,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "1.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "英國將 0.1% 列為強效，不可視同一般 hydrocortisone。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041287號",
     "name_zh": "潔膚軟膏",
     "name_en": "KojarDerm Ointment \"Kojar\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "過敏性皮膚炎、脂漏性溼疹、汗（痱子）腹股溝皮膚病、接觸性或細菌性皮膚炎、細菌性濕疹、慢性女陰炎、異位性濕疹、膿症、帶狀疹、膿性痤瘡（青春痘）股癬、體癬、香港腳",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -9697,17 +16980,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第042504號",
     "name_zh": "潤膚乳膏〝井田〞",
     "name_en": "ZENFU CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -9717,17 +17009,23 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥輸字第020200號",
     "name_zh": "皚膚美得乳膏",
     "name_en": "ELOMET CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -9735,17 +17033,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG/GM",
     "strength_description": "EACH G CONTAINS: (MICRONIZED) 1.000000 MG/GM",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第018053號",
     "name_zh": "膚可爽霜膏",
     "name_en": "SWISSCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、外耳炎、皮膚搔癢症、神經性皮膚炎、牛皮癬、頑癬、香港腳、外傷、火傷、化膿性皮膚病。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -9757,17 +17062,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第018157號",
     "name_zh": "膚可樂軟膏",
     "name_en": "Crolax-H Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -9777,17 +17091,26 @@ window.STEROID_PRODUCTS = [
     "strength": "2.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048449號",
     "name_zh": "膚史固乳膏",
     "name_en": "Fusegu Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -9797,17 +17120,23 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第046349號",
     "name_zh": "膚立康乳膏",
     "name_en": "MOMO CREAM",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -9815,17 +17144,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第009957號",
     "name_zh": "膚克舒康軟膏",
     "name_en": "FU KER SHU KAN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、異位性皮膚炎、藥物性皮膚炎、過敏性皮膚炎、皮膚搔癢症、蕁麻疹、昆蟲咬螫症、凍瘡",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -9833,17 +17169,52 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第001772號",
+    "name_zh": "膚克癢軟膏",
+    "name_en": "FU KO YANG OINTMENT \"NANTO\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "塑膠瓶裝;;玻璃瓶裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "搔癢、昆蟲刺傷、蕁麻疹、濕疹、過敏性皮膚炎、凍傷、火傷。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE",
+      "LIDOCAINE"
+    ],
+    "strength": "1.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.25 1.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第026359號",
     "name_zh": "膚佳朗乳膏",
     "name_en": "FUGALON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "package": "鋁軟管裝;;塑膠瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -9853,17 +17224,23 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第055404號",
     "name_zh": "膚怡適乳膏",
     "name_en": "Fuisu Cream",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "package": "鋁軟管;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、乾癬、進行性指掌角化症、苔蘚、放射線皮膚炎、日光皮膚炎、蕁麻疹樣苔癬、蕁麻疹、掌蹠性膿&#30129;症、圓形脫毛型、尋常性白斑、女性顏面黑皮症。",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -9871,17 +17248,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第059761號",
     "name_zh": "膚炎消黴素乳膏",
     "name_en": "FUYANXIAO Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及緩減皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬﹝香港腳﹞、股癬、汗斑。",
     "ingredient": "BETAMETHASONE 17-VALERATE",
     "is_combination": true,
@@ -9893,17 +17278,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第013538號",
     "name_zh": "膚娜乳膏",
     "name_en": "HOH NA CREAM \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染，濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -9913,17 +17305,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第039544號",
     "name_zh": "膚悅乳膏０．０５％（可洛貝他索丙酸）",
     "name_en": "FULET CREAM 0.05% (CLOBETASOL PROPIONATE)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL PROPIONATE",
     "is_combination": false,
@@ -9931,8 +17330,12 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第046321號",
@@ -9940,8 +17343,8 @@ window.STEROID_PRODUCTS = [
     "name_en": "FUTISONE CREAM 0.05%",
     "aliases": [],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁軟管裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;鋁軟管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎以及搔癢症狀。如：溼疹，包括異位性、初期和盤狀溼疹；結節性癢疹；乾癬(不包括廣泛性板塊之乾癬)、神經性皮膚病，包括單純苔癬；扁平苔癬、脂漏性皮膚炎、接觸性過敏反應、圓盤狀紅斑性狼瘡、一般性紅皮症全身性類固醇治療之輔助治療、螯刺症、汗疹(痱子)。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -9949,8 +17352,12 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第046318號",
@@ -9958,8 +17365,8 @@ window.STEROID_PRODUCTS = [
     "name_en": "FUTISONE OINTMENT (0.005%)",
     "aliases": [],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎以及搔癢症狀，如:溼疹，包括異位性、初期和盤狀溼疹;牛皮癬(不包括蔓延性之牛皮癬);神經性皮膚病，包括單純苔癬;扁平苔癬、皮脂漏皮膚炎、接觸性過敏反應、盤狀性紅斑性狼瘡、一般性紅皮症全身性類固醇治療之輔助治療、蟲咬、粟粒疹。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -9967,17 +17374,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.050000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.050000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第027146號",
     "name_zh": "膚康乳膏〝天良〞",
     "name_en": "FU-KONG CREAM \"T.L.B\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -9987,8 +17401,12 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049864號",
@@ -9996,8 +17414,8 @@ window.STEROID_PRODUCTS = [
     "name_en": "Fultin Cream 0.05%",
     "aliases": [],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;塑膠瓶裝",
-    "drug_category": "",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "緩解皮膚病之發炎以及搔癢症狀。如：溼疹、包括異位性、初期和盤狀濕疹；結節性癢疹；乾癬(不包括廣泛性版塊之乾癬)、神經性皮膚病，包括單純苔癬；扁平苔癬、脂漏性皮膚炎、接觸性過敏反應、圓盤狀紅斑性狼瘡、一般性紅皮症全身性類固醇治療之輔助治療、螫刺症、汗疹(痱子)。",
     "ingredient": "FLUTICASONE PROPIONATE",
     "is_combination": false,
@@ -10005,17 +17423,101 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm Contains： 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第004845號",
+    "name_zh": "膚敏樂水溶性軟膏",
+    "name_en": "FUMEROL CREAM",
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹、尿布疹、嬰兒濕疹、汗疹、手部濕疹、外耳炎、神經性皮膚炎、牛皮癬、皮脂溢出性皮膚炎、過敏性及接觸性皮膚炎",
+    "ingredient": "BETAMETHASONE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH 1G CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料未標示酯類（dipropionate 或 valerate），強度差異大，無法分級。",
+    "potency_source": ""
+  },
+  {
+    "license_no": "衛署藥製字第041206號",
+    "name_zh": "膚爽得軟膏",
+    "name_en": "\"KOJAR\"FUSHUNDER OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "罐裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹樣症候群（乳兒濕疹、貨幣狀濕疹、脂漏性濕疹、急慢性濕疹、皮膚搔癢症、蕁痲疹）。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL",
+      "HEXACHLOROPHENE"
+    ],
+    "strength": "5.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第054981號",
+    "name_zh": "膚莎欣軟膏",
+    "name_en": "Flanson Ointment",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "鋁管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "急慢性之發炎、皮膚疾患，角質化、濕疹、過敏性皮膚炎、苔蘚、牛皮癬、扁平苔蘚、慢性紅斑狼瘡、手掌和腳掌膿&#30129;症、魚鱗癬。",
+    "ingredient": "FLUMETHASONE PIVALATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "SALICYLIC ACID"
+    ],
+    "strength": "0.200000",
+    "strength_unit": "MG",
+    "strength_description": "Each mg contains： 0.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "文獻不一致：0.02% 有列為弱效，也有列為中效，此處採較強分級。",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第047773號",
     "name_zh": "膚莫敏洗劑0.1% W/W",
     "name_en": "Murozo Lotion 0.1% w/w",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "對類固醇具有感受性之皮膚病所引起之炎性反應及搔癢之緩解。",
     "ingredient": "MOMETASONE FUROATE",
     "is_combination": false,
@@ -10023,8 +17525,12 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第060471號",
@@ -10033,7 +17539,7 @@ window.STEROID_PRODUCTS = [
     "aliases": [],
     "dosage_form": "乳膏劑",
     "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "發炎性皮膚病之治療。Fluticasone Propionate乳膏為一種供成人、兒童以及滿3個月嬰幼童使用的有效外用皮質類固醇，用於對皮質類固醇有反應的皮膚病，緩解皮膚病之發炎以及搔癢症狀，如：異位性皮膚炎、錢幣狀皮膚炎(盤狀溼疹)、結節性癢疹、乾癬(不包括廣泛性板魂之乾癬)、慢性單純性苔癬(神經性皮膚炎)以及扁平苔癬、脂漏性皮膚炎、刺激或過敏性接觸皮膚炎、圓盤狀紅斑性狼瘡、一般性紅皮症全身性類固醇治療之輔助治療、螫刺症、汗疹(痱子)。",
     "ingredient": "FLUTICASONE PROPIONATE MICRONIZED",
     "is_combination": false,
@@ -10041,17 +17547,81 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each Gram contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第022826號",
+    "name_zh": "膚舒康軟膏",
+    "name_en": "Fusocol Ointment",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "罐裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎、昆蟲咬傷或皮膚刺激所引起之疼痛及搔癢。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "CHLORPHENIRAMINE MALEATE",
+      "LIDOCAINE HCL",
+      "CHLORHEXIDINE HCL",
+      "METHYL SALICYLATE",
+      "MENTHA OIL",
+      "CAMPHOR"
+    ],
+    "strength": "1.250000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.25 1.250000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第048023號",
+    "name_zh": "膚舒樂 軟膏",
+    "name_en": "Flusalic Ointment",
+    "aliases": [],
+    "dosage_form": "軟膏劑",
+    "package": "鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "慢性濕疹、神經性皮膚炎、扁平紅色苔癬、盤狀紅斑性狼瘡、牛皮癬。",
+    "ingredient": "FLUMETHASONE PIVALATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "SALICYLIC ACID"
+    ],
+    "strength": "0.200000",
+    "strength_unit": "MG",
+    "strength_description": "Each gm contains: 0.200000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "文獻不一致：0.02% 有列為弱效，也有列為中效，此處採較強分級。",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第023365號",
     "name_zh": "膚順軟膏",
     "name_en": "Fusoon Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "蕁麻疹、慢性濕疹、銅幣狀濕疹、類濕疹性皮膚炎、神經性皮膚炎、皮膚搔癢症、脂漏性濕疹",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": true,
@@ -10061,17 +17631,24 @@ window.STEROID_PRODUCTS = [
     "strength": "",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 0.988 MG",
-    "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 3,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第013782號",
     "name_zh": "膚滴藥膏",
     "name_en": "FU DI CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "瓶裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹或皮膚炎．",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -10079,17 +17656,69 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
+  },
+  {
+    "license_no": "衛署藥製字第035140號",
+    "name_zh": "膚爾康乳膏",
+    "name_en": "TEMENAZOLE CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁軟管;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "足癬（香港腳）、股癬、體癬、灰指甲、牛皮癬、蕁痲疹、頑癬、皮膚搔癢症及念珠菌感染。",
+    "ingredient": "DIFLUCORTOLONE 21-VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
+  },
+  {
+    "license_no": "衛署藥製字第037138號",
+    "name_zh": "膚福乳膏０．０５％（可洛貝他松）",
+    "name_en": "SKINFULL CREAM 0.05% (CLOBETASONE)",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "輕度濕疹、脂漏性皮炎、其他對類固醇有反應之皮膚疾患。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第043112號",
     "name_zh": "膚樂尼乳膏 0.5毫克/公克",
     "name_en": "Flunide Cream 0.5mg/gm",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急性濕疹、慢性濕疹、小兒濕疹、脂漏性濕疹、貨幣狀濕疹、接觸性皮膚炎、異位性皮膚炎、尋常性乾癬、圓形脫毛症、尋常性白斑、癢疹類。",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -10097,17 +17726,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm Contains(花香): 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026589號",
     "name_zh": "膚樂克乳膏0.25 毫克",
     "name_en": "FLUOGOR CREAM 0.25MG (FLUOCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -10115,17 +17751,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第038520號",
     "name_zh": "膚樂乳膏",
     "name_en": "FULL GREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染；治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑；溼疹或皮膚炎。",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -10137,17 +17781,23 @@ window.STEROID_PRODUCTS = [
     "strength": "0.610000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.610000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第033288號",
     "name_zh": "膚樂星乳膏０．０５％（氟欣諾能）",
     "name_en": "FLUSIN CREAM 0.05% \"M.T.\" (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "圓形脫毛症（禿頭）汗斑、頑癬、濕疹、掌蹠之？狀症、進行性指掌角化症、日光皮膚炎",
     "ingredient": "FLUOCINONIDE",
     "is_combination": false,
@@ -10155,17 +17805,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.50 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第000543號",
     "name_zh": "膚潤康乳膏０．０２５％",
     "name_en": "FLUCORT CREAM 0.025%",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "瓶裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -10173,17 +17830,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第000605號",
     "name_zh": "膚潤康益福軟膏０．０２５％",
     "name_en": "FLUCORT-F OINTMENT 0.025%",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急‧慢性濕疹、乳幼兒濕疹、異位性皮膚炎、接觸性皮膚炎(斑疹)、過敏性皮膚炎、陰部及肛門搔癢症、蕁麻疹、昆蟲咬螫、膿痂疹、膿皮症(膿疙疽癰、疔、水泡疹、膿腫)、創傷(刀傷、擦磨傷)、火傷、凍傷。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -10193,17 +17857,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049603號",
     "name_zh": "膚諾隆軟膏",
     "name_en": "Flunolone Ointment",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、異位性皮膚炎、接觸性皮膚炎、過敏性皮膚炎、蕁麻疹。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -10211,17 +17882,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.300000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.300000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第014915號",
     "name_zh": "膚露潤軟膏",
     "name_en": "FLUCORTONE OINTMENT \"TAI YU\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "瓶裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、乳幼兒濕疹、貨幣狀濕疹、糜爛性濕疹、接觸性皮膚炎、火傷、濕疹性外耳道炎、乾癬、神經性皮炎、蜂刺螫症",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -10231,17 +17909,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第059760號",
     "name_zh": "賜效乳膏",
     "name_en": "Sih Siao Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝(HDPE)",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎、急救、預防及緩減皮膚刀傷、刮傷、燙傷之感染，治療皮膚表淺性黴菌感染，如：足癬(香港腳)、股癬、汗斑。",
     "ingredient": "BETAMETHASONE (17-VALERATE)",
     "is_combination": true,
@@ -10253,17 +17939,26 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第026338號",
     "name_zh": "適膚乳膏",
     "name_en": "CEFUL CREAM \"S.C.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如：足癬（香港腳）、股癬、汗斑、濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -10273,17 +17968,82 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第016901號",
+    "name_zh": "養膚軟膏",
+    "name_en": "YONFU OINTMENT",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "軟管裝;;瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "濕疹或皮膚炎、暫時緩解皮膚搔癢、緩解皮膚刺激及尿布疹",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
+  },
+  {
+    "license_no": "衛署藥製字第037071號",
+    "name_zh": "髮而滋液",
+    "name_en": "WEALTHY LOTION",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "外用液劑",
+    "package": "瓶裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "頭髮保護、頭髮稀疏。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ESTRADIOL BENZOATE",
+      "CHLORPHENIRAMINE MALEATE",
+      "HEXACHLOROPHENE",
+      "PANTHENOL D- (EQ TO D-PANTHENOL)",
+      "PYRIDOXINE HCL"
+    ],
+    "strength": "0.100000",
+    "strength_unit": "MG",
+    "strength_description": "EACH 100ML CONTAINS: 0.1 0.100000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第048025號",
     "name_zh": "諾諾克癢乳膏",
     "name_en": "No no no itch cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;鋁軟管",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性黴菌病、輪廓性濕疹、頑癬、環狀&#30129;疹、毛髮癬菌性毛囊鬢瘡。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -10293,17 +18053,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains (有香料): 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第013105號",
     "name_zh": "優皮爽水溶性軟膏",
     "name_en": "UPISON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -10313,17 +18082,26 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第014096號",
     "name_zh": "優汝膚水溶性乳膏",
     "name_en": "GENTLECARE HC CREAM \"GENTLE\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠&#27579;塑膠瓶裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -10333,17 +18111,50 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第042006號",
+    "name_zh": "優克膚乳膏",
+    "name_en": "UCOFU CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "罐裝;;管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指（趾）間區、手部、腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第041984號",
     "name_zh": "優利爽乳膏",
     "name_en": "URESON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "溼疹、皮膚炎、去角質。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -10353,17 +18164,46 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第033930號",
+    "name_zh": "優嫩乳膏０．０５％（可洛貝他松）",
+    "name_en": "ENUEN CREAM 0.05% (CLOBETASONE)",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "短暫使用緩解及治療因濕疹或皮膚炎所引起小範圍（區域）的紅腫、搔癢等不適症狀。",
+    "ingredient": "CLOBETASONE BUTYRATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "0.500000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "moderate",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第011202號",
     "name_zh": "優膚可得水溶性軟膏０．１％",
     "name_en": "GENTLECORT CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、脂漏性濕疹、貨幣狀濕疹、過敏性皮膚炎、接觸性皮膚炎、乾癬、蕁麻疹、紅斑症、藥疹、紅皮症、凍瘡、牛皮癬、苔癬及火傷、燙傷、皮膚搔癢症、陰部及肛門搔癢症",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -10371,17 +18211,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第010687號",
     "name_zh": "優膚可得水溶性軟膏０．５％",
     "name_en": "GENTLECORT HP CREAM 0.5%",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、過敏性皮膚炎、接觸性皮膚炎、乾癬、蕁麻疹、藥疹、天疱瘡、牛皮癬、苔癬、紅斑性狼瘡及火傷、燙傷",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -10389,17 +18236,26 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
-    "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 2,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.5% 列為第 3 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033377號",
     "name_zh": "優膚松乳膏",
     "name_en": "URESON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹或皮膚炎、去角質。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -10409,17 +18265,24 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(無香料) 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第007350號",
     "name_zh": "濕膚克寧親水軟膏",
     "name_en": "PARACORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠瓶裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;塑膠瓶裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -10427,17 +18290,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAISN: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "內衛藥製字第010577號",
     "name_zh": "臨得隆乳膏",
     "name_en": "RINDERON-V CREAM 0.06%",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹或皮膚炎",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": false,
@@ -10445,17 +18316,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.600000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.6 0.600000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第004973號",
     "name_zh": "臨得隆維膚水溶性軟膏０．０６％",
     "name_en": "RINDERON-VA CREAM 0.06%",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "濕疹及類似疾患、火傷、濕疹性外耳道炎、耳殼周圍炎、耳殼皮膚炎、手術創傷、進行性壞疽性鼻炎、鼻前庭及周圍炎",
     "ingredient": "BETAMETHASONE VALERATE",
     "is_combination": true,
@@ -10465,17 +18344,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.600000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (eq to betamethasone 0.494mg) 0.600000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第043313號",
     "name_zh": "癒膚乳膏",
     "name_en": "ET CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;軟管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹性黴菌病、輪廓性濕疹、頑癬、環狀庖疹、毛髮癬菌性毛囊炎、鬚瘡。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -10485,17 +18371,24 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(有香料) 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第012886號",
     "name_zh": "雙賓親水軟膏",
     "name_en": "SUNBIN MEDICINE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "塑膠罐裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、皮膚炎、乾癬、神經性皮膚症、蕁麻疹、紅斑症、紫斑症、藥疹、水？性疾患、紅皮症、角化症、血管性皮膚疾患",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": false,
@@ -10503,17 +18396,26 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第027699號",
     "name_zh": "麗膚容乳膏",
     "name_en": "LIFUZON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;鋁管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "暫時緩解濕疹、尿布疹、蚊蟲咬傷、皮膚搔癢、皮膚炎等皮膚疾患的症狀。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -10523,17 +18425,26 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:*MILLISSIOL 68064 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第038334號",
     "name_zh": "麗膚痕軟膏",
     "name_en": "LYOFLEX OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
-    "package": "鋁管裝;;塑膠罐裝;;鋁塑管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;鋁塑管裝;;塑膠罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "癢疹、癤瘡、？疹、濕疹、膿庖炎。",
     "ingredient": "HYDROCORTISONE ACETATE",
     "is_combination": true,
@@ -10544,17 +18455,25 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第012745號",
     "name_zh": "寶爾爽親水軟膏",
     "name_en": "PARMASON CREAM \"BOWLIN\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "塑膠罐裝;;鋁管裝",
-    "drug_category": "",
+    "package": "鋁管裝;;塑膠罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "急慢性濕疹、脂漏性皮膚炎、接觸性皮膚炎、異位皮膚炎、神經性皮膚炎、過敏性皮膚炎、牛皮癬、紅皮症、灼傷、晒斑、凍瘡、蕁麻疹",
     "ingredient": "BETAMETHASONE (AS VALERATE)",
     "is_combination": false,
@@ -10562,17 +18481,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 1 0.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第037162號",
     "name_zh": "寶膚寧乳膏",
     "name_en": "DERMALIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "罐裝;;軟管裝",
-    "drug_category": "",
+    "package": "軟管裝;;罐裝",
+    "drug_category": "須由醫師處方使用",
     "indication": "適用於下列皮膚感染的局部治療：由紅色癬菌（ＴＲＩＣＨＯＰＨＹＴＯＮ ＲＥＢＲＵＭ）鬚瘡毛廯菌（ＴＲＩＣＨＯＰＨＹＴＯＮ ＭＥＮＴＡＧＲＯＰＨＹＴＥＳ）、絮狀表皮癬菌（ＥＰＩＤＥＲＭＯＰＨＹＴＯＮ ＦＬＯＣＣＯＳＵＭ）、大小芽胞菌（ＭＩＣＲ ＯＳＰＯＲＵＭ ＣＡＮＩＳ）所引起之足癬、股癬、頭癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -10582,17 +18509,53 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "無香料含薄荷 (eq to betamethasone 05mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第033279號",
+    "name_zh": "癢樂通軟膏",
+    "name_en": "YALOTON OINTMENT \"M.T.\"",
+    "aliases": [
+      "潑尼松龍",
+      "培尼皮質醇"
+    ],
+    "dosage_form": "軟膏劑",
+    "package": "瓶裝;;管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "暫時緩解皮膚搔癢；緩解皮膚刺激及尿布疹；溼疹或皮膚炎。",
+    "ingredient": "PREDNISOLONE",
+    "is_combination": true,
+    "other_ingredients": [
+      "DIPHENHYDRAMINE HCL",
+      "MENTHOL",
+      "ZINC OXIDE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "mild",
+    "tier_system": "日本五級分類",
+    "potency_note": "美國與英國分級表未收載；日本將 0.5% 列為最弱級。",
+    "potency_source": "J Dermatol 2022 研究之日本 TCS 分級註記 (PMC9543354)"
   },
   {
     "license_no": "衛署藥製字第041336號",
     "name_zh": "鬪雞富力康親水性乳膏",
     "name_en": "Douji Fulikang Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "軟管裝;;罐裝",
-    "drug_category": "",
+    "package": "罐裝;;軟管裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -10602,17 +18565,46 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第045361號",
+    "name_zh": "儷膚乳膏",
+    "name_en": "D.F. CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "濕疹、過敏性及接觸性皮膚炎、神經性皮膚炎、牛皮癬、皮脂溢出性濕疹、尿布疹、汗疹。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": false,
+    "other_ingredients": [],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "無香料無薄荷 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第019309號",
     "name_zh": "護潤光軟膏（氟欣諾隆）",
     "name_en": "FLUCONT OINTMENT (FLUOCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "濕疹、異位性皮膚炎、接觸性皮膚炎、過敏性皮膚炎、神經性皮膚炎、皮脂溢出性皮膚炎、蕁麻疹、火傷、膿皰疹、皮膚搔癢、慢性、單純苔癬、牛皮癬",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": false,
@@ -10620,17 +18612,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第022640號",
     "name_zh": "護膚星乳膏",
     "name_en": "FLUOMYCIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "急救、預防及減緩皮膚刀傷、刮傷、燙傷之感染。濕疹或皮膚炎。",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -10640,17 +18639,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "GM",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 GM",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 5,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "官方資料的含量單位疑似誤植，已以 MG 判讀。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第022633號",
     "name_zh": "護膚星軟膏",
     "name_en": "FLUOMYCIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "過敏性及炎症性皮膚疾患",
     "ingredient": "FLUOCINOLONE ACETONIDE",
     "is_combination": true,
@@ -10660,17 +18666,51 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
+  },
+  {
+    "license_no": "衛署藥製字第044134號",
+    "name_zh": "鐵雞疹好乳膏",
+    "name_en": "ECONOLONE CREAM",
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠瓶裝;;鋁軟管;;盒裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
+    "indication": "治療皮膚表淺性黴菌感染，如足癬（香港腳）、股癬、汗斑。 緩解濕疹或皮膚炎。",
+    "ingredient": "TRIAMCINOLONE ACETONIDE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ECONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": 4,
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038297號",
     "name_zh": "露露頭皮水０．０５％Ｗ/Ｗ（可洛貝他索丙酸）",
     "name_en": "LU-LU SCALP APPLICATION 0.05% W/W (CLOBETASOL-17-PROPIONATE)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用液劑",
     "package": "塑膠容器裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "牛皮癬、濕疹、扁平苔癬、盤狀紅斑性狼瘡",
     "ingredient": "CLOBETASOL-17-PROPIONATE",
     "is_combination": false,
@@ -10678,17 +18718,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049688號",
     "name_zh": "驅黴樂乳膏",
     "name_en": "Tricosin Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "鋁軟管;;塑膠軟管裝;;塑膠罐裝",
-    "drug_category": "",
+    "package": "塑膠罐裝;;塑膠軟管裝;;鋁軟管",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -10698,17 +18745,25 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第060607號",
     "name_zh": "癬能克軟膏",
     "name_en": "Psoracal Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "尋常性牛皮癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -10718,17 +18773,25 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (eq. to Betamethasone.....0.5mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第058367號",
     "name_zh": "癬寶軟膏",
     "name_en": "Calpobet Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "尋常性牛皮癬。",
     "ingredient": "BETAMETHASONE DIPROPIONATE",
     "is_combination": true,
@@ -10738,17 +18801,50 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: (eq. to Betamethasone 0.5mg) 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
+  },
+  {
+    "license_no": "衛署藥製字第041056號",
+    "name_zh": "黴比乳膏",
+    "name_en": "ISOCORTANT CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "指(趾)間、手部腹股溝之黴菌感染症。",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第026769號",
     "name_zh": "黴可康乳膏",
     "name_en": "MICOCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
-    "package": "罐裝;;管裝",
-    "drug_category": "",
+    "package": "管裝;;罐裝",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療表淺性黴菌感染、如：足癬（香港腳）、股癬、汗斑、濕疹或皮膚炎。",
     "ingredient": "HYDROCORTISONE",
     "is_combination": true,
@@ -10758,17 +18854,49 @@ window.STEROID_PRODUCTS = [
     "strength": "10.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS; 10 10.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
+  },
+  {
+    "license_no": "衛署藥製字第032601號",
+    "name_zh": "黴星乳膏",
+    "name_en": "MYCOCIN CREAM",
+    "aliases": [],
+    "dosage_form": "乳膏劑",
+    "package": "塑膠罐裝;;鋁管裝",
+    "drug_category": "須由醫師處方使用",
+    "indication": "黴菌及Ｇ（＋）細菌所引起之皮膚病如：發炎性皮膚炎、濕疹、嬰兒尿布疹、香港腳、汗斑及皮癬",
+    "ingredient": "DIFLUCORTOLONE VALERATE",
+    "is_combination": true,
+    "other_ingredients": [
+      "ISOCONAZOLE NITRATE"
+    ],
+    "strength": "1.000000",
+    "strength_unit": "MG",
+    "strength_description": "EACH GM CONTAINS: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "potency_class": null,
+    "tier": "potent",
+    "tier_system": "英國四級分類",
+    "potency_note": "",
+    "potency_source": "Cochrane 2024 分級附表 (PMC11301992)"
   },
   {
     "license_no": "衛署藥製字第036498號",
     "name_zh": "黴適乳膏",
     "name_en": "AZOL-BETA CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
-    "drug_category": "",
+    "drug_category": "須由醫師處方使用",
     "indication": "足癬、股癬、體癬。",
     "ingredient": "BETAMETHASONE (AS DIPROPIONATE)",
     "is_combination": true,
@@ -10778,17 +18906,24 @@ window.STEROID_PRODUCTS = [
     "strength": "0.640000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第058948號",
     "name_zh": "黴癢癢乳膏",
     "name_en": "Mei yang-yang cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
-    "drug_category": "",
+    "drug_category": "醫師藥師藥劑生指示藥品",
     "indication": "治療皮膚表淺性黴菌感染，如足癬(香港腳)、股癬、汗斑。緩解濕疹或皮膚炎。",
     "ingredient": "TRIAMCINOLONE ACETONIDE",
     "is_combination": true,
@@ -10798,7 +18933,11 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "tier": null,
+    "tier_system": "",
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   }
 ];

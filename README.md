@@ -6,7 +6,7 @@
 
 ## 使用方式
 
-直接開啟 `index.html` 即可查詢。頁面會讀取 `data/products.js` 與 `data/steroid-potency.js`，因此不需要啟動本機伺服器。
+直接開啟 `index.html` 即可查詢。頁面會讀取 `data/products.js`（分級已預先算好），因此不需要啟動本機伺服器。
 
 ## 更新官方資料
 
@@ -26,7 +26,33 @@ node .\scripts\update-data.mjs
 - `data/products.json`
 - `data/products.js`
 
-## 分級原則
+## 修改分級表後重新分級
+
+修改 `data/steroid-potency.json` 後執行下列指令，不需連線，會用現有的 `products.json` 重新篩選與分級：
+
+```powershell
+node .\scripts\update-data.mjs --regrade
+```
+
+## 測試
+
+```powershell
+node --test tests/potency.test.mjs
+```
+
+## 分級依據
+
+- 主要依據：美國皮膚科醫學會（AAD）2014 異位性皮膚炎指引 Table IV（PMC4326095）。
+- 指引只寫「第 3 至 4 級」時，用有區分乳膏與軟膏的回顧表細分（PMC5683272、PMC3139917、PMC11054466）。
+- 文獻分級不一致、或濃度不在分級表內的品項，畫面會顯示「分級說明」。
+- 美國 7 級表沒有收載的成分改標英國四級分類（例如 diflucortolone、clobetasone）或日本五級分類（prednisolone），不硬套美國級數。
+- 官方資料沒有標示酯類、或文獻查不到的成分，一律標示「未分級」，不給部位建議。
+- 親水性／水溶性軟膏，以及英文品名為 Cream 的軟膏，比照乳膏分級。
+- 比對時以最具體的酯類為準，例如 hydrocortisone butyrate 不會被當成 hydrocortisone。
+
+規則寫在 `scripts/potency.mjs`，分級與出處寫在 `data/steroid-potency.json`。
+
+## 分級顯示
 
 頁面以美國外用類固醇 7 級分類為主，但畫面用台灣使用者較直覺的中文與數字呈現：
 

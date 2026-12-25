@@ -45,7 +45,8 @@ node --test tests/potency.test.mjs
 - 主要依據：美國皮膚科醫學會（AAD）2014 異位性皮膚炎指引 Table IV（PMC4326095）。
 - 指引只寫「第 3 至 4 級」時，用有區分乳膏與軟膏的回顧表細分（PMC5683272、PMC3139917、PMC11054466）。
 - 文獻分級不一致、或濃度不在分級表內的品項，畫面會顯示「分級說明」。
-- 美國 7 級表沒有收載的成分（例如 diflucortolone、clobetasone）改標英國分類，不硬套美國級數。
+- 美國 7 級表沒有收載的成分改標英國四級分類（例如 diflucortolone、clobetasone）或日本五級分類（prednisolone），不硬套美國級數。
+- 官方資料沒有標示酯類、或文獻查不到的成分，一律標示「未分級」，不給部位建議。
 - 親水性／水溶性軟膏，以及英文品名為 Cream 的軟膏，比照乳膏分級。
 - 比對時以最具體的酯類為準，例如 hydrocortisone butyrate 不會被當成 hydrocortisone。
 

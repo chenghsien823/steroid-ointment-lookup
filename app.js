@@ -17,8 +17,8 @@
     7: { zh: "弱", note: "最弱" }
   };
 
-  // 美國 7 級表沒有收載的成分，改用英國分類；guide 是部位建議比照的美國級數。
-  const ukMeta = {
+  // 美國 7 級表沒有收載的成分，改用英國或日本分類；guide 是部位建議比照的美國級數。
+  const tierMeta = {
     very_potent: { zh: "非常強", note: "無美國分級", guide: 1 },
     potent: { zh: "強", note: "無美國分級", guide: 2 },
     moderate: { zh: "中", note: "無美國分級", guide: 4 },
@@ -89,8 +89,8 @@
     if (classMeta[product.potency_class]) {
       return { ...classMeta[product.potency_class], label: `美國第 ${product.potency_class} 級`, guide: product.potency_class };
     }
-    if (ukMeta[product.uk_potency]) {
-      return { ...ukMeta[product.uk_potency], label: "英國分類" };
+    if (tierMeta[product.tier]) {
+      return { ...tierMeta[product.tier], label: product.tier_system };
     }
     return { zh: "未分級", note: "請詢問藥師", label: "無可靠分級", guide: null };
   }

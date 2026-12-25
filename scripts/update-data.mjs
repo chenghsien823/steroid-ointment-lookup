@@ -2,7 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { inflateRawSync } from "node:zlib";
-import { gradeProduct, isSkinProduct, matchRows, normalize } from "./potency.mjs";
+import { gradeProduct, isSkinProduct, matchRows, mgPerGram, normalize } from "./potency.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
@@ -112,7 +112,7 @@ function unzipFirstFile(buffer) {
 
 function isTopical(record) {
   const dosage = `${record["劑型"] || ""} ${record["包裝"] || ""}`;
-  return /(乳膏|軟膏|凝膠|外用|洗劑|液劑|油膏|cream|ointment|gel|lotion|topical|solution)/i.test(dosage) && isSkinProduct({
+  return /(乳膏|軟膏|凝膠|外用|洗劑|洗髮劑|泡沫劑|擦劑|霜劑|液劑|油膏|cream|ointment|gel|lotion|topical|solution)/i.test(dosage) && isSkinProduct({
     name_zh: record["中文品名"],
     name_en: record["英文品名"],
     dosage_form: record["劑型"],
@@ -162,7 +162,8 @@ async function buildFromTfda(potencyRows) {
       strength_description: clean([ingredient["處方標示"], ingredient["含量描述"], ingredient["含量"], ingredient["含量單位"]].filter(Boolean).join(" ")),
       source
     };
-    const key = [product.license_no, normalize(product.ingredient), product.strength_description].join("|");
+    // 同一許可證的不同香味或配方，類固醇含量相同時只留一筆。
+    const key = [product.license_no, normalize(product.ingredient), mgPerGram(product).value ?? product.strength_description].join("|");
     if (!seen.has(key)) {
       seen.add(key);
       products.push(product);
@@ -170,7 +171,13 @@ async function buildFromTfda(potencyRows) {
   }
 
   for (const license of licenses) {
-    const all = ingredientsByLicense.get(license["許可證字號"]) || [];
+    const listed = ingredientsByLicense.get(license["許可證字號"]) || [];
+    // 同一許可證若已列出酯類（如 betamethasone valerate），就略過重複列出的基底（betamethasone）。
+    const all = listed.filter((item) => {
+      const name = normalize(item["成分名稱"]);
+      return matchRows(item["成分名稱"], potencyRows).length === 0
+        || !listed.some((other) => normalize(other["成分名稱"]).length > name.length && normalize(other["成分名稱"]).startsWith(name));
+    });
     const steroids = all.filter((item) => matchRows(item["成分名稱"], potencyRows).length > 0);
     for (const ingredient of steroids) {
       const own = normalize(ingredient["成分名稱"]);

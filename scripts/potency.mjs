@@ -65,6 +65,9 @@ export function vehicleOf(product) {
   if (/乳膏/.test(form)) {
     return "cream";
   }
+  if (/霜/.test(form)) {
+    return "cream";
+  }
   if (/凝膠/.test(form)) {
     return "gel";
   }
@@ -96,7 +99,7 @@ export function mgPerGram(product) {
     return { value: null, suspect: false };
   }
 
-  const per = description.match(/each\s*\(?\s*([\d.]+)\s*\(?\s*(?:gm|g|gram|ml)\b/);
+  const per = description.match(/each\s*\(?\s*([\d.]+)\s*\(?\s*(?:gm|g|gram|ml|c\.?c)\b/);
   const denominator = per && Number.parseFloat(per[1]) > 0 ? Number.parseFloat(per[1]) : 1;
   const converted = Number(((value * UNIT_TO_MG[unit]) / denominator).toFixed(6));
   if (converted > MAX_PLAUSIBLE_MG_PER_G) {
@@ -107,7 +110,8 @@ export function mgPerGram(product) {
 }
 
 export function gradeProduct(product, rows) {
-  const candidates = matchRows(product.ingredient, rows);
+  // 有些品項把酯類寫在標示文字，例如「as dipropionate」，所以一併比對。
+  const candidates = matchRows(`${product.ingredient} ${product.strength_description || ""}`, rows);
   if (candidates.length === 0) {
     return null;
   }
@@ -135,19 +139,20 @@ export function gradeProduct(product, rows) {
   }
   return {
     potency_class: row?.class ?? null,
-    uk_potency: row?.uk_potency ?? null,
+    tier: row?.tier ?? null,
+    tier_system: row?.tier_system ?? "",
     potency_note: notes.join(""),
     potency_source: row?.source ?? "",
     aliases: [...new Set(candidates.flatMap((item) => item.aliases || []).filter(hasCjk))]
   };
 }
 
-// 只有痔瘡或腸道適應症、沒有任何皮膚適應症的製劑，不屬於皮膚外用。
+// 只有痔瘡、腸道或口腔適應症、沒有任何皮膚適應症的製劑，不屬於皮膚外用。
 export function isSkinProduct({ name_zh, name_en, dosage_form, package: pack, indication }) {
   const route = [name_zh, name_en, dosage_form, pack].join(" ");
   if (/(鼻用|鼻腔|噴液|噴霧|吸入|點眼|眼用|眼藥|點耳|耳滴|耳用|口內|口腔|(?<!外用)懸液|痔|肛門|灌腸|直腸|陰道|私密|\bnasal\b|\bspray\b|inhal|ophthalm|\beye\b|\botic\b|\bear drops\b|\boral\b|orabase|hemorrhoid|haemorrhoid|\bprocto|\brectal\b|\benema\b|vaginal)/i.test(route)) {
     return false;
   }
   const use = String(indication || "");
-  return !(/(痔|結腸炎|直腸)/.test(use) && !/(皮膚|濕疹|皮炎|癬|癢疹)/.test(use));
+  return !(/(痔|結腸炎|直腸|口腔|口內|牙齦)/.test(use) && !/(皮膚|濕疹|皮炎|癬|癢疹)/.test(use));
 }

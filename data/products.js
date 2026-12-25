@@ -3,7 +3,10 @@ window.STEROID_PRODUCTS = [
     "license_no": "衛部藥製字第058828號",
     "name_zh": "''嘉林''抑黴舒乳膏",
     "name_en": "Dercomfin Cream ''C.L.''",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝;;塑膠瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -19,13 +22,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第022392號",
     "name_zh": "\" 人人\"'利速乳膏",
     "name_en": "NEOSONE CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝;;瓶裝",
     "drug_category": "",
@@ -39,13 +49,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第031306號",
     "name_zh": "\" 羅得\"可膚朗乳膏",
     "name_en": "COFULAN CREAM \"R.T.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -59,13 +77,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "%",
     "strength_description": "EACH GM CONTAINS: 0.250000 %",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第016349號",
     "name_zh": "\"人人\" 貝他每松親水性軟膏",
     "name_en": "BETASONE CREAM (BETAMETHASONE) \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -77,13 +102,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM OF CREAM CONTAINS (1): 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第025717號",
     "name_zh": "\"人人\" 炎可治得乳膏",
     "name_en": "ECONOL-T CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -97,13 +128,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038190號",
     "name_zh": "\"人人\" 柔麗絲乳膏１０公絲/公克（皮質醇乙酸酯）",
     "name_en": "ZORINSE CREAM 10MG/GM (HYDROCORTISONE ACETATE) \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -115,13 +154,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第046998號",
     "name_zh": "〝人人〞 傑寧膚軟膏",
     "name_en": "GENUVATE OINTMENT \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -133,13 +178,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第020102號",
     "name_zh": "\"人人\"三用親水性軟膏",
     "name_en": "TRIACT CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -155,13 +206,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS(A): 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032562號",
     "name_zh": "\"人人\"克立舒乳膏0.5毫克/公克(可洛貝他索)",
     "name_en": "CLEOSOL CREAM 0.5MG/GM (CLOBETASOL) \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -173,13 +230,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS(A): 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036174號",
     "name_zh": "\"人人\"美佳健乳膏",
     "name_en": "BETAGEN CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -193,13 +257,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS (1): 1 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第033258號",
     "name_zh": "\"人人\"倍美舒乳膏",
     "name_en": "BETAMAZOLE CREAM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -213,13 +284,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037078號",
     "name_zh": "\"人人\"倍麗絲軟膏",
     "name_en": "BALINSE OINTMENT \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -233,13 +311,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH gram CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "內衛藥製字第009852號",
     "name_zh": "\"人人\"氫化可體松軟膏",
     "name_en": "HYDROCORTISONE ACETATE OINTMENT \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -251,13 +337,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "GM",
     "strength_description": "EACH GM CONTAINS: 0.01 0.010000 GM",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032740號",
     "name_zh": "\"人人\"膚適乳膏０．２５毫克/公克（氟欣諾隆）",
     "name_en": "FLUCIN CREAM 0.25MG/GM \"GCPC\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -268,14 +360,19 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第036235號",
     "name_zh": "\"人生\"皮能爽軟膏０．２５％（去氫氧迪皮質醇）",
     "name_en": "DESOXIMETASONE OINTMENT 0.25% \"J.S.\"",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
     "drug_category": "",
@@ -287,7 +384,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048505號",
@@ -305,13 +405,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第046633號",
     "name_zh": "\"十全\" 樂滅炎乳膏",
     "name_en": "LOMEANE CREAM \"S.C.\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -323,13 +428,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第039039號",
     "name_zh": "\"十全\"癒爾膚乳膏",
     "name_en": "YuhEeLFu cream \"S.C.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -343,13 +455,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第060367號",
     "name_zh": "\"三寶佛\"止癢 乳膏",
     "name_en": "StopItch Cream \"Savepower\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管",
     "drug_category": "",
@@ -363,13 +481,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032812號",
     "name_zh": "\"大豐\"克疹乳膏0.5毫克/公克",
     "name_en": "Clomold Cream 0.5mg/gm\"T.F.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -381,13 +505,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033578號",
     "name_zh": "\"大豐\"克疹軟膏0.5毫克/公克",
     "name_en": "Clomold Ointment 0.5mg/gm\"T.F.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
     "drug_category": "",
@@ -399,13 +529,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033074號",
     "name_zh": "\"大豐\"抗黴康免乳膏",
     "name_en": "KENALON CREAM \"T.F.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;鋁管裝",
     "drug_category": "",
@@ -421,13 +557,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第029217號",
     "name_zh": "\"大豐\"抗黴菌乳膏",
     "name_en": "ANTIFUNGUO CREAM \"T.F.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -441,13 +583,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第029182號",
     "name_zh": "\"大豐\"膚保康軟膏(氟欣諾隆)",
     "name_en": "FUPAOKAN OINTMENT \"T.F.\" (FLUOCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -458,14 +606,19 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第017014號",
     "name_zh": "\"中生\" 膚得適乳膏",
     "name_en": "FLUDEX CREAM (FLUOCINONIDE) \"CBC\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -477,13 +630,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第028115號",
     "name_zh": "\"中美\" 皮愛潔乳膏",
     "name_en": "PICOSONE CREAM \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -497,13 +656,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第007821號",
     "name_zh": "\"中美\" 膚寧通藥膏",
     "name_en": "FRADIOCORT CREAM \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;鋁軟管;;積層管裝",
     "drug_category": "",
@@ -517,13 +682,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第042245號",
     "name_zh": "\"中美\"呼呼止癢消炎液",
     "name_en": "Whir Whir itch relief solution \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "外用液劑",
     "package": "鋁罐裝;;塑膠瓶裝;;玻璃瓶裝",
     "drug_category": "",
@@ -539,13 +710,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: 0.100000 MG",
     "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第029463號",
     "name_zh": "\"中美\"潔芙樂乳膏",
     "name_en": "Jie Fu Le Cream \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -559,13 +738,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第057894號",
     "name_zh": "\"中美\"鮮膚力乳膏",
     "name_en": "Fojacanbo cream \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -580,13 +766,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (eq. to Betamethasone 0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第018798號",
     "name_zh": "\"中國化學\"皮克寧藥膏",
     "name_en": "TRICODEX CREAM \"C.C.P.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -601,13 +795,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032072號",
     "name_zh": "\"五洲\"敏膚能乳膏0.5毫克/公克(可洛貝他索)",
     "name_en": "U-CHU SOLBETA CREAM 0.5MG/GM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層管裝;;鋁管裝",
     "drug_category": "",
@@ -619,13 +819,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036894號",
     "name_zh": "\"井田\"井聯乳膏",
     "name_en": "CHIN LEIN CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -641,13 +848,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038678號",
     "name_zh": "\"井田\"多聯軟膏",
     "name_en": "DOLIN OINTMENT \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -663,13 +877,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTANIS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第034883號",
     "name_zh": "\"井田\"克帶乳膏",
     "name_en": "CLODAI CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -683,13 +904,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.64MG) 0.50 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036413號",
     "name_zh": "\"井田\"肯舒乳膏１毫克/公克（丙特安皮質醇）",
     "name_en": "GNSU CREAM 1MG/GM (TRIAMCINOLONE ACETONIDE) \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;軟管裝",
     "drug_category": "",
@@ -701,13 +928,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034306號",
     "name_zh": "\"井田\"剋疹軟膏０．０５％（可洛貝他索丙酸）",
     "name_en": "KEC. JEN OINTMENT 0.05% (CLOBETASOL PROPIONATE) \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -719,13 +952,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033943號",
     "name_zh": "\"井田\"真好乳膏",
     "name_en": "CHENG HOU CREAM \"C.T\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -741,13 +980,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (原味) 1.0 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032070號",
     "name_zh": "\"井田\"癒黴乳膏",
     "name_en": "EYME CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -761,13 +1006,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第028925號",
     "name_zh": "\"允消\"益膚清乳膏",
     "name_en": "WINSOLVE ECONAZINE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -781,13 +1032,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045619號",
     "name_zh": "\"元宙\" 宜膚爽乳膏",
     "name_en": "FLUSON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -802,13 +1061,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each Gm Contains： 5.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045365號",
     "name_zh": "\"元宙\" 欣膚鬆乳膏",
     "name_en": "SINFORSON CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;積層鋁塑軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -824,13 +1090,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第045571號",
     "name_zh": "\"元宙\" 舒怡膚乳膏",
     "name_en": "FORMEI CREAM \"Y.C.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -845,13 +1118,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH G CONTAINS: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045825號",
     "name_zh": "\"元宙\" 黛安膚乳膏",
     "name_en": "DANCE CREAM",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -863,13 +1141,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第060439號",
     "name_zh": "\"元宙\"安欣癢止癢乳膏",
     "name_en": "Itchoff Itch Stopping Cream \"YC\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管裝",
     "drug_category": "",
@@ -884,13 +1170,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each g contains: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第055898號",
     "name_zh": "“元宙”舒癢膚乳膏",
     "name_en": "Brisya cream“Y.C.”",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -906,13 +1200,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045782號",
     "name_zh": "\"元福\" 可倍松乳膏",
     "name_en": "CLOBESONE CREAM \"START\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁箔盒裝",
     "drug_category": "",
@@ -924,13 +1224,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045673號",
     "name_zh": "\"元福\" 苾克 軟膏",
     "name_en": "PROBISALIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -944,13 +1251,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第045751號",
     "name_zh": "\"元福\" 撲敏松乳膏",
     "name_en": "PROMISONE CREAM \"START\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -962,13 +1276,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第061084號",
     "name_zh": "\"元福\"二聯乳膏",
     "name_en": "Gentesone Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;積層管裝;;鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -982,13 +1303,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each Gram contains: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第058944號",
     "name_zh": "\"元福\"吉時康乳膏",
     "name_en": "Griscomb Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -1004,13 +1331,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043289號",
     "name_zh": "〝天仙〞易利潔乳膏",
     "name_en": "ELVIS CREAM \"T.C.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -1025,14 +1358,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第043332號",
     "name_zh": "\"天仙\"蚊蚤蟲傷乳膏",
     "name_en": "WENTSAOSHANG CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -1047,14 +1386,21 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(茉莉花香味) 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第042761號",
     "name_zh": "\"天仙\"雅可隆乳膏",
     "name_en": "\"TEINHSIEN\"ACOLOUM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -1070,13 +1416,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029004號",
     "name_zh": "\"天良\"皮可復軟膏",
     "name_en": "WELL SKIN OINTMENT \"T.L.B.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -1092,13 +1445,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第025742號",
     "name_zh": "“天理”克黴炎乳膏",
     "name_en": "Kenazole Cream “Tan Li”",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -1112,13 +1471,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第033865號",
     "name_zh": "\"牛耳\"膚芳乳膏",
     "name_en": "ESCORT CREAM \"TIB\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -1131,14 +1496,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第032971號",
     "name_zh": "“世達”益膚軟膏０．５毫克/公克（可洛貝他索丙酸）",
     "name_en": "YIHFU OINTMENT 0.5MG/GM (CLOBETASOL PROPIONATE)\"S.D.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -1150,13 +1521,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049312號",
     "name_zh": "〝仙台〞可立適乳膏 0.5 毫克/公克",
     "name_en": "Clolux Cream 0.5mg/gm〝sentai〞",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -1168,13 +1545,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第057113號",
     "name_zh": "\"仙台\"康適研乳膏",
     "name_en": "\"Sentai\" CoshiYan Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -1190,13 +1573,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032006號",
     "name_zh": "\"北進\"保膚健乳膏0.5毫克/公克",
     "name_en": "COBESONE CREAM 0.5MG/G \"P.J.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;管裝",
     "drug_category": "",
@@ -1208,13 +1597,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.50 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第024225號",
     "name_zh": "\"正和\" 白雲軟膏（氟欣諾能）",
     "name_en": "WHITE CLOUD OINTMENT \"C.H.\" (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -1226,13 +1620,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034008號",
     "name_zh": "\"正和\"倍舒軟膏0.05%（可洛貝他索）",
     "name_en": "BESOL CREAM 0.05% \"C.H.\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -1244,13 +1644,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第012901號",
     "name_zh": "\"正和\"愛膚爽軟膏",
     "name_en": "AYGAUSHON OINTMENT \"J.H.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;軟管裝",
     "drug_category": "",
@@ -1264,13 +1672,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058524號",
     "name_zh": "\"正和\"樂益膚乳膏",
     "name_en": "Ecosin Cream \"C.H.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -1284,13 +1698,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038427號",
     "name_zh": "\"永勝\" 聯美乳膏",
     "name_en": "RAMIN CREAM \"EVEREST\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -1305,13 +1726,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.64MG) 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037633號",
     "name_zh": "\"永勝\"友聯乳膏",
     "name_en": "\"EVEREST\" UNION CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -1327,13 +1755,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: (EQ. to Betamethasone.....0.5mg) 0.610000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038524號",
     "name_zh": "\"永勝\"安克乳膏０．１％（丙酮特安皮質醇）",
     "name_en": "ENCORT CREAM 0.1% (TRIAMCINOLONE ACETONIDE) \"EVEREST\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -1345,13 +1779,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第050128號",
     "name_zh": "“永勝”安膚康乳膏 0.05%",
     "name_en": "Amfulan cream 0.05%“EVEREST”",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -1363,13 +1802,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037096號",
     "name_zh": "\"永勝\"得膚寧乳膏０．０５％（可洛貝他索丙酸）",
     "name_en": "DEFULIN CREAM 0.05% \"EVEREST\" (CLOBETASOL PROPIONATE)\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;鋁管裝",
     "drug_category": "",
@@ -1381,13 +1826,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH TABLET CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037563號",
     "name_zh": "\"永勝\"舒膚隆乳膏",
     "name_en": "SAFELON CREAM \"EVEREST\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -1401,13 +1853,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (EQ. Betamethasone.....0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037226號",
     "name_zh": "\"生達\" 好傷疤軟膏",
     "name_en": "HOSAN OINTMENT \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -1422,13 +1882,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第004928號",
     "name_zh": "\"生達\" 彼膚妥軟膏",
     "name_en": "BETADERM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;罐裝;;瓶裝",
     "drug_category": "",
@@ -1443,13 +1910,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第035680號",
     "name_zh": "\"生達\" 舒疹乳膏0.5毫克/公克（可洛貝他素）",
     "name_en": "S.Z. CREAM 0.5MG/G \"STANDARD\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -1461,13 +1934,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026554號",
     "name_zh": "\"生達\" 舒爽乳膏",
     "name_en": "STADERM CREAM \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -1481,13 +1960,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041801號",
     "name_zh": "\"生達\" 優樂乳膏",
     "name_en": "UREALOE CREAM \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;塑膠管裝",
     "drug_category": "",
@@ -1501,13 +1988,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第020998號",
     "name_zh": "\"生達\"百吉乳膏",
     "name_en": "BEGTI CREAM \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -1523,33 +2017,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第029573號",
-    "name_zh": "\"生達\"妥膚爽乳膏",
-    "name_en": "PRASONE CREAM \"STANDARD\"",
-    "aliases": [],
-    "dosage_form": "乳膏劑",
-    "package": "管裝;;瓶裝",
-    "drug_category": "",
-    "indication": "緩解因痔瘡引起之發炎、腫脹、搔癢及疼痛。",
-    "ingredient": "HYDROCORTISONE ACETATE",
-    "is_combination": true,
-    "other_ingredients": [
-      "PRAMOXINE HCL"
-    ],
-    "strength": "10.000000",
-    "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029574號",
     "name_zh": "\"生達\"爽吉軟膏",
     "name_en": "SONGI OINTMENT \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -1563,13 +2044,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (equivalent to 0.5mg of Betamethasone) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041437號",
     "name_zh": "\"生達\"雅膚乳膏",
     "name_en": "YA FU CREAM \"STANDARD\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠容器裝",
     "drug_category": "",
@@ -1585,13 +2072,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH MG CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026684號",
     "name_zh": "\"生達\"膚克達乳膏0.1% (酪酸皮質醇)",
     "name_en": "Hycort Cream 0.10% \"Standard\" (Hydrocortisone-17-Butyrate)",
-    "aliases": [],
+    "aliases": [
+      "丁酸氫化可的松",
+      "酪酸皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;瓶裝",
     "drug_category": "",
@@ -1602,14 +2095,21 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "英國將 0.1% 列為強效，不可視同一般 hydrocortisone。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023459號",
     "name_zh": "\"合成\"佑聯乳膏",
     "name_en": "UNIDERM CREAM \"HOCHENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -1625,13 +2125,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023663號",
     "name_zh": "“安成”硝酸衣可那唑丙酮特安皮質醇乳膏",
     "name_en": "ECONAZOLE TRIAMCINOLONE CREAM “TWi”",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -1645,13 +2151,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第059752號",
     "name_zh": "\"成杏\"克黴菌乳膏",
     "name_en": "Resfungus Cream \"Chen Sing\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -1665,13 +2177,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036449號",
     "name_zh": "\"艾力特\" 克膚淨軟膏（貝他每松）",
     "name_en": "KEFUCHIEN OINTMENT \"ELT\" (BETAMETHASONE)。",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝",
     "drug_category": "",
@@ -1682,14 +2201,19 @@ window.STEROID_PRODUCTS = [
     "strength": "1.200000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
-    "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 3,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036445號",
     "name_zh": "\"艾力特\" 膚妥新乳膏0.5公絲/公克（氟欣諾能）",
     "name_en": "FUTOSIN CREAM 0.5mg/GM \"ELT\" (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -1701,13 +2225,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032501號",
     "name_zh": "“艾力特”安克黴寧親水性乳膏",
     "name_en": "ACOMAZINE CREAM \"ELT\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -1721,13 +2251,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032503號",
     "name_zh": "“艾力特”氟欣諾隆軟膏250微公克/公克（丙酮氟欣諾隆）",
     "name_en": "FLUOCINOLONE ACETONIDE 250MCG/GM (FLUOCINOLONE) \"ELT\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓷瓶裝;;鋁管裝",
     "drug_category": "",
@@ -1738,14 +2274,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032580號",
     "name_zh": "“艾力特”康膚消炎乳膏１公絲/公克（丙酮特安皮質醇）",
     "name_en": "KONFORT CREAM 1MG/GM (TRIAMCINOLONE) \"ELT\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -1757,13 +2299,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032173號",
     "name_zh": "\"西德有機\"利膚癒可乳膏",
     "name_en": "B&N TRIECO CREAM \"Shiteh\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠罐裝",
     "drug_category": "",
@@ -1777,13 +2325,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第030782號",
     "name_zh": "“西德有機”敏平軟膏０．５毫克/公克（可洛貝他索）",
     "name_en": "MIPING OINTMENT 0.5MG/G (CLOBETASOL) \"SHITEH\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠罐裝",
     "drug_category": "",
@@ -1795,13 +2349,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第019615號",
     "name_zh": "\"杏輝\" 杏聯軟膏",
     "name_en": "SINQUART CREAM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠罐裝;;積層鋁管裝",
     "drug_category": "",
@@ -1817,13 +2378,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032051號",
     "name_zh": "\"杏輝\" 貝他每壯軟膏０．５公絲／公克（貝皮質醇）",
     "name_en": "BETAMETHASONE OINTMENT 0.5MG/GM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;瓶裝",
     "drug_category": "",
@@ -1835,13 +2403,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第019616號",
     "name_zh": "\"杏輝\" 貝他每松軟膏",
     "name_en": "BETAMETHASONE OINTMENT \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "積層鋁管裝;;鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -1853,13 +2428,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS:(原味) 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048391號",
     "name_zh": "\"杏輝\" 頓安膚乳膏",
     "name_en": "Metsone Cream 0.1% \"Sinphar\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -1871,13 +2451,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036315號",
     "name_zh": "\"杏輝\"可立舒乳膏 0.5 毫克/公克（可洛貝他索）",
     "name_en": "CLOBETASOL CREAM 0.5MG/GM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;積層鋁管裝;;鋁管裝",
     "drug_category": "",
@@ -1889,13 +2475,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第028562號",
     "name_zh": "\"杏輝\"可立舒軟膏0.5毫克/公克（可洛貝他索）",
     "name_en": "CLOBETASOL OINTMENT 0.5MG/GM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;積層鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -1907,13 +2499,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049877號",
     "name_zh": "“杏輝”必健乳膏",
     "name_en": "B-Gencin cream“Sinphar”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -1927,13 +2526,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第022540號",
     "name_zh": "\"杏輝\"必聯軟膏",
     "name_en": "EPIDREM OINTMENT \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "積層鋁管裝;;塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -1949,13 +2555,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第034569號",
     "name_zh": "“杏輝”皮爽頭皮用液１毫克/毫升（貝皮質醇）",
     "name_en": "BESONG SCALP SOLUTION 1MG/ML ''SINPHAR''(BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "塑膠瓶裝",
     "drug_category": "",
@@ -1967,13 +2580,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: (POTENCY) 1 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第035883號",
     "name_zh": "\"杏輝\"吉舒乳膏１０毫克/公克（乙酸皮質醇）",
     "name_en": "HYDROCORTISONE CREAM 10MG/GM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層鋁管裝;;鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -1985,13 +2606,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第042269號",
     "name_zh": "\"杏輝\"貝他每麗軟膏",
     "name_en": "BETASAY OINTMENT \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -2005,13 +2633,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032013號",
     "name_zh": "\"杏輝\"念黴松乳膏",
     "name_en": "CAMISONE CREAM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -2025,13 +2661,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第021924號",
     "name_zh": "\"杏輝\"美康乳膏",
     "name_en": "MY COMB CREAM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層鋁管裝;;塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -2047,13 +2689,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049422號",
     "name_zh": "“杏輝”健聯乳膏",
     "name_en": "Betaclogen Cream“Sinphar”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;積層鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -2068,13 +2717,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026636號",
     "name_zh": "\"杏輝\"悠力素乳膏",
     "name_en": "ULEX CREAM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層鋁管裝;;鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -2088,13 +2745,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第025567號",
     "name_zh": "\"杏輝\"欲克黴乳膏",
     "name_en": "ECONALONE CREAM \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -2108,13 +2771,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038049號",
     "name_zh": "\"杏輝\"喜美抗疤軟膏",
     "name_en": "CENTALLA OINTMENT \"SINPHAR\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -2129,13 +2800,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035825號",
     "name_zh": "\"杏輝\"雅若美白擦劑",
     "name_en": "Aczo Melquine-HT Lotion\"Sinphar\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "塑膠罐裝;;鋁箔裝;;鋁管裝;;塑膠管裝",
     "drug_category": "",
@@ -2150,13 +2829,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第025832號",
     "name_zh": "\"岳生\"安治癬乳膏",
     "name_en": "ANSUSEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -2170,13 +2855,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第044394號",
     "name_zh": "\"岳生\"洛宜乳膏0.5毫克/公克",
     "name_en": "BETASOL CREAM 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;軟管裝",
     "drug_category": "",
@@ -2188,13 +2879,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033253號",
     "name_zh": "\"明大\"愛膚樂乳膏",
     "name_en": "E-FLOW CREAM \"M.T.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -2208,13 +2905,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第044241號",
     "name_zh": "\"明德\" 皮大夫乳膏",
     "name_en": "DR.PI.A.F. CREAM \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -2229,13 +2933,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036752號",
     "name_zh": "\"明德\" 康麗軟膏",
     "name_en": "CONLEX OINTMENT \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -2250,13 +2962,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045228號",
     "name_zh": "\"明德\" 敏治菌 乳膏",
     "name_en": "MIZTIN CREAM \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -2272,13 +2990,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(伯莉): 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第020357號",
     "name_zh": "\"明德\" 淨膚隆軟膏",
     "name_en": "KINGDERON CREAM \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -2292,13 +3017,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.0MG) 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第025291號",
     "name_zh": "\"明德\" 喜多癬寧乳膏",
     "name_en": "SEEDO-SANIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -2312,13 +3043,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(原味) 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第020620號",
     "name_zh": "\"明德\" 膚妥軟膏",
     "name_en": "FU-TUOO OINTMENT \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -2334,13 +3072,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.6MG) 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032385號",
     "name_zh": "\"明德\" 膚麗安乳膏",
     "name_en": "FULIAN CREAM \"MEIDER\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -2354,13 +3099,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第058142號",
     "name_zh": "\"近江兄弟\"平樂癢液",
     "name_en": "PINLOYEN Solution \"Omi-Brotherhood\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "外用液劑",
     "package": "PE塑膠瓶裝;;PP 塑膠瓶裝 (polypropylene)",
     "drug_category": "",
@@ -2375,13 +3126,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each mL contains: 0.100000 MG",
     "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041072號",
     "name_zh": "\"長安\" 刁皮寧乳膏０．５毫克/公克（可洛貝他索）",
     "name_en": "TAUPILIN CREAM 0.5MG/GM \"C.A.\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -2393,13 +3150,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(茉莉花香味) 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041072號",
     "name_zh": "\"長安\" 刁皮寧乳膏０．５毫克/公克（可洛貝他索）",
     "name_en": "TAUPILIN CREAM 0.5MG/GM \"C.A.\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -2411,13 +3174,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(紫羅蘭香味) 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041071號",
     "name_zh": "\"長安\" 妥彼信－吉軟膏",
     "name_en": "TORPISIN-G OINTMENT\"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -2431,13 +3199,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS :(茉莉花香味) 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第024137號",
     "name_zh": "\"長安\" 妥彼信凝膠（氟欣諾能）",
     "name_en": "TORPISIN GEL \"C.A.\" (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "外用凝膠劑",
     "package": "瓶裝",
     "drug_category": "",
@@ -2449,13 +3222,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第038984號",
     "name_zh": "\"長安\" 益膚康乳膏",
     "name_en": "YIH FU KANG CREAM \"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -2470,13 +3250,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(茉莉花香味) 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第039208號",
     "name_zh": "“長安”四效抗皮膚炎乳膏",
     "name_en": "Quad-core Cream”C.A.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -2492,13 +3279,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036321號",
     "name_zh": "\"長安\"灰甲清藥用軟膏",
     "name_en": "ONYCHOMYCOSIS OINTMENT \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -2512,13 +3305,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(JASMINE OIL) 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038278號",
     "name_zh": "\"長安\"抗環黴疹乳膏",
     "name_en": "Ringworm Cream \"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -2532,13 +3331,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043110號",
     "name_zh": "\"長安\"蚊蚤傷乳膏",
     "name_en": "WENTSAOSHANG CREAM \"C.E.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -2554,13 +3360,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAIMS: 1.214 1.214000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第059718號",
     "name_zh": "\"長安\"蚊蚤癢乳膏",
     "name_en": "Wenzaoyang Cream \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -2575,13 +3389,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (茉莉花香味) 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第025318號",
     "name_zh": "\"長安\"淨黴黴乳膏",
     "name_en": "CleanM.M. HC Cream \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -2595,13 +3417,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035887號",
     "name_zh": "\"長安\"速好乳膏",
     "name_en": "SUHAO CREAM \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -2615,13 +3444,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.64MG)0.5 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034581號",
     "name_zh": "\"長安\"速康軟膏",
     "name_en": "SHUKANG OINTMENT \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -2635,13 +3471,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032726號",
     "name_zh": "\"長安\"雅可隆乳膏",
     "name_en": "ACOLOUM CREAM \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -2655,13 +3497,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038762號",
     "name_zh": "\"長安\"雅可寧軟膏",
     "name_en": "ARCOLIN CREAM \"C.A.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -2676,13 +3525,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS :(JASMINE OIL) 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024351號",
     "name_zh": "\"長安\"預防傷口感染軟膏",
     "name_en": "NEO-Guard CREAM \"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁箔管裝",
     "drug_category": "",
@@ -2695,14 +3550,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第042671號",
     "name_zh": "\"長安\"濕疹乳膏",
     "name_en": "ECZEMA CREAM \"C.A\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -2715,14 +3576,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第025903號",
     "name_zh": "\"保濟堂\"克黴安乳膏",
     "name_en": "\"PAOCHITANG\" ECONA CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -2736,13 +3603,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第020926號",
     "name_zh": "\"信隆\"扶得康軟膏（氟欣諾隆）",
     "name_en": "FUTOCAN CREAM (FLUO CINOLONE)\"SHINLON\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -2753,14 +3626,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第023711號",
     "name_zh": "\"南光\"皮得朗乳膏",
     "name_en": "PIDELON CREAM \"N.K.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -2774,13 +3653,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CREAM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第023000號",
     "name_zh": "〝南部〞膚利優乳膏",
     "name_en": "FLIYO CREAM \"N.T.\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝",
     "drug_category": "",
@@ -2792,13 +3676,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第031851號",
     "name_zh": "\"南都\"優可拿乳膏",
     "name_en": "ECONAZONE CREAM \"N.T.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -2812,13 +3702,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第023018號",
     "name_zh": "\"恆安\"陶美乳膏",
     "name_en": "TARMOL CREAM \"H.A.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -2832,13 +3730,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第022850號",
     "name_zh": "\"恒安\"彼膚美軟膏",
     "name_en": "BEVAMEN OINTMENT \"H.A.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -2854,13 +3759,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029354號",
     "name_zh": "\"政德\"可必爽水溶性軟膏0.5毫克",
     "name_en": "CLOBESOL CREAM 0.5MG \"GENTLE\" (CLOBETASOL PROPIONATE)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -2872,13 +3783,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第010381號",
     "name_zh": "\"派頓\" 皮特康癒膚軟膏",
     "name_en": "PATRONCORT-F OINTMENT \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -2891,14 +3808,22 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第022474號",
     "name_zh": "\"派頓\" 希療可乳膏",
     "name_en": "HIRUCORT CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -2912,13 +3837,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048178號",
     "name_zh": "\"派頓\" 貝德派乳膏",
     "name_en": "Betapro Cream \"Patron\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -2930,13 +3862,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (as equivalent to betamethasone 0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第047906號",
     "name_zh": "\"派頓\" 呼樂乳膏",
     "name_en": "Furo Cream \"Patron\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -2948,13 +3885,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032848號",
     "name_zh": "\"派頓\" 德膚舒乳膏０．５公絲/公克（可洛貝他索）",
     "name_en": "DERMOSOL CREAM 0.5MG/G \"PATRON\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -2966,13 +3909,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第042760號",
     "name_zh": "\"派頓\"皮特康癒膚乳膏",
     "name_en": "PATRONCORT-F CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;錫軟管裝",
     "drug_category": "",
@@ -2985,14 +3934,22 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第050249號",
     "name_zh": "“派頓”皮舒乳膏10毫克/公克",
     "name_en": "Dotisone Cream 10mg/gm“Patron”",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -3004,13 +3961,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第056302號",
     "name_zh": "“派頓”艾可納乳膏",
     "name_en": "Ecolone Cream“Patron”",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -3024,13 +3987,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第048771號",
     "name_zh": "“派頓”克樂欣乳膏",
     "name_en": "Clobecin Cream“Patron”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -3045,13 +4015,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： (eq to Betamethasone─0.5mg) 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046323號",
     "name_zh": "\"派頓\"海奇娜乳膏",
     "name_en": "HYCHINO CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "錫軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -3066,13 +4044,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH G CONTAINS： 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第042438號",
     "name_zh": "\"派頓\"舒卡因乳膏",
     "name_en": "SONECAINE CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;錫軟管裝",
     "drug_category": "",
@@ -3088,13 +4074,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第050170號",
     "name_zh": "“派頓”膚皮樂乳膏 0.25%",
     "name_en": "Desone Cream 0.25%“Patron”",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -3106,13 +4097,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 2.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049853號",
     "name_zh": "“派頓”膚樂欣乳膏 0.5 毫克/公克",
     "name_en": "Funocin Cream 0.5mg/g“Patron”",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -3124,13 +4120,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035471號",
     "name_zh": "\"皇佳\"可達爽乳膏0.5毫克/公克",
     "name_en": "COTASOL CREAM \"ROYAL\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -3142,13 +4144,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第021062號",
     "name_zh": "“約克”安施克乳膏",
     "name_en": "AMCICORT CREAM \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;PP 塑膠瓶裝 (polypropylene)",
     "drug_category": "",
@@ -3160,13 +4168,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026177號",
     "name_zh": "\"約克\"施黴能乳膏",
     "name_en": "SMELON CREAM \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;PP 塑膠瓶裝 (polypropylene)",
     "drug_category": "",
@@ -3180,13 +4194,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026337號",
     "name_zh": "\"約克\"樂膚明乳膏",
     "name_en": "LOFMIN CREAM \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝(HDPE)",
     "drug_category": "",
@@ -3200,13 +4222,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035814號",
     "name_zh": "“約克”膚立美乳膏",
     "name_en": "FOREVER CREAM \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝(HDPE);;鋁軟管裝",
     "drug_category": "",
@@ -3220,13 +4249,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049332號",
     "name_zh": "“約克”膚敏寧乳膏 0.1%",
     "name_en": "Dermone Cream 0.1%“Y.K.”",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -3238,13 +4272,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041892號",
     "name_zh": "\"約克\"優舒軟膏",
     "name_en": "U-SOL OINTMENT \"Y.K.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;鋁管裝",
     "drug_category": "",
@@ -3258,13 +4300,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第012534號",
     "name_zh": "\"美\"膚好可特親水軟膏",
     "name_en": "FLUHAOCORT OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -3275,14 +4323,21 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第045804號",
     "name_zh": "\"美西\" 四聯乳膏",
     "name_en": "SOLAIN CREAM \"M.S.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -3298,13 +4353,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.610000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036765號",
     "name_zh": "\"美西\"必治安乳膏",
     "name_en": "PRURINON CREAM \"M.S\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -3318,13 +4380,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: (eq to betamethasone base 0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第025883號",
     "name_zh": "\"美的\" 灰甲淨藥用乳膏",
     "name_en": "Nail Fungus FAPG Cream \"M.D.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -3338,13 +4408,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第021880號",
     "name_zh": "\"美的\" 萬達乳膏",
     "name_en": "WANT CREAM \"M.D.\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -3358,13 +4433,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS：(茉莉花香味) 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第024250號",
     "name_zh": "\"美的\" 膚必寧乳膏",
     "name_en": "Fubining Cream \"M.D.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;鋁軟管",
     "drug_category": "",
@@ -3378,13 +4459,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS (百花香香味) : 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第042278號",
     "name_zh": "\"美的\"燒燙傷乳膏",
     "name_en": "BURN CREAM \"M.D.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -3397,14 +4484,22 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第046296號",
     "name_zh": "\"美時\" 皮質醇 2.5% 乳膏",
     "name_en": "CORT. S. 2.5% CREAM \"LOTUS\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;軟管裝",
     "drug_category": "",
@@ -3416,13 +4511,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS： 25.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第029825號",
     "name_zh": "\"美時\" 皮質醇軟膏１％（乙酸皮質醇）",
     "name_en": "Cort. S. Ointment 1% \"Lotus\" (HYDROCORTISONE ACETATE)",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝",
     "drug_category": "",
@@ -3434,13 +4537,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "內衛藥製字第006268號",
     "name_zh": "\"健康\" 害可消軟膏",
     "name_en": "HYCORZOL OINTMENT \"HEALTH\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -3455,13 +4566,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第021472號",
     "name_zh": "\"健康\" 景泰力乳膏（安西諾隆）",
     "name_en": "KINGTRILONE CREAM (TRIAMCINOLONE) \"HEALTH\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -3473,13 +4590,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第040245號",
     "name_zh": "\"國嘉\"愛康膚乳膏",
     "name_en": "KOJARCORT CREAM\"KOJAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;軟管裝",
     "drug_category": "",
@@ -3493,13 +4616,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041578號",
     "name_zh": "\"培力\"皮益康軟膏",
     "name_en": "PECONAZOLE OINTMENT \"P.L.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -3513,13 +4642,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第055983號",
     "name_zh": "“培力”宜斑淨乳膏",
     "name_en": "Cleanfleck cream“P.L.”",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -3534,13 +4669,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.100000 MG",
     "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第038264號",
     "name_zh": "\"得力\"黴皮保軟膏",
     "name_en": "MEIPYBAO OINTMENT \"TE LI\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "罐裝;;軟管裝",
     "drug_category": "",
@@ -3554,13 +4695,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第044377號",
     "name_zh": "〝救人〞去癢乳膏",
     "name_en": "ANTIITCHING CREAM \"C.J.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;塑膠軟管裝;;玻璃容器裝",
     "drug_category": "",
@@ -3576,13 +4724,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038417號",
     "name_zh": "\"凱信\"消炎抗疤軟膏",
     "name_en": "SHUYAN CHUBA OINTMENT \"KASHIN\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -3597,13 +4753,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第024878號",
     "name_zh": "\"富邦\"皮利康乳膏",
     "name_en": "PERICON CREAM \"F.B\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;管裝",
     "drug_category": "",
@@ -3617,13 +4779,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第012227號",
     "name_zh": "\"惠民\" 優碘可得爽軟膏",
     "name_en": "BETTER-IODINE HYDROCORTISONE OINTMENT \"WEI-MING\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -3637,13 +4807,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041923號",
     "name_zh": "\"渡邊\"膚可朗軟膏",
     "name_en": "FUCOLON OINTMENT \"Watanabe.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠盒裝;;軟管裝",
     "drug_category": "",
@@ -3657,13 +4833,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第014390號",
     "name_zh": "\"華盛頓\"氫化可體松軟膏",
     "name_en": "HYDROCORTISONE OINTMENT \"WST\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -3675,13 +4859,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM OINTMENT CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第007443號",
     "name_zh": "\"華琳\"濕膚克寧軟膏",
     "name_en": "PARACORT OINTMENT \"H.L.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
     "drug_category": "",
@@ -3692,14 +4882,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034107號",
     "name_zh": "\"華貿\"倍膚清乳膏",
     "name_en": "SOFULUN Cream “F.M.”",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -3711,13 +4907,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035865號",
     "name_zh": "“華貿”愛膚寧乳膏",
     "name_en": "DIPRODERM CREAM“F.M.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -3731,13 +4934,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第039770號",
     "name_zh": "“華貿”優利膚乳膏",
     "name_en": "BETAMOX CREAM“F.M.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;軟管裝",
     "drug_category": "",
@@ -3752,13 +4962,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(迷迭香香味) 0.643 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第004649號",
     "name_zh": "“華興”力卡朗軟膏",
     "name_en": "LI KA LANG OINTMENT“H.S.”",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -3772,13 +4988,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032938號",
     "name_zh": "\"華興\"去敏軟膏0.25％",
     "name_en": "CHEMIN OINTMENT 0.25% \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -3790,13 +5011,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM OINTMENT CONTAINS: 2.5 2.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036265號",
     "name_zh": "〝華興〞康喜乳膏0.5公絲/公克（可洛貝他索）",
     "name_en": "CLOSIL CREAM 0.5MG/GM \"H.S.\"(CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;軟管裝",
     "drug_category": "",
@@ -3808,13 +5035,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037511號",
     "name_zh": "\"華興\"康膚寧乳膏",
     "name_en": "C.G.B. CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -3829,13 +5063,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.643 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第025816號",
     "name_zh": "\"陽生\" 雅膚寧乳膏",
     "name_en": "YEAFULIN CREAM \"Y.S.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -3849,13 +5089,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(茉莉香) 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049169號",
     "name_zh": "\"黃氏\" 可體舒乳膏",
     "name_en": "Costil Cream \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -3867,13 +5115,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045672號",
     "name_zh": "\"黃氏\" 抹爽乳膏",
     "name_en": "MOSONE CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -3885,13 +5138,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041464號",
     "name_zh": "\"黃氏\"抗黴優乳膏",
     "name_en": "ANTIFUNGUS CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -3905,13 +5164,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第059289號",
     "name_zh": "\"黃氏\"悠黴乳膏",
     "name_en": "Clortrima Cream \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;軟管裝",
     "drug_category": "",
@@ -3925,13 +5191,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each Gram contains: 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第031086號",
     "name_zh": "\"塩野義\"舒膚通膠液(貝他每松二丙酸鹽)",
     "name_en": "SEPTON SOL (BETAMETHASONE DIPROPIONATE) \"SHIONOGI\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
     "drug_category": "",
@@ -3943,13 +5216,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "內衛藥製字第016638號",
     "name_zh": "\"新喜\"安西拿朗軟膏",
     "name_en": "ANCINALONE OINTMENT \"N.C.P.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -3963,13 +5242,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第047912號",
     "name_zh": "\"溫士頓\" 皮得康乳膏 0.1%",
     "name_en": "Pydercon Cream 0.1% \"Winston\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層管裝;;鋁軟管;;塑膠軟管裝",
     "drug_category": "",
@@ -3981,13 +5265,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048034號",
     "name_zh": "\"溫士頓\" 美膚娜軟膏0.1%",
     "name_en": "Mena Ointment 0.1% \"Winston\"",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -3998,14 +5287,20 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
-    "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 2,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.1% 軟膏列為第 3 或 4 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第031303號",
     "name_zh": "\"溫士頓\" 滿汝意軟膏0.5毫克/公克",
     "name_en": "MULTIGIVE OINTMENT 0.5MG/G \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "積層管裝;;塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -4017,13 +5312,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM (1000MG) CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第031302號",
     "name_zh": "\"溫士頓\"滿汝意乳膏０．５公絲/公克（氯貝他索丙酸）",
     "name_en": "MULTIGIVE CREAM 0.5MG/G (CLOBETASOL PROPIONATE) \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "PE塑膠瓶裝;;積層管裝;;鋁管裝",
     "drug_category": "",
@@ -4035,13 +5336,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第023729號",
     "name_zh": "\"瑞士\"快得健乳膏",
     "name_en": "QUADRIGEN CREAM \"SWISS\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;鋁軟管裝;;管裝",
     "drug_category": "",
@@ -4057,13 +5365,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (e.q. to Betamethasone) 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032217號",
     "name_zh": "\"瑞士\"欣欣乳膏０．５毫克（貝皮質醇）",
     "name_en": "SHIN-SHIN CREAM \"SWISS\" 0.5MG (BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -4075,13 +5390,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.643 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032505號",
     "name_zh": "\"瑞士\"欣欣軟膏５００微公克/公克（貝皮質醇）",
     "name_en": "SHIN-SHIN OINTMENT. 500MCG/GM \"SWISS\"(BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -4093,13 +5415,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.643MG 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第020751號",
     "name_zh": "\"瑞士\"爽朗優乳膏",
     "name_en": "SONLON-U CREAM \"SWISS BRAND\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -4112,14 +5440,22 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第023626號",
     "name_zh": "\"瑞士\"達膚舒乳膏",
     "name_en": "DAFRIN-H CREAM\"SWISS\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -4133,13 +5469,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: *IROFLEUR A-101943 (eq. to Hydrocrotisone 10 MG) 11.200000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032181號",
     "name_zh": "\"瑞士\"膚欣乳膏５００微公克/公克（可洛貝他索）",
     "name_en": "C.P.P. CREAM 500MCG/G \"SWISS\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁箔軟管;;鋁箔管裝",
     "drug_category": "",
@@ -4151,13 +5493,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第039088號",
     "name_zh": "\"瑞安\" 嬌膚爽乳膏１０毫克/公克（皮質醇）",
     "name_en": "HYDROSONE CREAM 10MG/G (HYDROCORTISONE) \"PURZER\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠容器裝;;管裝",
     "drug_category": "",
@@ -4169,31 +5519,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GERAM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第038075號",
-    "name_zh": "\"瑞安\"可體灌腸液1.667毫克/毫升(皮質醇)",
-    "name_en": "CORTEMA ENEMA 1.667MG/ML (HYDROCORTISONE) \"PURZER\"",
-    "aliases": [],
-    "dosage_form": "外用液劑",
-    "package": "塑膠容器裝",
-    "drug_category": "",
-    "indication": "潰瘍性結腸炎的輔助治療。",
-    "ingredient": "HYDROCORTISONE",
-    "is_combination": false,
-    "other_ingredients": [],
-    "strength": "1.667000",
-    "strength_unit": "MG",
-    "strength_description": "EACH ML CONTAINS: 1.667 1.667000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034911號",
     "name_zh": "\"瑞安\"克膚樂乳膏0.5毫克/公克（可洛貝他索）",
     "name_en": "DERMOLEX CREAM 0.5MG/G \"PURZER\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "HDPE塑膠罐裝;;鋁塑管裝;;鋁軟管裝",
     "drug_category": "",
@@ -4205,13 +5543,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.50 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034915號",
     "name_zh": "\"瑞安\"倍膚爽擦劑０．５毫克/公克（貝皮質醇）",
     "name_en": "Betasone Lotion 0.5mg/g \"Purzer\" (Betamethasone)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
     "drug_category": "",
@@ -4223,13 +5568,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第016862號",
     "name_zh": "\"裕心\"得膚克親水軟膏（氟欣諾能）",
     "name_en": "TOPCORT CREAM \"RICHEVER\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -4241,13 +5591,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第060143號",
     "name_zh": "\"嘉林\"舒尼乳膏0.5毫克/公克(可洛貝他索)",
     "name_en": "Betaderm Cream 0.5mg/gm (Clorbetasol)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠罐裝",
     "drug_category": "",
@@ -4259,13 +5615,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第059768號",
     "name_zh": "\"嘉林\"嘉聯乳膏",
     "name_en": "\"C.L.\"Chia Lam Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝(HDPE);;鋁軟管裝;;塑膠瓶裝(HDPE)",
     "drug_category": "",
@@ -4281,13 +5644,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第025573號",
     "name_zh": "\"嘉林\"潤膚乳膏",
     "name_en": "DERMFU CREAM \"C.L.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -4301,13 +5672,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037069號",
     "name_zh": "\"壽元\" 倍達乳膏０．５毫克/公克",
     "name_en": "BETA CREAM 0.5MG/GM \"S.Y.\" (BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠容器裝;;管裝",
     "drug_category": "",
@@ -4319,13 +5697,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(櫻花香) (0.64) 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037432號",
     "name_zh": "\"壽元\" 福新乳膏０．０２５％（氟欣諾隆）",
     "name_en": "FLUOCIN CREAM 0.025% \"S.Y.\" (FLUOCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管",
     "drug_category": "",
@@ -4336,14 +5720,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第032264號",
     "name_zh": "\"壽元\"可洛貝達乳膏５００微公克（氯貝他索丙酸）",
     "name_en": "CLOBETA CREAM 500MCG \"S.Y.\"(CLOBETASOL 17-PROPIONATE)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -4355,13 +5745,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(原味) 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032105號",
     "name_zh": "\"壽元\"膚康乳膏",
     "name_en": "FUCON CREAM \"S.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;瓶裝;;管裝",
     "drug_category": "",
@@ -4375,13 +5771,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(櫻花香) 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032288號",
     "name_zh": "\"壽元\"膚達爽乳膏",
     "name_en": "FUTUSOA CREAM \"S.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠罐裝",
     "drug_category": "",
@@ -4395,13 +5798,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(櫻花香配方) 1.220000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041990號",
     "name_zh": "\"壽元\"優爽乳膏2.5公絲/公克（去氫氧迪皮質醇）",
     "name_en": "USON CREAM 2.5MG/GM \"S.Y.\" (DESOXIMETASONE)",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;瓶裝",
     "drug_category": "",
@@ -4413,13 +5821,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026861號",
     "name_zh": "\"榮民\" 皮癬珍乳膏",
     "name_en": "Pecigen Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -4433,13 +5847,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第021664號",
     "name_zh": "\"榮民\" 膚爽乳膏0.025%",
     "name_en": "FLUSONLEN CREAM 0.025%",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -4450,14 +5870,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第049907號",
     "name_zh": "“榮民”皮立淨軟膏 0.5 毫克/公克",
     "name_en": "Pevigen Ointment 0.5mg/gm (Clobetasol Propionate)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠罐裝;;塑膠軟管裝",
     "drug_category": "",
@@ -4469,13 +5895,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045232號",
     "name_zh": "“瑪科隆”特適膚 乳膏",
     "name_en": "TERABAST CREAM“MACRO”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠罐裝",
     "drug_category": "",
@@ -4491,13 +5924,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049721號",
     "name_zh": "”福元”四聯乳膏",
     "name_en": "Four-unite Cream“F.Y.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝;;塑膠軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -4513,13 +5953,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049842號",
     "name_zh": "“福元”欣三聯乳膏",
     "name_en": "Three-unite Cream“F.Y.”",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠軟管裝;;塑膠瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -4534,13 +5981,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第058023號",
     "name_zh": "\"福元\"倍若宜乳膏",
     "name_en": "Berolin Cream \"F.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -4552,13 +6005,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043002號",
     "name_zh": "\"歐業\" 妥耐敏乳膏",
     "name_en": "\"O.Y.\" TONAMIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝;;盒裝",
     "drug_category": "",
@@ -4574,13 +6034,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036499號",
     "name_zh": "\"歐業\" 愛膚娜軟膏",
     "name_en": "\"O.Y.\" ELIO OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -4595,13 +6063,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.0 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033226號",
     "name_zh": "\"歐業\"淨膚爽乳膏0.5毫克/公克（可洛貝他索）",
     "name_en": "JINFSONE CREAM 0.5MG/GM \"O.Y.\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -4613,13 +6087,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM 1000MG CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034307號",
     "name_zh": "“歐業”維皮康乳膏",
     "name_en": "“O.Y.” VIVICOME CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -4633,13 +6113,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CREAM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043447號",
     "name_zh": "\"膚博氏\"百膚炎乳膏",
     "name_en": "BETAMYCINE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;１０００公克以下裝;;塑膠罐裝",
     "drug_category": "",
@@ -4653,13 +6140,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第044117號",
     "name_zh": "\"衛達\" 可必淨乳膏",
     "name_en": "CLOBEGEN CREAM \"WEIDAR\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -4674,13 +6168,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (Equiv. to Betamethasone.....0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032988號",
     "name_zh": "\"衛達\"益可康乳膏",
     "name_en": "ECORT CREAM \"WEIDAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -4694,13 +6194,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第061531號",
     "name_zh": "\"衛達\"悠適聯乳膏",
     "name_en": "U-WELL Cream \"Weidar\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -4716,13 +6223,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each GM contains: (eq to BETAMETHASONE 0.5 mg) 0.600000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第028607號",
     "name_zh": "\"衛達\"達膚治乳膏0.5毫克/公克",
     "name_en": "DERMOCURE CREAM 0.5MG/GM\"WEIDAR\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -4734,13 +6247,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032856號",
     "name_zh": "\"衛達\"衛康恩乳膏",
     "name_en": "WEICORT-N CREAM \"WEIDAR\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠罐裝;;塑膠罐裝",
     "drug_category": "",
@@ -4754,13 +6273,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第019778號",
     "name_zh": "\"賜利優\"脫膚敏親水軟膏",
     "name_en": "TOFUMIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -4776,13 +6302,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023687號",
     "name_zh": "“龍杏”膚得寧乳膏（氟欣諾能）",
     "name_en": "FUDELIN CREAM (FLUOCINONIDE)\"L.S.\"",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -4794,13 +6325,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAISN: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第029532號",
     "name_zh": "\"優良\"膚優寧乳膏（可洛貝他索）",
     "name_en": "DERMASOL CREAM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "盒裝;;罐裝;;軟管裝",
     "drug_category": "",
@@ -4812,13 +6349,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第018023號",
     "name_zh": "\"優良\"優膚力霜劑",
     "name_en": "FUNGIDERMA CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠罐裝",
     "drug_category": "",
@@ -4831,14 +6374,20 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH 5GM CONTAINS: 5.000000 MG",
-    "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第016705號",
     "name_zh": "\"優良\"優膚霜劑（安西諾隆）",
     "name_en": "EUDERMA CREAM (TRIAMCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;軟管裝",
     "drug_category": "",
@@ -4850,13 +6399,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034372號",
     "name_zh": "\"應元\" 膚康０．０５％乳膏（可洛貝他索丙酸）",
     "name_en": "FUCON 0.05% CREAM (CLOBETASOL PROPIONATE) \"Y.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -4868,13 +6423,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第030754號",
     "name_zh": "”應元”復皮康乳膏",
     "name_en": "HUPICON CREAM \"Y.Y.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -4888,13 +6449,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第023185號",
     "name_zh": "\"聯邦\"泛聯黴素軟膏",
     "name_en": "TETRADERM CREAM \"Union\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -4910,13 +6478,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第031446號",
     "name_zh": "\"羅得\" 可得舒乳膏０．５公絲/公克（可洛貝他索）",
     "name_en": "CLOTASOL CREAM 0.5MG/GM \"R.T\" (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -4928,33 +6502,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
-  },
-  {
-    "license_no": "衛署藥製字第046172號",
-    "name_zh": "\"羅得\" 治瘡軟膏",
-    "name_en": "DEPILES OINTMENT \"ROOT\"",
-    "aliases": [],
-    "dosage_form": "軟膏劑",
-    "package": "鋁軟管;;塑膠瓶裝",
-    "drug_category": "",
-    "indication": "緩解因痔瘡所引起的症狀(疼痛、灼熱、搔癢、腫脹、痔出血)，及預防局部感染。",
-    "ingredient": "HYDROCORTISONE",
-    "is_combination": true,
-    "other_ingredients": [
-      "CINCHOCAINE HYDROCHLORIDE"
-    ],
-    "strength": "5.000000",
-    "strength_unit": "MG",
-    "strength_description": "EACH GM CONTAINS： 5.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035287號",
     "name_zh": "\"羅得\" 愛膚康乳膏",
     "name_en": "AYFUCO CREAM \"ROOT\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -4968,7 +6528,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第047977號",
@@ -4986,13 +6549,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第040037號",
     "name_zh": "\"羅得\" 賜連乳膏",
     "name_en": "QUADRUPLE CREAM \"ROOT\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;塑膠罐裝",
     "drug_category": "",
@@ -5008,7 +6578,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 0.6 0.600000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048582號",
@@ -5026,13 +6599,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MCG",
     "strength_description": "Each Gm contains: 50.000000 MCG",
     "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第061837號",
     "name_zh": "“羅得國際”保膚康乳膏",
     "name_en": "Paufuco Cream ”Root NT”",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "PP 塑膠瓶裝 (polypropylene);;鋁軟管裝",
     "drug_category": "",
@@ -5046,13 +6625,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each Gm Contains： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第039073號",
     "name_zh": "\"寶齡\"敵過敏洗劑１．０％（乙酸皮質醇）",
     "name_en": "HYDROSONE LOTION 1.0% (HYDROCORTISONE ACETATE) \"BOWLIN\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠瓶裝;;玻璃瓶裝",
     "drug_category": "",
@@ -5064,13 +6651,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041425號",
     "name_zh": "\"護民\"黴可安乳膏",
     "name_en": "MAICHOAN CREAM \"H.M.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -5084,13 +6677,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM NITRATE: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第017315號",
     "name_zh": "一膚清水溶性軟膏",
     "name_en": "ZEOGEN CREAM \"METRO\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -5104,13 +6704,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.2 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第058945號",
     "name_zh": "力克黴乳膏",
     "name_en": "Likame cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -5124,13 +6730,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "白麝香Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024338號",
     "name_zh": "三松乳膏",
     "name_en": "TRISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -5144,13 +6756,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038184號",
     "name_zh": "三聯乳膏",
     "name_en": "TRIDERMSONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;塑膠容器裝",
     "drug_category": "",
@@ -5165,13 +6784,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(有香料) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第031657號",
     "name_zh": "允消膚帝乳膏",
     "name_en": "WINSOLVE ZOYCE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠罐裝;;塑膠管裝",
     "drug_category": "",
@@ -5187,13 +6813,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM (1000MG) CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038011號",
     "name_zh": "友聯優疤能乳膏",
     "name_en": "UELIAN LEPOLES CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -5208,13 +6842,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026856號",
     "name_zh": "天天勇康膚乳膏",
     "name_en": "Daily Kang Fu Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -5228,13 +6868,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第029173號",
     "name_zh": "手福乳膏",
     "name_en": "HANDLIFE CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁軟管裝",
     "drug_category": "",
@@ -5248,13 +6896,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第018298號",
     "name_zh": "止癢樂軟膏",
     "name_en": "YANLO OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -5268,13 +6924,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第055003號",
     "name_zh": "水漾外用液 1 毫克/毫升 (貝皮質醇)",
     "name_en": "Being lotion Solution 1mg/mL",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "塑膠瓶裝",
     "drug_category": "",
@@ -5286,13 +6949,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each mL contains： (1.214mg) 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第033381號",
     "name_zh": "卡耐乳膏",
     "name_en": "CAINA CREAM \"YUNG SHIN\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -5308,13 +6977,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINE: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第060509號",
     "name_zh": "可貝諾膚凝膠0.05%",
     "name_en": "Clobenofe Gel 0.05%",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用凝膠劑",
     "package": "HDPE塑膠罐裝;;鋁軟管裝",
     "drug_category": "",
@@ -5326,13 +7001,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (Clobetasol 17-Propionate) 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049063號",
     "name_zh": "可易適泡沫液",
     "name_en": "Vimax Foaming Solution",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用液劑",
     "package": "鋁罐裝",
     "drug_category": "",
@@ -5344,13 +7025,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第047406號",
     "name_zh": "可柔膚乳膏",
     "name_en": "DERMOFUTE CREAM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝;;積層管裝",
     "drug_category": "",
@@ -5362,13 +7049,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第015080號",
     "name_zh": "台裕勇士軟膏",
     "name_en": "Y.T.II Ointment \"Tai Yu\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -5382,13 +7075,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第021573號",
     "name_zh": "四益乳膏",
     "name_en": "SCHEREE CREAM \"BOWLIN\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -5404,13 +7104,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第050141號",
     "name_zh": "四寧乳膏",
     "name_en": "T.G.B. Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝;;鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -5426,13 +7132,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第012001號",
     "name_zh": "四聯親水性軟膏",
     "name_en": "QUADRICREM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;積層鋁塑軟管裝;;鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -5448,13 +7161,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049529號",
     "name_zh": "必乃爾軟膏",
     "name_en": "B-N-O Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -5467,14 +7187,21 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： (1.22mg) 1.000000 MG",
-    "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 3,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第019088號",
     "name_zh": "必汝爽－健水溶性軟膏",
     "name_en": "BENISON-G OINTMENT \"GENTLE\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -5488,13 +7215,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第011081號",
     "name_zh": "必汝爽水溶性軟膏０．１％",
     "name_en": "BENISON CREAM 0.1% \"GENTLE\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -5506,13 +7240,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第040778號",
     "name_zh": "永勝安黴能軟膏",
     "name_en": "EVEREST AMENON Ointment",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -5526,13 +7266,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第044077號",
     "name_zh": "玉麗乳膏〝溫士頓〞",
     "name_en": "HUMIDY CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠管裝",
     "drug_category": "",
@@ -5546,13 +7294,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第013647號",
     "name_zh": "甘德松親水性軟膏",
     "name_en": "GENTASONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;積層鋁塑軟管裝;;塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -5566,13 +7321,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "1.EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第023674號",
     "name_zh": "皮可爽乳膏",
     "name_en": "ECONSONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;鋁軟管裝;;塑膠罐裝",
     "drug_category": "",
@@ -5586,13 +7347,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第028578號",
     "name_zh": "皮立潔乳膏０．５公絲/公克（可洛貝他索）",
     "name_en": "PIRIGEN CREAM 0.5MG/MG (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -5604,13 +7371,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049172號",
     "name_zh": "皮多欣乳膏",
     "name_en": "Betocin Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -5626,13 +7400,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains (薄荷) (eq. Betamethasone....0.5mg) 0.600000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029439號",
     "name_zh": "立妥膚軟膏",
     "name_en": "LTOFLA OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -5644,13 +7423,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "內衛藥製字第010309號",
     "name_zh": "立確朗軟膏",
     "name_en": "DELTALON OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -5668,13 +7455,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "GM",
     "strength_description": "EACH 100GM CONTAINS: 0.500000 GM",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037128號",
     "name_zh": "各宜乳膏0.5毫克/公克",
     "name_en": "EUCLOBE CREAM 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;塑膠罐裝",
     "drug_category": "",
@@ -5686,13 +7479,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (茉莉花香味) 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043983號",
     "name_zh": "吉時乳膏〝溫士頓〞",
     "name_en": "GRIST CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層管裝;;鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -5708,13 +7507,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032882號",
     "name_zh": "守膚軟膏",
     "name_en": "SALIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -5728,13 +7534,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (0.64MG)0.5 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038141號",
     "name_zh": "安利疤軟膏",
     "name_en": "AN-LIYO OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠罐裝",
     "drug_category": "",
@@ -5749,13 +7563,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045667號",
     "name_zh": "安膚樂乳膏",
     "name_en": "ELISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層鋁塑軟管裝;;塑膠瓶裝;;鋁軟管裝;;塑膠軟管裝",
     "drug_category": "",
@@ -5767,13 +7586,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS:(原味) 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第034821號",
     "name_zh": "安黴隆親水性乳膏",
     "name_en": "AMELON CREAM \"EVEREST\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -5787,13 +7612,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH 1G CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第017634號",
     "name_zh": "百利環素親水軟膏",
     "name_en": "BAILYFUNG CREAM \"C.F.T.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -5809,13 +7641,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038047號",
     "name_zh": "百佳軟膏",
     "name_en": "BAIGA OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -5830,13 +7670,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第025236號",
     "name_zh": "百達妥乳膏",
     "name_en": "BETATOL CREAM \"H.K.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -5852,13 +7699,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第042696號",
     "name_zh": "百膚安乳膏",
     "name_en": "BEVAN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -5873,14 +7726,21 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第039077號",
     "name_zh": "百賜安乳膏",
     "name_en": "BESTAN CREAM \"C.F.T.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -5894,13 +7754,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第040796號",
     "name_zh": "艾美隆乳膏",
     "name_en": "TRIMALON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -5914,13 +7780,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS :(玫瑰味) 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046419號",
     "name_zh": "艾若膚 乳膏 0.1%",
     "name_en": "ELOFUTE CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -5932,13 +7803,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第043920號",
     "name_zh": "克皮癬乳膏",
     "name_en": "CLOBEGEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁軟管",
     "drug_category": "",
@@ -5953,13 +7831,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.643 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034966號",
     "name_zh": "克洛索０．０５％乳膏（可洛貝他索丙酸）〝成大〞",
     "name_en": "CLOSOL 0.05% CREAM (CLOBETASOL PROPIONATE) \"CHEN TA\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -5971,13 +7855,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第030838號",
     "name_zh": "克達爽乳膏0.5毫克/公克(可洛貝他索)",
     "name_en": "KOTASON CREAM 0.5MG/G (CLOBETASOL) \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -5989,13 +7879,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥輸字第026712號",
     "name_zh": "克樂膚乳膏",
     "name_en": "Clotrisone Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -6009,13 +7906,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037067號",
     "name_zh": "克膚炎乳膏",
     "name_en": "CLOFUSONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -6029,13 +7933,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "ECAH GM CNOTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036939號",
     "name_zh": "克膚軟膏",
     "name_en": "CENTICA OINTMENT \"ROYAL\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -6050,13 +7962,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034912號",
     "name_zh": "克膚樂擦劑０．５毫克/公克（可洛貝他索）",
     "name_en": "Dermolex Lotion 0.5mg/g \"Purzer\" (Clobetasol)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
     "drug_category": "",
@@ -6068,13 +7986,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAH CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058104號",
     "name_zh": "克適保軟膏",
     "name_en": "Calfine Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -6088,13 +8013,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (Equiv. to Betamethasone 0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第037580號",
     "name_zh": "克癬乳膏",
     "name_en": "CLOSONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;塑膠容器裝",
     "drug_category": "",
@@ -6108,13 +8040,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026968號",
     "name_zh": "克癬寧乳膏",
     "name_en": "KASANLIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;瓶裝",
     "drug_category": "",
@@ -6128,13 +8066,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043215號",
     "name_zh": "克黴速乳膏〝信隆〞",
     "name_en": "CLOBE CREAM \"S.L.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;鋁管裝",
     "drug_category": "",
@@ -6148,13 +8093,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第030783號",
     "name_zh": "利膚可舒乳膏０．５毫克/公克（可洛貝他索）",
     "name_en": "MANNIN CREAM 0.5MG/G (CLOBETASOL) \"SHITEH\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -6166,13 +8117,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第019362號",
     "name_zh": "妥達健乳膏",
     "name_en": "TODERMGEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝;;罐裝",
     "drug_category": "",
@@ -6188,13 +8146,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (Potency) 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第038712號",
     "name_zh": "妥膚定乳膏",
     "name_en": "TOPIDIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝;;塑膠罐裝",
     "drug_category": "",
@@ -6210,13 +8174,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTANS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026792號",
     "name_zh": "妥膚欣乳膏0.5毫克/公克（氟欣諾能）",
     "name_en": "TOFUSIN CREAM 0.5MG/GM (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -6228,13 +8197,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第028546號",
     "name_zh": "妥膚淨（Ｒ）益潤膏０．５公絲/公克（氟欣諾能）",
     "name_en": "TOPSYM (R) EMOLLIENT 0.5MG/GM (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管裝;;瓶裝",
     "drug_category": "",
@@ -6246,13 +8220,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH 1.0GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第018063號",
     "name_zh": "妥膚淨乳膏（氟欣諾能）",
     "name_en": "TOPSYM CREAM (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;軟管裝",
     "drug_category": "",
@@ -6264,13 +8243,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第029739號",
     "name_zh": "妥膚淨洗劑（氟欣諾能）",
     "name_en": "TOPSYM LOTION (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠瓶裝",
     "drug_category": "",
@@ -6282,13 +8266,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH 1G CONTAINS: (MICRONIZED) 0.5 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第018088號",
     "name_zh": "妥膚淨軟膏（氟欣諾能）",
     "name_en": "TOPSYM OINTMENT (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
     "drug_category": "",
@@ -6300,13 +8289,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045595號",
     "name_zh": "宏美軟膏 0.1%",
     "name_en": "HONMET OINTMENT 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -6317,14 +8311,22 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
-    "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 2,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.1% 軟膏列為第 3 或 4 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第008765號",
     "name_zh": "快治能軟膏",
     "name_en": "KAZUIN OINTMENT \"YUNG CHI\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
     "drug_category": "",
@@ -6338,13 +8340,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037431號",
     "name_zh": "抑黴菌乳膏",
     "name_en": "INHFUNGUS CREAM \"CHEN TA\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;瓶裝",
     "drug_category": "",
@@ -6358,13 +8366,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(1) 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024993號",
     "name_zh": "抗皮寧乳膏０．５公絲（氟欣若能）",
     "name_en": "CAN-PEI-LEEN CREAM 0.5MG",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -6376,13 +8389,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036771號",
     "name_zh": "抗疤治瘡乳膏",
     "name_en": "CENESONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -6397,13 +8418,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥輸字第021369號",
     "name_zh": "抗得黴－Ｈ乳膏",
     "name_en": "CANDIPLAS H CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -6417,13 +8446,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032419號",
     "name_zh": "杏貝他健乳膏",
     "name_en": "Sinbeta derm cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層鋁管裝;;塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -6437,13 +8473,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(有香味) 1 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第040543號",
     "name_zh": "灼復健複方乳膏",
     "name_en": "SWIVAZIN-HN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -6458,13 +8502,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041980號",
     "name_zh": "見達松乳膏",
     "name_en": "GENTASON CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -6478,13 +8529,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(一般配方) 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第050035號",
     "name_zh": "貝他膚軟膏",
     "name_en": "Betacylic Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -6498,13 +8556,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第045349號",
     "name_zh": "貝克軟膏",
     "name_en": "BESALIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -6518,13 +8583,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第042798號",
     "name_zh": "貝若菲液1毫克/公撮",
     "name_en": "BENOVATE SOLUTION 1MG/ML",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "塑膠瓶裝",
     "drug_category": "",
@@ -6536,13 +8608,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: (1.21MG) 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第045341號",
     "name_zh": "貝迪乳膏",
     "name_en": "BADINE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -6556,13 +8635,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "(原味) 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045249號",
     "name_zh": "貝迪軟膏",
     "name_en": "BADINE OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -6574,13 +8660,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048692號",
     "name_zh": "貝特沙軟膏",
     "name_en": "Betasa Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -6594,13 +8687,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： eq. to Betamethasone 0.5 mg 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第035055號",
     "name_zh": "貝莎克軟膏",
     "name_en": "BECYLIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -6614,13 +8714,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAION: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第011652號",
     "name_zh": "貝達松藥膏",
     "name_en": "BETTERSONE OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管;;鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -6633,14 +8740,21 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM OF OINTMENT CONTAINS: 1 1.000000 MG",
-    "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 3,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第036963號",
     "name_zh": "貝膚適乳膏",
     "name_en": "BENCOGEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠容器裝;;管裝",
     "drug_category": "",
@@ -6654,13 +8768,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(無香料含薄荷) (EQ. TO BETAMETHASONE 0.5MG) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第034353號",
     "name_zh": "佳利乳膏",
     "name_en": "METAGIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;塑膠軟管裝;;積層管裝",
     "drug_category": "",
@@ -6675,13 +8796,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.2 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第021845號",
     "name_zh": "佳膚乳膏",
     "name_en": "BEAUTYSKIN CREAM \"ROYAL\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -6696,13 +8824,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第032534號",
     "name_zh": "宜皮康乳膏",
     "name_en": "EPICON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -6716,13 +8850,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第007728號",
     "name_zh": "宜而爽軟膏",
     "name_en": "YIRU SUN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;罐裝;;管裝",
     "drug_category": "",
@@ -6736,13 +8878,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第040149號",
     "name_zh": "宜蒂乳膏",
     "name_en": "E.T. CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -6756,13 +8904,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第030465號",
     "name_zh": "怡皮爽液（貝皮質醇）",
     "name_en": "EPISONE SOLUTION (BETAMETHASONE)",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
     "drug_category": "",
@@ -6774,13 +8929,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: (1.2MG) 1.0 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023662號",
     "name_zh": "易可舒乳膏",
     "name_en": "ECOSONE CREAM \"BOWLIN\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -6794,13 +8955,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043027號",
     "name_zh": "易立潔乳膏",
     "name_en": "ELVIS CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -6816,13 +8984,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.214 1.214000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第060476號",
     "name_zh": "易得安減黴乳膏",
     "name_en": "Ether-An Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -6836,13 +9010,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第031096號",
     "name_zh": "易得安濕癬乳膏",
     "name_en": "VIGORDONOR CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層管裝;;塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -6856,13 +9037,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第050085號",
     "name_zh": "易得寧乳膏",
     "name_en": "Yidening Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝;;積層管裝",
     "drug_category": "",
@@ -6877,13 +9065,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each Gram Contains： 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第048746號",
     "name_zh": "易麗膚泡沫液",
     "name_en": "Belux Foaming Solutiom",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "鋁罐裝",
     "drug_category": "",
@@ -6895,13 +9090,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029722號",
     "name_zh": "欣富爾可寧乳膏0.5毫克/公克",
     "name_en": "FLUCONIN S CREAM 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -6913,13 +9113,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043981號",
     "name_zh": "欣膚淨乳膏",
     "name_en": "NEOCOMB CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -6935,13 +9141,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(有香料): 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045069號",
     "name_zh": "欣膚樂乳膏 0.1%",
     "name_en": "EVERSONE CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;盒裝;;鋁軟管",
     "drug_category": "",
@@ -6953,13 +9164,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023012號",
     "name_zh": "欣適聯乳膏",
     "name_en": "SINSODERM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁軟管裝",
     "drug_category": "",
@@ -6975,13 +9193,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049710號",
     "name_zh": "治菌好親水性乳膏",
     "name_en": "Sohouo Hydrophilic Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -6996,13 +9221,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： (eq. to Betamethasone 0.5mg) 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥輸字第025103號",
     "name_zh": "治膚康乳膏",
     "name_en": "Tamicort Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -7017,13 +9249,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (eq. to Betamethasone 0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036031號",
     "name_zh": "治膚寧乳膏",
     "name_en": "BEFUMED CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -7037,13 +9276,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第059706號",
     "name_zh": "泡癒速 乳膏",
     "name_en": "ACYCLO-H Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;塑膠軟管裝",
     "drug_category": "",
@@ -7057,13 +9304,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "每gm中含： 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026155號",
     "name_zh": "炎康乳膏",
     "name_en": "ECONAT CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝;;積層管裝",
     "drug_category": "",
@@ -7077,13 +9330,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046540號",
     "name_zh": "芙美爽乳膏 1毫克/公克",
     "name_en": "FUMESONE CREAM 1MG/GM",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -7095,13 +9353,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第059404號",
     "name_zh": "金-雅可寧軟膏",
     "name_en": "G-ARCOLIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -7117,13 +9382,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains:(茉莉花香味) 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049418號",
     "name_zh": "保康美乳膏",
     "name_en": "Pocommi Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -7139,13 +9410,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each Gm contains： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041983號",
     "name_zh": "保膚克乳膏0.25毫克/公克（丙酮氟洛皮質醇）",
     "name_en": "POFUCO CREAM 0.25MG/GM (FLUOCINOLONE ACETONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -7156,14 +9433,21 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第012999號",
     "name_zh": "勇皮親水性軟膏",
     "name_en": "BETA CORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -7178,13 +9462,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第043936號",
     "name_zh": "勇膚乳膏",
     "name_en": "YUFO CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -7199,14 +9489,19 @@ window.STEROID_PRODUCTS = [
     "strength": "0.500000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛部藥輸字第026171號",
     "name_zh": "威若美得乳膏0.1%",
     "name_en": "Vizomet cream 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -7218,13 +9513,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041797號",
     "name_zh": "威聯乳膏",
     "name_en": "WOLEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管;;塑膠軟管裝",
     "drug_category": "",
@@ -7240,13 +9542,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "原配方EACH GM CONTAINS: 1.2 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥輸字第022938號",
     "name_zh": "帝普健乳膏",
     "name_en": "DIPROGENTA CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -7260,13 +9569,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第059264號",
     "name_zh": "柔緹淨乳膏",
     "name_en": "Ucort Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;PP 塑膠瓶裝 (polypropylene)",
     "drug_category": "",
@@ -7280,13 +9597,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第013894號",
     "name_zh": "氟欣諾隆水溶性軟膏",
     "name_en": "FLUOCINOLONE CREAM \"CHIUANN FENG TARNG\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -7297,14 +9620,22 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第032434號",
     "name_zh": "洋洋軟膏",
     "name_en": "YUNG-YUNG OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -7319,13 +9650,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第028254號",
     "name_zh": "洛濕康乳膏",
     "name_en": "LOSUCON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -7339,13 +9676,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第048085號",
     "name_zh": "派頓皮特康乳膏",
     "name_en": "Patroncort Cream \"Patron\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -7356,14 +9699,22 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第041661號",
     "name_zh": "疥好乳膏 〝十全〞",
     "name_en": "CRO CREAM \"S.C.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -7377,13 +9728,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043621號",
     "name_zh": "美西吉乳膏",
     "name_en": "B.C.G. CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -7398,13 +9756,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "無香料含薄荷EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043962號",
     "name_zh": "美姬乳膏",
     "name_en": "B G CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -7420,13 +9785,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(有香料): (eq to Betamethasone 0.5 mg) 0.610000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥輸字第016738號",
     "name_zh": "美樂得蒙乳膏",
     "name_en": "MEDODERMONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -7438,13 +9809,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥輸字第016732號",
     "name_zh": "美樂得蒙軟膏",
     "name_en": "MEDODERMONE OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -7456,13 +9833,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045388號",
     "name_zh": "倍可舒軟膏",
     "name_en": "BECLOSOL OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -7474,13 +9857,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045205號",
     "name_zh": "倍可舒凝膠",
     "name_en": "BECLOSOL GEL",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用凝膠劑",
     "package": "塑膠罐裝;;塑膠管裝;;鋁管裝",
     "drug_category": "",
@@ -7492,13 +9881,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045289號",
     "name_zh": "倍立克軟膏",
     "name_en": "BETASALIC OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -7512,13 +9908,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049652號",
     "name_zh": "倍克健乳膏",
     "name_en": "Trisec Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -7533,13 +9936,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045340號",
     "name_zh": "倍宜乳膏",
     "name_en": "BASOL CREAM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -7551,13 +9960,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(原味) 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045337號",
     "name_zh": "倍宜軟膏",
     "name_en": "BASOL OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -7569,13 +9984,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(原味)： 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第044919號",
     "name_zh": "倍絡宜乳膏０．５毫克／公克(可洛貝他索)",
     "name_en": "BELOLIN CREAM 0.5MG/GM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;積層鋁塑軟管裝;;鋁軟管裝",
     "drug_category": "",
@@ -7587,13 +10008,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "處方1 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第045105號",
     "name_zh": "倍絡宜軟膏０．５毫克/公克(可洛貝他索)",
     "name_en": "BELOLIN OINTMENT 0.5MG/GM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -7605,13 +10032,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058221號",
     "name_zh": "倍舒宜乳膏",
     "name_en": "Pesulin Cream",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -7623,13 +10056,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第027519號",
     "name_zh": "倍達健親水性軟膏",
     "name_en": "BETAGEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -7643,13 +10083,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029279號",
     "name_zh": "倍達舒乳膏（可洛貝他索）",
     "name_en": "BESTASOL CREAM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -7661,13 +10107,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(清涼配方): 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第029279號",
     "name_zh": "倍達舒乳膏（可洛貝他索）",
     "name_en": "BESTASOL CREAM (CLOBETASOL)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -7679,13 +10131,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(勁涼配方): 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043913號",
     "name_zh": "倍膚寧凝膠０．０５％〝信隆〞",
     "name_en": "BEFURINE GEL 0.05% \"S.L.\"",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用凝膠劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -7697,13 +10155,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第008678號",
     "name_zh": "倍賜爽水溶性軟膏",
     "name_en": "BETASON CREAM \"LITA\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -7717,13 +10182,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第037187號",
     "name_zh": "恩－福新乳膏",
     "name_en": "NEO-FLUOCIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;塑膠容器裝",
     "drug_category": "",
@@ -7736,14 +10207,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS(有香料) 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛部藥製字第059064號",
     "name_zh": "悅潤慕斯液0.5毫克/公克",
     "name_en": "Eczeq Foaming Solution 0.5mg/gm",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用液劑",
     "package": "鋁罐裝",
     "drug_category": "",
@@ -7755,13 +10232,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第034668號",
     "name_zh": "疹益乳膏",
     "name_en": "ECZEM CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -7775,13 +10260,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.0 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第027166號",
     "name_zh": "益可膚乳膏",
     "name_en": "ECOFU CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠管裝;;鋁管裝",
     "drug_category": "",
@@ -7795,13 +10286,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045851號",
     "name_zh": "益四聯乳膏",
     "name_en": "IN-QUADEICREN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -7817,13 +10314,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026906號",
     "name_zh": "益必爽乳膏",
     "name_en": "EPISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -7837,13 +10340,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024571號",
     "name_zh": "益皮康乳膏",
     "name_en": "EPARCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -7857,13 +10366,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第059753號",
     "name_zh": "益皮康乳膏",
     "name_en": "Epicort Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -7877,13 +10392,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第040780號",
     "name_zh": "益皮膚乳膏",
     "name_en": "EPIFU CREAM \"SENTAI\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁箔袋盒裝;;塑膠容器裝",
     "drug_category": "",
@@ -7897,13 +10418,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024610號",
     "name_zh": "益寧乳膏",
     "name_en": "ECONIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -7917,7 +10444,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049274號",
@@ -7935,13 +10465,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047999號",
     "name_zh": "益癬淨乳膏",
     "name_en": "Esanzine Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -7955,13 +10491,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043003號",
     "name_zh": "祛膚敏乳膏〝溫士頓〞",
     "name_en": "CHU-FU CREAM \"WINSTON\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝;;塑膠軟管裝;;塑膠罐裝;;塑膠罐裝;;積層管裝",
     "drug_category": "",
@@ -7976,13 +10519,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第024253號",
     "name_zh": "祛黴速乳膏",
     "name_en": "CHUMEISU Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -7996,13 +10545,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第035788號",
     "name_zh": "納新淨乳膏",
     "name_en": "NYCINDIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -8018,13 +10573,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041633號",
     "name_zh": "除敏炎外用液０．１％（戊酸貝皮質醇）〝井田〞",
     "name_en": "BETASONE SOLUTION 01.% (BETAMETHASONE VALEARATE) \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用液劑",
     "package": "瓶裝",
     "drug_category": "",
@@ -8036,13 +10598,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH ML CONTAINS: 1.2 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041672號",
     "name_zh": "除黴乳膏〝井田〞",
     "name_en": "ZUME CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;軟管裝",
     "drug_category": "",
@@ -8056,13 +10626,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第032319號",
     "name_zh": "健特膚乳膏",
     "name_en": "GENTADERM CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝;;鋁塑管裝",
     "drug_category": "",
@@ -8076,13 +10653,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第035968號",
     "name_zh": "健膚爽乳膏",
     "name_en": "QUARDISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;瓶裝",
     "drug_category": "",
@@ -8098,13 +10682,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第048461號",
     "name_zh": "健膚舒乳膏",
     "name_en": "Molison Cream",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -8116,13 +10705,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each Gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第018322號",
     "name_zh": "健膚隆親水軟膏",
     "name_en": "GENDERON CREAM \"PATRON\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -8136,13 +10732,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023133號",
     "name_zh": "康可麗乳膏",
     "name_en": "EXTRACOMB CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁塑管裝;;鋁管裝",
     "drug_category": "",
@@ -8158,13 +10760,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第043284號",
     "name_zh": "康康消炎乳膏",
     "name_en": "TEINA CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠容器裝;;鋁軟管",
     "drug_category": "",
@@ -8179,13 +10789,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第031063號",
     "name_zh": "康淨膚軟膏",
     "name_en": "KANFU CREAM \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -8201,13 +10817,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第052539號",
     "name_zh": "康衛四聯乳膏",
     "name_en": "Fourcom Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -8223,13 +10846,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第050094號",
     "name_zh": "康黴淨乳膏",
     "name_en": "Contrizol Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -8244,13 +10874,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： (Equiv. to Betamethasone 0.5mg ) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥輸字第022648號",
     "name_zh": "得克膚軟膏",
     "name_en": "DERMACOMBIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -8266,13 +10902,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH G CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第031978號",
     "name_zh": "得治黴乳膏",
     "name_en": "TRINAZOLE CREAM \"YUNG CHI\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;塑膠罐裝;;軟管裝",
     "drug_category": "",
@@ -8286,13 +10928,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第050078號",
     "name_zh": "得美康乳膏",
     "name_en": "Dermaca Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;塑膠瓶裝;;塑膠瓶裝;;塑膠瓶裝;;鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -8306,13 +10955,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains： 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047596號",
     "name_zh": "得美膚軟膏",
     "name_en": "Dermofute Ointment",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝;;積層管裝",
     "drug_category": "",
@@ -8324,13 +10979,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048225號",
     "name_zh": "得倍舒軟膏0.05%",
     "name_en": "Debesol Ointment 0.05%",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁軟管裝",
     "drug_category": "",
@@ -8342,13 +11003,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058603號",
     "name_zh": "得益淨軟膏",
     "name_en": "Daichiu ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -8362,13 +11030,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (eq. to Betamethasone 0.5mg) 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第058409號",
     "name_zh": "得益淨凝膠",
     "name_en": "Daichiu gel",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "外用凝膠劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -8382,13 +11057,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (Betamethasone 0.5mg) 0.643000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第048358號",
     "name_zh": "得舒康乳膏0.25%",
     "name_en": "Desosone Cream 0.25%",
-    "aliases": [],
+    "aliases": [
+      "去氫氧迪皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -8400,13 +11080,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 2.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "內衛藥製字第001602號",
     "name_zh": "得膚欣軟膏",
     "name_en": "DIFUCIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -8419,14 +11105,21 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥輸字第023936號",
     "name_zh": "得膚寶軟膏劑",
     "name_en": "DAIVOBET OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -8440,13 +11133,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS： 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥輸字第026228號",
     "name_zh": "悠你膚(可洛貝他索)乳膏0.5毫克/公克",
     "name_en": "Univate Cream 0.05% W/W",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -8458,13 +11157,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥輸字第026154號",
     "name_zh": "悠你膚軟膏0.5毫克/公克(可洛貝他索)",
     "name_en": "UNIVATE Ointment 0.5mg/gm (Clobetasol)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -8476,13 +11181,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第030509號",
     "name_zh": "悠利膚軟膏",
     "name_en": "U. LIFU OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -8498,13 +11210,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥輸字第026205號",
     "name_zh": "悠倪膚-胭 乳膏",
     "name_en": "Uniflex-N Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -8518,7 +11237,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047028號",
@@ -8536,7 +11258,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047834號",
@@ -8554,13 +11279,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.050000 MG",
     "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第003682號",
     "name_zh": "悠敏軟膏",
     "name_en": "EUMIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;軟管裝",
     "drug_category": "",
@@ -8574,13 +11307,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第035181號",
     "name_zh": "悠樂膚乳膏",
     "name_en": "UTRASONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;塑膠罐裝",
     "drug_category": "",
@@ -8594,13 +11334,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONITAINS: 0.5 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046542號",
     "name_zh": "敏怡軟膏 0.1%",
     "name_en": "MINYEAR OINTMENT 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -8611,14 +11356,21 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS： 1.000000 MG",
-    "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 2,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.1% 軟膏列為第 3 或 4 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041725號",
     "name_zh": "敏炎寧乳膏〝井田〞",
     "name_en": "MENLIN CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -8632,13 +11384,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第058610號",
     "name_zh": "敏得朗軟膏",
     "name_en": "Biderlon Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -8652,13 +11411,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第044969號",
     "name_zh": "敏撲寧乳膏0.5毫克/公克",
     "name_en": "CIPROSONE CREAM 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層鋁塑軟管裝;;塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -8670,13 +11436,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains:(無添加香料) 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第045245號",
     "name_zh": "敏撲寧軟膏0.5毫克/公克",
     "name_en": "CIPROSONE OINTMENT 0.5MG/GM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -8688,13 +11461,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "原味 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第037387號",
     "name_zh": "敏膚淨乳膏２．５％",
     "name_en": "HYDROXINE CREAM 2.5%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠容器裝;;管裝",
     "drug_category": "",
@@ -8708,13 +11489,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 25 25.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第037562號",
     "name_zh": "敏膚淨洗劑２．５％",
     "name_en": "HYDROXINE LOTION 2.5%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠容器裝;;玻璃容器裝",
     "drug_category": "",
@@ -8728,13 +11517,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 25 25.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048359號",
     "name_zh": "曼特松乳膏",
     "name_en": "Mentasone Cream",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -8746,13 +11540,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains:(無香味) 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第024307號",
     "name_zh": "淨膚敏親水軟膏",
     "name_en": "GENBETA OINTMENT \"Y.C.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -8766,13 +11567,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 1.0 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第017795號",
     "name_zh": "爽文親水軟膏",
     "name_en": "SOFT CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -8786,13 +11594,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第018514號",
     "name_zh": "爽膚軟膏（貝他每松）",
     "name_en": "PEIJISONE CREAM (BETAMETHASONE) \"ATOBI\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
     "drug_category": "",
@@ -8804,13 +11619,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "%",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 0.1 %",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第058099號",
     "name_zh": "理膚寧乳膏(可洛貝他索)",
     "name_en": "LI FU NING Cream",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -8822,13 +11643,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第051713號",
     "name_zh": "莎莉霜軟膏",
     "name_en": "Salisone Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -8842,13 +11670,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "每克中含有： (eq. to Betamethasone 0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046448號",
     "name_zh": "袪黴諾乳膏",
     "name_en": "TRIMYZOLE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -8862,13 +11696,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第046752號",
     "name_zh": "雪美乳膏",
     "name_en": "SHEUE MEI CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -8882,13 +11724,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS： 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第047692號",
     "name_zh": "喜膚能乳膏0.1%W/W",
     "name_en": "Momesone Cream 0.1% W/W",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -8900,13 +11747,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047540號",
     "name_zh": "喜膚能洗劑0.1% W/W",
     "name_en": "MOMESONE LOTION 0.1% W/W",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠瓶裝",
     "drug_category": "",
@@ -8918,13 +11770,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047625號",
     "name_zh": "喜膚能軟膏0.1%",
     "name_en": "Momesone Ointment 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -8935,14 +11792,20 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
-    "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 2,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.1% 軟膏列為第 3 或 4 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第012292號",
     "name_zh": "富力好軟膏",
     "name_en": "FU-LI-HAO OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -8955,14 +11818,22 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第027386號",
     "name_zh": "富貴爽乳膏",
     "name_en": "EURESON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -8976,13 +11847,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第003373號",
     "name_zh": "富爾可寧軟膏",
     "name_en": "FLUCONIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁塑管裝;;鋁軟管裝",
     "drug_category": "",
@@ -8995,14 +11872,22 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第036582號",
     "name_zh": "富麗康乳膏",
     "name_en": "FULICORN CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝",
     "drug_category": "",
@@ -9016,13 +11901,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043693號",
     "name_zh": "普洛乳膏",
     "name_en": "CLOB CREAM",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -9034,13 +11925,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS (有香料) 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048276號",
     "name_zh": "無花乾癬軟膏",
     "name_en": "BECANEX Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -9054,13 +11952,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第056635號",
     "name_zh": "舒維康乳膏0.25%",
     "name_en": "Serviocort Cream 0.25%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -9072,13 +11978,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第056788號",
     "name_zh": "舒維康乳膏1%",
     "name_en": "Serviocort Cream 1%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -9090,13 +12004,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第055425號",
     "name_zh": "舒樂膚乳膏 0.05%",
     "name_en": "Shu Le Fu Cream 0.05%",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -9108,13 +12028,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第058016號",
     "name_zh": "舒膚能乳膏0.1%",
     "name_en": "Shu Fu Neng Cream 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -9126,13 +12051,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第029852號",
     "name_zh": "舒膚爽乳膏5毫克/公克(丙酮特安皮質醇)",
     "name_en": "SFUSONE CREAM 5MG/G (TRIAMCINOLONE ACETONIDE) \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -9143,14 +12074,21 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
-    "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 2,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.5% 列為第 3 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041656號",
     "name_zh": "黃氏力抗消炎乳膏",
     "name_en": "LICAN CREAM \"H.S.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -9165,13 +12103,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第043120號",
     "name_zh": "傳欣乳膏 1毫克/公克",
     "name_en": "TRANCINE CREAM 1MG/GM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -9183,13 +12127,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "ECAH GRAM CONTAINS:(花香) 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第032272號",
     "name_zh": "意比舒乳膏",
     "name_en": "EPISON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "盒裝;;鋁管裝",
     "drug_category": "",
@@ -9203,13 +12153,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.000 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037542號",
     "name_zh": "愛美欣乳膏",
     "name_en": "HYCECIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;軟管裝",
     "drug_category": "",
@@ -9224,13 +12182,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第012677號",
     "name_zh": "愛碘水溶性軟膏",
     "name_en": "EIDEN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -9244,13 +12210,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH (1G) CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第039648號",
     "name_zh": "新可乳膏",
     "name_en": "Neocort Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -9264,13 +12238,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第043853號",
     "name_zh": "新美乳膏",
     "name_en": "CB CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -9284,13 +12265,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(無香料含薄荷配方) (eq. to Betamethasone 0.5 mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第010221號",
     "name_zh": "溫刻通水溶性軟膏",
     "name_en": "WINCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "積層管裝;;塑膠軟管裝;;鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -9304,13 +12291,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第015414號",
     "name_zh": "瑞膚樂軟膏",
     "name_en": "SELFRA OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -9324,13 +12319,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第011564號",
     "name_zh": "萬達康親水性軟膏",
     "name_en": "WANTACORT CREAM \"W.T.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝;;瓶裝",
     "drug_category": "",
@@ -9341,14 +12342,22 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第049079號",
     "name_zh": "腫寧乳膏",
     "name_en": "Herin Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -9362,13 +12371,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 1.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第057332號",
     "name_zh": "達可松乳膏",
     "name_en": "Topclosol Cream",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠瓶裝",
     "drug_category": "",
@@ -9380,13 +12395,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第027923號",
     "name_zh": "達膚康乳膏",
     "name_en": "DAFUCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠罐裝",
     "drug_category": "",
@@ -9400,13 +12423,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第013923號",
     "name_zh": "嘉膚康水溶性軟膏〝嘉信〞",
     "name_en": "GENTACON CREAM \"C.S.P.\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;管裝",
     "drug_category": "",
@@ -9420,13 +12450,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.2 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第043327號",
     "name_zh": "寧而寧乳膏〝成大〞",
     "name_en": "NINERLNIN CREAM \"CHEN TA\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;瓶裝",
     "drug_category": "",
@@ -9440,13 +12477,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第027667號",
     "name_zh": "福將親水性軟膏",
     "name_en": "FOURACT CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -9462,13 +12506,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS(A): 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第044089號",
     "name_zh": "福聯乳膏",
     "name_en": "SUPERFOUR CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -9484,13 +12534,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1.0 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第042804號",
     "name_zh": "精漢堂萬寧軟膏10毫克/公克(皮質醇)",
     "name_en": "CHING HAN TAN OINTMENT 10 MG/GM (HYDROCORTISONE)",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "玻璃瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -9502,13 +12560,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第058026號",
     "name_zh": "精漢堂萬寧軟膏5毫克/公克 (乙酸皮質醇)",
     "name_en": "Ching Han Tan Ointment 5mg/gm (Hydrocortisone Acetate)",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "玻璃瓶裝;;塑膠瓶裝",
     "drug_category": "",
@@ -9520,13 +12586,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 5.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第061448號",
     "name_zh": "儂好乳膏",
     "name_en": "Allgood Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;PP 塑膠瓶裝 (polypropylene)",
     "drug_category": "",
@@ -9542,7 +12615,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each Gm contains: (eq. to Betamethasone.....0.5mg) 0.600000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第049338號",
@@ -9560,13 +12636,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第034128號",
     "name_zh": "樂利康乳膏",
     "name_en": "CLOTRISONE CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -9580,13 +12663,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(有香料) (EQ. TO BETAMETHASONE 0.5MG) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第037620號",
     "name_zh": "樂爽止癢擦劑１．０％",
     "name_en": "PRASONE LOTION 1.0%",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠容器裝;;玻璃容器裝",
     "drug_category": "",
@@ -9600,13 +12691,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第039610號",
     "name_zh": "樂爽舒適乳膏",
     "name_en": "PRASONE SMOOTH CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -9620,13 +12719,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第047920號",
     "name_zh": "樂膚淨乳膏0.1%",
     "name_en": "Lanbason Cream 0.1%",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -9638,13 +12744,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.200000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第033250號",
     "name_zh": "歐膚軟膏",
     "name_en": "AULAX OINTMENT \"M.T.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -9658,13 +12772,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第044616號",
     "name_zh": "潔樂擦乳膏0.1%",
     "name_en": "ABOCOAT CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "丁酸氫化可的松",
+      "酪酸皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "積層管裝;;鋁軟管",
     "drug_category": "",
@@ -9675,14 +12795,21 @@ window.STEROID_PRODUCTS = [
     "strength": "1.000000",
     "strength_unit": "MG",
     "strength_description": "1.000000 MG",
-    "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "英國將 0.1% 列為強效，不可視同一般 hydrocortisone。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第041287號",
     "name_zh": "潔膚軟膏",
     "name_en": "KojarDerm Ointment \"Kojar\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -9698,13 +12825,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第042504號",
     "name_zh": "潤膚乳膏〝井田〞",
     "name_en": "ZENFU CREAM \"CHINTENG\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -9718,13 +12853,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥輸字第020200號",
     "name_zh": "皚膚美得乳膏",
     "name_en": "ELOMET CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -9736,13 +12876,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG/GM",
     "strength_description": "EACH G CONTAINS: (MICRONIZED) 1.000000 MG/GM",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第018053號",
     "name_zh": "膚可爽霜膏",
     "name_en": "SWISSCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -9758,13 +12904,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第018157號",
     "name_zh": "膚可樂軟膏",
     "name_en": "Crolax-H Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -9778,13 +12932,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 2.5 2.500000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048449號",
     "name_zh": "膚史固乳膏",
     "name_en": "Fusegu Cream",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠軟管裝",
     "drug_category": "",
@@ -9798,13 +12960,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第046349號",
     "name_zh": "膚立康乳膏",
     "name_en": "MOMO CREAM",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -9816,13 +12983,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第009957號",
     "name_zh": "膚克舒康軟膏",
     "name_en": "FU KER SHU KAN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -9833,14 +13006,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第026359號",
     "name_zh": "膚佳朗乳膏",
     "name_en": "FUGALON CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -9854,13 +13033,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第055404號",
     "name_zh": "膚怡適乳膏",
     "name_en": "Fuisu Cream",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -9872,13 +13056,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛部藥製字第059761號",
     "name_zh": "膚炎消黴素乳膏",
     "name_en": "FUYANXIAO Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝;;塑膠瓶裝",
     "drug_category": "",
@@ -9894,13 +13085,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第013538號",
     "name_zh": "膚娜乳膏",
     "name_en": "HOH NA CREAM \"C.M.\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;鋁軟管裝",
     "drug_category": "",
@@ -9913,14 +13110,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第039544號",
     "name_zh": "膚悅乳膏０．０５％（可洛貝他索丙酸）",
     "name_en": "FULET CREAM 0.05% (CLOBETASOL PROPIONATE)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;罐裝",
     "drug_category": "",
@@ -9932,7 +13135,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS : 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第046321號",
@@ -9950,7 +13156,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS： 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第046318號",
@@ -9968,13 +13177,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.050000 MG",
     "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第027146號",
     "name_zh": "膚康乳膏〝天良〞",
     "name_en": "FU-KONG CREAM \"T.L.B\"",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -9988,7 +13203,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049864號",
@@ -10006,13 +13224,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm Contains： 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第047773號",
     "name_zh": "膚莫敏洗劑0.1% W/W",
     "name_en": "Murozo Lotion 0.1% w/w",
-    "aliases": [],
+    "aliases": [
+      "莫米松"
+    ],
     "dosage_form": "洗劑",
     "package": "塑膠瓶裝",
     "drug_category": "",
@@ -10024,7 +13247,10 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第060471號",
@@ -10042,13 +13268,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each Gram contains: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 至 4 級；同屬中效。",
+    "potency_source": "Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第023365號",
     "name_zh": "膚順軟膏",
     "name_en": "Fusoon Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -10061,14 +13294,20 @@ window.STEROID_PRODUCTS = [
     "strength": "",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 0.988 MG",
-    "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 3,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第013782號",
     "name_zh": "膚滴藥膏",
     "name_en": "FU DI CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;軟管裝",
     "drug_category": "",
@@ -10079,14 +13318,19 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第043112號",
     "name_zh": "膚樂尼乳膏 0.5毫克/公克",
     "name_en": "Flunide Cream 0.5mg/gm",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管",
     "drug_category": "",
@@ -10098,13 +13342,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm Contains(花香): 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第026589號",
     "name_zh": "膚樂克乳膏0.25 毫克",
     "name_en": "FLUOGOR CREAM 0.25MG (FLUOCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -10115,14 +13365,21 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第038520號",
     "name_zh": "膚樂乳膏",
     "name_en": "FULL GREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁軟管",
     "drug_category": "",
@@ -10138,13 +13395,18 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.610000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第033288號",
     "name_zh": "膚樂星乳膏０．０５％（氟欣諾能）",
     "name_en": "FLUSIN CREAM 0.05% \"M.T.\" (FLUOCINONIDE)",
-    "aliases": [],
+    "aliases": [
+      "氟欣諾能"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝",
     "drug_category": "",
@@ -10156,13 +13418,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.50 0.500000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第000543號",
     "name_zh": "膚潤康乳膏０．０２５％",
     "name_en": "FLUCORT CREAM 0.025%",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "瓶裝;;軟管裝",
     "drug_category": "",
@@ -10173,14 +13441,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第000605號",
     "name_zh": "膚潤康益福軟膏０．０２５％",
     "name_en": "FLUCORT-F OINTMENT 0.025%",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -10193,14 +13467,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH 1GM CONTAINS: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第049603號",
     "name_zh": "膚諾隆軟膏",
     "name_en": "Flunolone Ointment",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -10211,14 +13491,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.300000",
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 0.300000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "分級表只列到 0.025%，此濃度較高，實際可能更強。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第014915號",
     "name_zh": "膚露潤軟膏",
     "name_en": "FLUCORTONE OINTMENT \"TAI YU\"",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;鋁管裝",
     "drug_category": "",
@@ -10231,14 +13517,21 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第059760號",
     "name_zh": "賜效乳膏",
     "name_en": "Sih Siao Cream",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝;;塑膠瓶裝(HDPE)",
     "drug_category": "",
@@ -10254,13 +13547,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: 0.500000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第026338號",
     "name_zh": "適膚乳膏",
     "name_en": "CEFUL CREAM \"S.C.\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁軟管裝",
     "drug_category": "",
@@ -10274,13 +13575,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第048025號",
     "name_zh": "諾諾克癢乳膏",
     "name_en": "No no no itch cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠罐裝",
     "drug_category": "",
@@ -10294,13 +13601,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains (有香料): 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第013105號",
     "name_zh": "優皮爽水溶性軟膏",
     "name_en": "UPISON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "瓶裝;;軟管裝",
     "drug_category": "",
@@ -10314,13 +13629,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第014096號",
     "name_zh": "優汝膚水溶性乳膏",
     "name_en": "GENTLECARE HC CREAM \"GENTLE\"",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠&#27579;塑膠瓶裝;;軟管裝",
     "drug_category": "",
@@ -10334,13 +13657,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第041984號",
     "name_zh": "優利爽乳膏",
     "name_en": "URESON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝;;瓶裝",
     "drug_category": "",
@@ -10354,13 +13685,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第011202號",
     "name_zh": "優膚可得水溶性軟膏０．１％",
     "name_en": "GENTLECORT CREAM 0.1%",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -10372,13 +13709,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第010687號",
     "name_zh": "優膚可得水溶性軟膏０．５％",
     "name_en": "GENTLECORT HP CREAM 0.5%",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝",
     "drug_category": "",
@@ -10389,14 +13732,22 @@ window.STEROID_PRODUCTS = [
     "strength": "5.000000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 5 5.000000 MG",
-    "potency_class": 3,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 2,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.5% 列為第 3 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第033377號",
     "name_zh": "優膚松乳膏",
     "name_en": "URESON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管裝",
     "drug_category": "",
@@ -10410,13 +13761,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(無香料) 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第007350號",
     "name_zh": "濕膚克寧親水軟膏",
     "name_en": "PARACORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠瓶裝;;軟管裝",
     "drug_category": "",
@@ -10427,14 +13784,21 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAISN: 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "內衛藥製字第010577號",
     "name_zh": "臨得隆乳膏",
     "name_en": "RINDERON-V CREAM 0.06%",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -10446,13 +13810,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.6 0.600000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第004973號",
     "name_zh": "臨得隆維膚水溶性軟膏０．０６％",
     "name_en": "RINDERON-VA CREAM 0.06%",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -10466,13 +13837,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (eq to betamethasone 0.494mg) 0.600000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "美國分級表只列 0.1%，此濃度較低，依 0.1% 乳膏推估。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第043313號",
     "name_zh": "癒膚乳膏",
     "name_en": "ET CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;軟管裝",
     "drug_category": "",
@@ -10486,13 +13863,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:(有香料) 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第012886號",
     "name_zh": "雙賓親水軟膏",
     "name_en": "SUNBIN MEDICINE CREAM",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝;;軟管裝",
     "drug_category": "",
@@ -10504,13 +13887,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第027699號",
     "name_zh": "麗膚容乳膏",
     "name_en": "LIFUZON CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁管裝;;罐裝",
     "drug_category": "",
@@ -10524,13 +13915,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS:*MILLISSIOL 68064 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第038334號",
     "name_zh": "麗膚痕軟膏",
     "name_en": "LYOFLEX OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁管裝;;塑膠罐裝;;鋁塑管裝",
     "drug_category": "",
@@ -10545,13 +13944,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GRAM CONTAINS: 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第012745號",
     "name_zh": "寶爾爽親水軟膏",
     "name_en": "PARMASON CREAM \"BOWLIN\"",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠罐裝;;鋁管裝",
     "drug_category": "",
@@ -10563,13 +13969,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: (1.2MG) 1 0.000000 MG",
     "potency_class": 5,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第037162號",
     "name_zh": "寶膚寧乳膏",
     "name_en": "DERMALIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;軟管裝",
     "drug_category": "",
@@ -10583,13 +13996,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "無香料含薄荷 (eq to betamethasone 05mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第041336號",
     "name_zh": "鬪雞富力康親水性乳膏",
     "name_en": "Douji Fulikang Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "軟管裝;;罐裝",
     "drug_category": "",
@@ -10603,13 +14022,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 1 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第019309號",
     "name_zh": "護潤光軟膏（氟欣諾隆）",
     "name_en": "FLUCONT OINTMENT (FLUOCINOLONE)",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -10620,14 +14045,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第022640號",
     "name_zh": "護膚星乳膏",
     "name_en": "FLUOMYCIN CREAM",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -10640,14 +14071,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "GM",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 GM",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 5,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "官方資料的含量單位疑似誤植，已以 MG 判讀。",
+    "potency_source": "Pediatric Health Med Ther 2015 Table 1 (PMC5683272)；Pharmaceutics 2024 (PMC11054466)"
   },
   {
     "license_no": "衛署藥製字第022633號",
     "name_zh": "護膚星軟膏",
     "name_en": "FLUOMYCIN OINTMENT",
-    "aliases": [],
+    "aliases": [
+      "氟輕鬆",
+      "氟欣諾隆"
+    ],
     "dosage_form": "軟膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -10660,14 +14097,20 @@ window.STEROID_PRODUCTS = [
     "strength": "0.250000",
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.25 0.250000 MG",
-    "potency_class": 6,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "potency_class": 4,
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛署藥製字第038297號",
     "name_zh": "露露頭皮水０．０５％Ｗ/Ｗ（可洛貝他索丙酸）",
     "name_en": "LU-LU SCALP APPLICATION 0.05% W/W (CLOBETASOL-17-PROPIONATE)",
-    "aliases": [],
+    "aliases": [
+      "可洛貝他索",
+      "氯倍他索"
+    ],
     "dosage_form": "外用液劑",
     "package": "塑膠容器裝",
     "drug_category": "",
@@ -10679,13 +14122,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.5 0.500000 MG",
     "potency_class": 1,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第049688號",
     "name_zh": "驅黴樂乳膏",
     "name_en": "Tricosin Cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "鋁軟管;;塑膠軟管裝;;塑膠罐裝",
     "drug_category": "",
@@ -10699,13 +14148,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains： 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第060607號",
     "name_zh": "癬能克軟膏",
     "name_en": "Psoracal Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "塑膠罐裝",
     "drug_category": "",
@@ -10719,13 +14175,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gm contains: (eq. to Betamethasone.....0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛部藥製字第058367號",
     "name_zh": "癬寶軟膏",
     "name_en": "Calpobet Ointment",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "軟膏劑",
     "package": "鋁軟管",
     "drug_category": "",
@@ -10739,13 +14202,21 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: (eq. to Betamethasone 0.5mg) 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Semin Cutan Med Surg 2011 Table 2 (PMC3139917)"
   },
   {
     "license_no": "衛署藥製字第026769號",
     "name_zh": "黴可康乳膏",
     "name_en": "MICOCORT CREAM",
-    "aliases": [],
+    "aliases": [
+      "氫化可的松",
+      "氫可的松",
+      "氫化可體松",
+      "皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "罐裝;;管裝",
     "drug_category": "",
@@ -10759,13 +14230,20 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS; 10 10.000000 MG",
     "potency_class": 7,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)"
   },
   {
     "license_no": "衛署藥製字第036498號",
     "name_zh": "黴適乳膏",
     "name_en": "AZOL-BETA CREAM",
-    "aliases": [],
+    "aliases": [
+      "倍他米松",
+      "貝他每松",
+      "貝皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "管裝",
     "drug_category": "",
@@ -10779,13 +14257,19 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "EACH GM CONTAINS: 0.64 0.640000 MG",
     "potency_class": 2,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "部分文獻將 0.05% 乳膏列為第 3 級、洗劑列為第 3 至 5 級，此處採 AAD 的較強分級。",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   },
   {
     "license_no": "衛部藥製字第058948號",
     "name_zh": "黴癢癢乳膏",
     "name_en": "Mei yang-yang cream",
-    "aliases": [],
+    "aliases": [
+      "曲安西龍",
+      "特安皮質醇"
+    ],
     "dosage_form": "乳膏劑",
     "package": "塑膠瓶裝;;鋁管裝",
     "drug_category": "",
@@ -10799,6 +14283,9 @@ window.STEROID_PRODUCTS = [
     "strength_unit": "MG",
     "strength_description": "Each gram contains: 1.000000 MG",
     "potency_class": 4,
-    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分；強度由本工具校對表對應"
+    "source": "TFDA 9123 未註銷藥品許可證 + 9121 藥品詳細處方成分",
+    "uk_potency": null,
+    "potency_note": "",
+    "potency_source": "AAD 2014 異位性皮膚炎指引 Table IV (PMC4326095)；Pediatric Health Med Ther 2015 Table 1 (PMC5683272)"
   }
 ];

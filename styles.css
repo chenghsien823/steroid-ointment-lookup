@@ -290,6 +290,10 @@ h1 {
   background: var(--green);
 }
 
+.class-unknown {
+  background: var(--muted);
+}
+
 .potency-badge span {
   display: block;
   font-size: 13px;
@@ -359,6 +363,34 @@ h1 {
   padding: 22px;
   color: var(--muted);
   line-height: 1.7;
+}
+
+.results-list {
+  display: grid;
+  gap: 14px;
+}
+
+.show-more {
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--orange-dark);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.show-more[hidden] {
+  display: none;
+}
+
+.potency-note {
+  margin: 14px 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid var(--orange);
+  background: var(--surface-soft);
+  font-size: 14px;
+  line-height: 1.6;
 }
 
 .source-note {
